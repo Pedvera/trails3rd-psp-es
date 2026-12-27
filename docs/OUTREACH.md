@@ -50,8 +50,9 @@ Objetivo: conseguir ayuda para (a) traducción JP→ES y revisión, (b) alguien 
 
 ## Estado de los contactos
 
-- [ ] Publicar anuncio en GitHub (README + issue "Buscamos colaboradores").
-- [ ] r/Falcom / r/JRPG.
-- [ ] GBAtemp / RetroGameTalk / RHDN.
-- [ ] AlexEn64bits (foro/X) y Los Abuelos Sky (X).
+- [x] Publicado en **r/Falcom** (2026-12-27, cuenta u/Icy-Will-5078): https://www.reddit.com/r/Falcom/comments/1yv1u16/open_spanish_fan_translation_of_trails_in_the_sky/ — flair "Sky the 3rd"; aviso automático de "Post Check / Rule 3" aceptado sin cambios (el post aclara que no se alojan archivos del juego).
+- [x] Issue de colaboración en GitHub: https://github.com/Pedvera/trails3rd-psp-es/issues/1
+- [ ] r/JRPG: pendiente (regla 1 de autopromoción; evaluar más adelante).
+- [ ] GBAtemp / RetroGameTalk / RHDN: requieren cuenta propia en cada foro.
+- [ ] AlexEn64bits (foro/X) y Los Abuelos Sky (X): requieren cuenta.
 - [ ] ElOtroLado / Biblioteca de traducciones (cuando haya beta).
