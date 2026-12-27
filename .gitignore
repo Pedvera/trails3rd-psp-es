@@ -1,6 +1,11 @@
+# Allowlist: only project source, docs, tools and Spanish translation data are tracked.
+# Game files, extracted corpora, ISOs and build outputs never are.
 *
 !/.gitignore
-!/README.MD
+!/README.md
+!/README-UPSTREAM.MD
+!/AGENTS.md
+!/CONTRIBUTING.md
 !/LICENSE
 !/requirements.txt
 !/patch.py
@@ -10,3 +15,15 @@
 !/patcher/recipes/*.json
 !/third-party/
 !/third-party/pspmedia-LICENSE
+!/docs/
+!/docs/**
+!/tools/
+!/tools/**
+!/tests/
+!/tests/**
+!/translation/
+!/translation/**
+# local caches / generated artefacts stay untracked even inside allowed folders
+**/__pycache__/
+*.pyc
+.DS_Store
