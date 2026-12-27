@@ -15,24 +15,32 @@ Actualizado: 2026-12-27
   - 23.628 spans de texto: 19.935 `text` (diálogo/opciones) y 3.693 `string` (cadenas/menús).
   - 1.364.669 bytes de texto japonés (Shift-JIS/cp932) en guiones.
   - Ver `tools/extract_jp_scripts.py`.
-- **Fuente**: `PSP_GAME/USRDIR/data_3rd/system/pspfont.dat` = 648.616 bytes = 81.077 entradas de 8 bytes.
-  - 18 entradas vacías (`0xCCCCCCCC`): índices 2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 14, 15, 18, 19, 20, 21, 22, 23.
-  - Misma estructura que SC (ver `docs/research/prior-art.md`, repo de Jcgarval): los índices de entrada sirven como código de byte para glifos extra.
-  - Propuesta inicial de mapeo en `tools/psp_font_es.py`; **pendiente verificar en PPSSPP**.
+- **Fuente**: `PSP_GAME/USRDIR/data_3rd/system/pspfont.dat` = 648.616 bytes.
+  - La hipótesis de "81.077 entradas de 8 bytes con 18 huecos" **no se sostiene** al inspeccionar el archivo: arranca con una cabecera de `0xC0` bytes y un bloque con cabecera `count=15240` + tabla de offsets/longitudes empaquetados (24 bits offset / 8 bits longitud) + datos comprimidos; no hay una tabla simple de mapeo de códigos.
+  - `sfont.itp` (128×256, textura indexada) contiene glifos latinos ASCII y filas inferiores vacías; `ascii.itp` (128×128) y `black/white.itp` (16×16) también se decodifican con `patcher/itp.py`.
+  - `tools/psp_font_es.py` es solo una propuesta tentativa; **los glifos acentuados todavía no están resueltos ni verificados en PPSSPP**.
 - **Entorno local**: PPSSPP en `E:\Games\Emuladores\PPSSPP\PPSSPPWindows64.exe`; ISO en `E:\proyectos\Trails_in_the_sky_3\`.
 
-- **Primer lote de traducción (borrador IA, sin revisión humana)**: `translation/es/scripts/e1210.json` — apertura del prólogo (`e1210.bin`), 26 cadenas traducidas JP→ES neutro conservando códigos de control; validado con `tools/check_es_batch.py` (0 problemas). Pendiente: revisión humana y prueba en ISO/PPSSPP.
+- **Prueba de concepto verificada en PPSSPP (2026-12-27)**:
+  - `work/prueba_prologo.iso` generada con `python tools/build_test_iso.py --iso <ISO original> --batch translation/es/scripts/e1110.json translation/es/scripts/e1210.json --output work/prueba_prologo.iso`.
+  - Contiene 2 scripts reinsertados: `e1110.bin` (apertura del prólogo: discurso del anfitrión y primera conversación con el caballero enmascarado, 17 cadenas) y `e1210.bin` (escena de Kevin y Ries, 26 cadenas). Total 43 cadenas; validación de códigos de control con `tools/check_es_batch.py`: 0 problemas.
+  - Verificado en PPSSPP v1.20.4 (partida nueva → Normal → sin datos de SC → narración → salón del banquete): se ven en pantalla los diálogos en español (p. ej. «Anfitrion / Gracias por acompanarnos hoy / a la fiesta de nuestra empresa, / Conrad. Muchisimas gracias.», «Caballero enmascarado / Hermann Conrad.», «Un mercader de la muerte que hizo / fortuna en la Guerra de los Cien / Dias; pese a ser advenedizo,», etc.). Capturas locales en `work/screens/` (no se commitean).
+  - Limitación conocida de esta POC: los acentos y signos españoles se pliegan a ASCII (`á→a`, `ñ→n`, `¿→?`, `¡→!`, `…→...`, `─→-`) porque el renderizado de glifos acentuados aún no está implementado; las líneas se ajustan a 3 líneas por página.
+  - Para automatizar las pruebas se cambió temporalmente `controls.ini` de PPSSPP y se restauró el original al terminar.
 
 ## Todavía no
 
 - Copia legal de PC en inglés (GOG build `50438031059769469` o Steam) para usar el guion oficial como donante. **No bloquea** la extracción japonesa ni la parte técnica; sí afecta la calidad/velocidad de la traducción.
-- Prueba de fuente con tildes en PPSSPP (requiere construir una ISO de prueba en `work/`).
+- Glifos españoles acentuados (`á é í ó ú ñ ü ¿ ¡ ü « »`) renderizados desde la fuente del juego (la POC actual usa plegado ASCII).
+- Verificación en PPSSPP de la escena `e1210.bin` (Kevin y Ries): está reinsertada y validada en la ISO, pero todavía no se llegó jugando hasta ella; sí se verificaron en pantalla las cadenas de `e1110.bin`.
 - Corpus de tablas de texto, batalla, UI nativa, XMB y vídeos.
 - Builder en español (capa de overrides sobre `patcher/`).
+- Revisión humana de los borradores de traducción.
 
 ## Próximos pasos
 
-1. Extraer el corpus japonés local (`work/corpus/jp_scripts.jsonl`) y las tablas de texto (`data_3rd/text/*._dt`).
-2. Construir una ISO de prueba con `pspfont.dat` modificado + una cadena española de prueba; validar tildes en PPSSPP.
-3. Publicar el proyecto y buscar colaboradores (ver `docs/OUTREACH.md`).
-4. Definir el flujo de traducción JP→ES (glosario, guía de estilo, lotes) y empezar por prólogo + menús.
+1. Investigar el formato real de `pspfont.dat` / `sfont.itp` para añadir glifos acentuados y signos españoles sin plegar a ASCII.
+2. Extraer las tablas de texto (`data_3rd/text/*._dt`) y seguir ampliando lotes de traducción con revisión humana.
+3. Llegar a `e1210.bin` dentro de PPSSPP (o con avance rápido) para verificar esa escena en pantalla.
+4. Publicar el proyecto y buscar colaboradores (ver `docs/OUTREACH.md`).
+5. Definir el flujo de traducción JP→ES (glosario, guía de estilo, lotes) y avanzar prólogo + menús.

@@ -1,0 +1,25 @@
+{
+  "file": "e1110.bin",
+  "scope": "Prologue opening: host speech and masked gentleman conversation (first batch, draft)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes (#6P, #1600F, \\x07\\x00, \\x01, \\x02, \\x03) preserved verbatim. Max 3 lines per page to fit the dialogue box. Accents are folded to ASCII in the test ISO until font glyphs are added.",
+  "strings": {
+    "e1110.bin:7632": "Anfitrión",
+    "e1110.bin:7639": "#6PEh... Estimados invitados.\\x02",
+    "e1110.bin:7660": "Anfitrión",
+    "e1110.bin:7667": "#6PGracias por acompañarnos hoy\\x01a la fiesta de nuestra empresa,\\x01Conrad. Muchísimas gracias.\\x02",
+    "e1110.bin:7764": "Anfitrión",
+    "e1110.bin:7771": "#6PComo todos ustedes ya sabrán,\\x01hoy es una fecha muy especial...\\x02",
+    "e1110.bin:7909": "Anfitrión",
+    "e1110.bin:7917": "\\x07\\x00... ¡Exacto!\\x02\\x03#4PHace diez años, un día como hoy,\\x01nuestra empresa Conrad...\\x02",
+    "e1110.bin:8180": "#4PUfufu...\\x01¿Le parece aburrido?\\x02",
+    "e1110.bin:8218": "#4PPero le conviene al menos\\x01fingir que lo escucha.\\x02",
+    "e1110.bin:8280": "#4PComo está aquí, seguro que\\x01ya sabe qué clase de persona\\x01es él, ¿verdad?\\x02",
+    "e1110.bin:8471": "Caballero enmascarado",
+    "e1110.bin:8483": "\\x07\\x00#1600F──Hermann Conrad.\\x02\\x03Un mercader de la muerte que hizo\\x01fortuna en la Guerra de los Cien\\x01Días; pese a ser advenedizo,\\x02\\x03hoy figura entre los más ricos\\x01del Imperio. Y desde hace años\\x01es directivo del Grupo Reinford──\\x02",
+    "e1110.bin:8793": "Caballero enmascarado",
+    "e1110.bin:8804": "#1600F#6PDesde luego, por su historial,\\x01es todo un personaje.\\x02\\x03...Aunque, al verlo en persona,\\x01resulta algo decepcionante.\\x02",
+    "e1110.bin:8931": "#4PJe, je.\\x01Decir algo semejante...\\x02",
+    "e1110.bin:8981": "#4PPor mucha máscara que lleve,\\x01no respondo si los hombres de\\x01negro de allá lo rodean.\\x02"
+  }
+}
