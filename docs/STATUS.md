@@ -21,6 +21,8 @@ Actualizado: 2026-12-27
   - Propuesta inicial de mapeo en `tools/psp_font_es.py`; **pendiente verificar en PPSSPP**.
 - **Entorno local**: PPSSPP en `E:\Games\Emuladores\PPSSPP\PPSSPPWindows64.exe`; ISO en `E:\proyectos\Trails_in_the_sky_3\`.
 
+- **Primer lote de traducción (borrador IA, sin revisión humana)**: `translation/es/scripts/e1210.json` — apertura del prólogo (`e1210.bin`), 26 cadenas traducidas JP→ES neutro conservando códigos de control; validado con `tools/check_es_batch.py` (0 problemas). Pendiente: revisión humana y prueba en ISO/PPSSPP.
+
 ## Todavía no
 
 - Copia legal de PC en inglés (GOG build `50438031059769469` o Steam) para usar el guion oficial como donante. **No bloquea** la extracción japonesa ni la parte técnica; sí afecta la calidad/velocidad de la traducción.
