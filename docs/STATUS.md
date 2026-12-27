@@ -19,12 +19,15 @@ Actualizado: 2026-12-27
   - La hipótesis de "81.077 entradas de 8 bytes con 18 huecos" **no se sostiene** al inspeccionar el archivo: arranca con una cabecera de `0xC0` bytes y un bloque con cabecera `count=15240` + tabla de offsets/longitudes empaquetados (24 bits offset / 8 bits longitud) + datos comprimidos; no hay una tabla simple de mapeo de códigos.
   - `sfont.itp` (128×256, textura indexada) contiene glifos latinos ASCII y filas inferiores vacías; `ascii.itp` (128×128) y `black/white.itp` (16×16) también se decodifican con `patcher/itp.py`.
   - `tools/psp_font_es.py` es solo una propuesta tentativa; **los glifos acentuados todavía no están resueltos ni verificados en PPSSPP**.
-- **Traducción (borradores IA, sin revisión humana)** (`python tools/check_es_batch.py translation/es/scripts/*.json` → 0 problemas):
-  - `translation/es/scripts/e1100.json`: **22/22 spans** (diálogos secundarios de la nave). Completo.
-  - `translation/es/scripts/e1110.json`: **392/426 spans** (secuencia del banquete). Pendientes: 9 líneas con ruby (`9089`, `10362`, `17875`, `22836`, `25436`, `32749`, `32823`, `36585`, `37202`), 12 líneas de cofres con placeholders `\x1f` y 13 cadenas vacías.
-  - `translation/es/scripts/e1111.json`: **109/126 spans** (secuencia de la sala privada). Pendientes: 2 líneas con ruby (`13117`, `15200`), 2 menús de contraseña con letras fullwidth (`6640`, `7369`) y 13 cadenas vacías.
-  - `translation/es/scripts/e1210.json`: **117/121 spans** (escena de Kevin y Ries en la Merkava). Pendientes: 3 líneas con ruby (`5134`, `7170`, `8305`) y 1 cadena vacía (`10741`).
-  - Total: **640 cadenas** traducidas JP→ES neutro con códigos de control preservados; la POC aún no se reconstruyó con este lote ampliado (pendiente de PC libre para PPSSPP).
+- **Traducción (borradores IA, sin revisión humana)** (validado con `python tools/check_es_batch.py` → 0 problemas):
+  - `e1100.json`: 22/22 spans. Completo.
+  - `e1110.json`: 392/426 spans (pendientes: 9 ruby, 12 cofres con placeholders, 13 vacías).
+  - `e1111.json`: 109/126 spans (pendientes: 2 ruby, 2 menús fullwidth de contraseña, 13 vacías).
+  - `e1210.json`: 117/121 spans (pendientes: 3 ruby, 1 vacía).
+  - `e0610.json`: 40/40 spans. Completo.
+  - `e0700.json`: 39/39 spans. Completo.
+  - `e0811.json`: 17/24 spans (pendientes: 1 ruby, 1 cofre con placeholder, 5 vacías).
+  - Total: **736 cadenas** traducidas JP→ES neutro con códigos de control preservados; la POC aún no se reconstruyó con este lote ampliado (pendiente de PC libre para PPSSPP).
 - **Pistas de fuente (experimentos locales, no commiteados)**:
   - `sfont.itp` es un atlas indexado 128×256 con glifos ASCII 8×16 (filas 4–9) y filas vacías; se pudo decodificar/modificar/reencodear (tipo 1005, `encode_falcom3`) y dibujar los 16 glifos `áéíóúüñÁÉÍÓÚÜÑ¿¡`, pero **los diálogos no usan `sfont.itp`** (al probar placeholders ASCII en diálogo se mostró el carácter ASCII original), por lo que parece destinado a menús/guardado u otra UI.
   - `ucs2jis.bin` mapea Latin-1 (`á`→JIS `0x2957`→SJIS `0x8576`, etc.), pero al insertar esos bytes en el diálogo el juego muestra un punto `•`: **`pspfont.dat` no trae esos glifos**.

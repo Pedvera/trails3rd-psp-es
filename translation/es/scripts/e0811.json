@@ -1,0 +1,25 @@
+{
+  "file": "e0811.bin",
+  "scope": "Interlude closing scenes (draft; 1 ruby line + 1 chest line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim.",
+  "strings": {
+    "e0811.bin:1069": "Personaje enmascarado",
+    "e0811.bin:7483": "\\x07\\x00#20YEpisodio \\\"La muchacha del paraíso\\\" - Fin -\\x02",
+    "e0811.bin:8100": "Mayor Müller",
+    "e0811.bin:8114": "\\x07\\x00#277FLa luna de Liberl...\\x01¿no volveré a verla?...\\x02\\x03La verdad es que la echaré algo de menos.\\x02",
+    "e0811.bin:8193": "Príncipe Olivert",
+    "e0811.bin:8211": "\\x07\\x00#031FJe, je, parece que por fin\\x01empiezas a entender qué es\\x01el buen gusto.\\x02\\x03#030FBueno, esforcémonos para\\x01poder volver a verla.\\x02\\x03Los dos, mientras vivamos.\\x02",
+    "e0811.bin:8377": "Mayor Müller",
+    "e0811.bin:8391": "\\x07\\x00#278FJe, tienes razón.\\x02",
+    "e0811.bin:8480": "\\x07\\x00#40WA la mañana siguiente──\\x02",
+    "e0811.bin:9022": "Estelle",
+    "e0811.bin:9032": "\\x07\\x00#1008F#20A¡Ah, fuegos artificiales...!\\x01¡Qué bonitos!\\x02",
+    "e0811.bin:9097": "Estelle",
+    "e0811.bin:9107": "\\x07\\x00#1001F#20AAh, mira, otra vez...\\x02",
+    "e0811.bin:9419": "\\x07\\x0c#40WOye, Estelle...\\x02",
+    "e0811.bin:9485": "\\x07\\x00#20YEpisodio \\\"La noche de la celebración\\\" - Fin -\\x02",
+    "e0811.bin:9606": "\\x06\\x07\\x02Menú \\\"Satisfacción\\\"\\x07\\x00: receta aprendida.\\x02",
+    "e0811.bin:9666": "\\x07\\x023500 miras\\x07\\x00 obtenidas.\\x02"
+  }
+}
