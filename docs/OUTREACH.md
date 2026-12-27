@@ -4,6 +4,8 @@ Objetivo: conseguir ayuda para (a) traducción JP→ES y revisión, (b) alguien 
 
 **Regla de oro:** no pedir ni compartir ISOs, juegos, ejecutables ni archivos del guion original. Cada persona trabaja sobre su propia copia legal.
 
+**Issue de colaboración del repo:** https://github.com/Pedvera/trails3rd-psp-es/issues/1
+
 ## Comunidades activas (revisar reglas de autopromoción antes de postear)
 
 | Lugar | Idioma | Por qué | Enlace |
