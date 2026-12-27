@@ -1,0 +1,30 @@
+{
+  "file": "e1100.bin",
+  "scope": "Prologue side dialogues on the ship (draft)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; max 3 lines per page.",
+  "strings": {
+    "e1100.bin:7579": "¡¡Aaaaaaah!!\\x02",
+    "e1100.bin:7605": "¡Que alguien me ayude...!\\x02",
+    "e1100.bin:7636": "Aun así, el precio del billete\\x01no era nada barato.\\x02",
+    "e1100.bin:7693": "Me he gastado todos mis\\x01ahorros, conseguidos vendiendo\\x01fotos poco a poco.\\x02",
+    "e1100.bin:7759": "Lusitania...\\x01¡Hoy pienso disfrutar a tope\\x01de la noche contigo!\\x02",
+    "e1100.bin:7841": "¿Q-qué ocurre...!?\\x02",
+    "e1100.bin:7867": "...¿N-nos vamos a estrellar...?\\x01¡¿Es eso, Lusitania?!\\x02",
+    "e1100.bin:7932": "Kevin Graham",
+    "e1100.bin:7949": "#1079F(Ah, un pasajero que no escapó.)\\x02\\x03#1075F(Me suena su cara de algo,\\x01  ...pero bueno, lo dejo.)\\x02",
+    "e1100.bin:8059": "¡Uooooh, Lusitania...!\\x01¡Qué grandiosa y hermosa eres!\\x02",
+    "e1100.bin:8120": "Con 1000 arges de velocidad\\x01máxima, es modesta, pero...\\x02",
+    "e1100.bin:8171": "En fin, me enamoró tu tamaño.\\x02",
+    "e1100.bin:8207": "Y es que, según dicen, caben\\x01hasta 1000 personas.\\x02",
+    "e1100.bin:8287": "Me alegra muchísimo haber\\x01podido encontrarme hoy aquí.\\x02",
+    "e1100.bin:8338": "Pero si mi padre nos ve...\\x02",
+    "e1100.bin:8383": "Ehh, disculpe por\\x01llamarle así de repente...\\x02",
+    "e1100.bin:8432": "Pero es que tenía muchas ganas\\x01de verle...\\x02",
+    "e1100.bin:8488": "Eh, ¿y por eso vino\\x01expresamente a esta nave...?\\x02",
+    "e1100.bin:8558": "N-no podemos.\\x01Si mi padre nos ve...\\x02",
+    "e1100.bin:8632": "Ja, ja, sé que por mi posición\\x01esto es algo difícil.\\x02",
+    "e1100.bin:8687": "Pero solo hoy...\\x01déjeme fingir ser alguien más.\\x02",
+    "e1100.bin:8746": "Solo mientras lleve esta máscara...\\x02"
+  }
+}
