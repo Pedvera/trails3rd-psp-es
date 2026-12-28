@@ -44,8 +44,9 @@ Actualizado: 2026-12-28
   - `m7400.json`: 57/62 (1 ruby, 4 vacías).
   - `m7407.json`: 49/52 (2 ruby, 1 vacía).
   - `m5615.json`: 43/47 (2 ruby, 1 cofre, 1 vacía).
-  - Total: **1998 cadenas** traducidas JP→ES neutro (26 scripts).
-  - **Sesión silenciosa 2026-12-27/28**: archivos nuevos `e0110`, `e0710`, `e0810`, `e0900`, `m3201` y ampliación de `e0710`; continuación 2026-12-28: `m3101` (58 cadenas), `m3112` (47), `m3100` (23), `m3102` (33), `m4110` (55), `m4112` (71), `m5505` (67), `m7005` (56), `m7107` (72), `m7100` (83), `m7200` (62), `m7400` (57), `m7407` (49) y `m5615` (43). Todos los borradores quedan pendientes de revisión humana.
+  - `m5503.json`: 50/63 (4 cofres, 8 vacías, 1 menú fullwidth).
+  - Total: **2048 cadenas** traducidas JP→ES neutro (27 scripts).
+  - **Sesión silenciosa 2026-12-27/28**: archivos nuevos `e0110`, `e0710`, `e0810`, `e0900`, `m3201` y ampliación de `e0710`; continuación 2026-12-28: `m3101` (58 cadenas), `m3112` (47), `m3100` (23), `m3102` (33), `m4110` (55), `m4112` (71), `m5505` (67), `m7005` (56), `m7107` (72), `m7100` (83), `m7200` (62), `m7400` (57), `m7407` (49), `m5615` (43) y `m5503` (50). Todos los borradores quedan pendientes de revisión humana.
 - **Fuente y atlas (verificado en PPSSPP)**:
   - `data_3rd/start.dat` es un paquete precargado con 144 entradas; el juego carga desde ahí `sfont.itp` (crudo) y `pspfont.dat` (comprimido con FALCOM3; descomprime idéntico a `system/pspfont.dat`). Editar solo `system/sfont.itp` no surte efecto.
   - `tools/sfont_es.py` decodifica `sfont.itp` (ITP 1005, 128×256, celdas ASCII 8×16), dibuja 16 glifos españoles en huecos de símbolos ASCII no usados y reencoda (AFastMode2 + FALCOM3). Mapeo: `~ á`, `` ` é ``, `| í`, `{ ó`, `} ú`, `\ ü`, `^ ñ`, `& Á`, `+ É`, `< Í`, `> Ó`, `@ Ú`, `$ Ü`, `= Ñ`, `% ¿`, `* ¡`.
