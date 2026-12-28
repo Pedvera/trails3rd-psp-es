@@ -20,20 +20,18 @@ Actualizado: 2026-12-27
   - `sfont.itp` (128×256, textura indexada) contiene glifos latinos ASCII y filas inferiores vacías; `ascii.itp` (128×128) y `black/white.itp` (16×16) también se decodifican con `patcher/itp.py`.
   - `tools/psp_font_es.py` es solo una propuesta tentativa; **los glifos acentuados todavía no están resueltos ni verificados en PPSSPP**.
 - **Traducción (borradores IA, sin revisión humana)** (validado con `python tools/check_es_batch.py` → 0 problemas):
-  - `e1100.json`: 22/22 spans. Completo.
-  - `e1110.json`: 392/426 spans (pendientes: 9 ruby, 12 cofres con placeholders, 13 vacías).
-  - `e1111.json`: 109/126 spans (pendientes: 2 ruby, 2 menús fullwidth de contraseña, 13 vacías).
-  - `e1210.json`: 117/121 spans (pendientes: 3 ruby, 1 vacía).
-  - `e0610.json`: 40/40 spans. Completo.
-  - `e0700.json`: 39/39 spans. Completo.
-  - `e0811.json`: 17/24 spans (pendientes: 1 ruby, 1 cofre con placeholder, 5 vacías).
-  - Total: **736 cadenas** traducidas JP→ES neutro con códigos de control preservados; la POC aún no se reconstruyó con este lote ampliado (pendiente de PC libre para PPSSPP).
-- **Pistas de fuente (experimentos locales, no commiteados)**:
-  - `sfont.itp` es un atlas indexado 128×256 con glifos ASCII 8×16 (filas 4–9) y filas vacías; se pudo decodificar/modificar/reencodear (tipo 1005, `encode_falcom3`) y dibujar los 16 glifos `áéíóúüñÁÉÍÓÚÜÑ¿¡`, pero **los diálogos no usan `sfont.itp`** (al probar placeholders ASCII en diálogo se mostró el carácter ASCII original), por lo que parece destinado a menús/guardado u otra UI.
-  - `ucs2jis.bin` mapea Latin-1 (`á`→JIS `0x2957`→SJIS `0x8576`, etc.), pero al insertar esos bytes en el diálogo el juego muestra un punto `•`: **`pspfont.dat` no trae esos glifos**.
-  - El renderizado de diálogos depende de `pspfont.dat`; su formato sigue sin descifrarse.
-- **Entorno local**: PPSSPP en `E:\Games\Emuladores\PPSSPP\PPSSPPWindows64.exe`; ISO en `E:\proyectos\Trails_in_the_sky_3\`.
-
+  - `e0110.json`: 204/211 spans (1 cofre con placeholder, 6 vacías).
+  - `e0610.json`: 40/40. `e0700.json`: 39/39. `e1100.json`: 22/22.
+  - `e0811.json`: 17/24 (1 ruby, 1 cofre, 5 vacías).
+  - `e1110.json`: 392/426 (9 ruby, 12 cofres, 13 vacías).
+  - `e1111.json`: 109/126 (2 ruby, 2 menús fullwidth, 13 vacías).
+  - `e1210.json`: 117/121 (3 ruby, 1 vacía).
+  - Total: **940 cadenas** traducidas JP→ES neutro.
+- **Fuente y atlas (verificado en PPSSPP)**:
+  - `data_3rd/start.dat` es un paquete precargado con 144 entradas; el juego carga desde ahí `sfont.itp` (crudo) y `pspfont.dat` (comprimido con FALCOM3; descomprime idéntico a `system/pspfont.dat`). Editar solo `system/sfont.itp` no surte efecto.
+  - `tools/sfont_es.py` decodifica `sfont.itp` (ITP 1005, 128×256, celdas ASCII 8×16), dibuja 16 glifos españoles en huecos de símbolos ASCII no usados y reencoda (AFastMode2 + FALCOM3). Mapeo: `~ á`, `` ` é ``, `| í`, `{ ó`, `} ú`, `\ ü`, `^ ñ`, `& Á`, `+ É`, `< Í`, `> Ó`, `@ Ú`, `$ Ü`, `= Ñ`, `% ¿`, `* ¡`.
+  - `work/prueba_sfont_start.iso`: `start.dat` reconstruido con el atlas modificado + scripts con esos códigos de un byte. Verificado en PPSSPP: «Anfitrión», «¡Exacto!», «años», «¿verdad?» se ven con tildes, eñe y signos ¿¡ correctos (estos últimos rotados 180°).
+  - Pantalla de título: usa `c_title0.it3` (escena) y `c_title1.itp` cargados desde `start.dat`; probar de editar `c_title0/5/6.itp` de `visual/` no mostró cambios. Crédito en title screen pendiente.
 - **Prueba de concepto verificada en PPSSPP (2026-12-27)**:
   - `work/prueba_prologo.iso` generada con `python tools/build_test_iso.py --iso <ISO original> --batch translation/es/scripts/e1110.json translation/es/scripts/e1210.json --output work/prueba_prologo.iso`.
   - Verificada con 2 scripts reinsertados: `e1110.bin` (apertura del prólogo: discurso del anfitrión y primera conversación con el caballero enmascarado, entonces 17 cadenas) y `e1210.bin` (escena de Kevin y Ries, 26 cadenas). Total 43 cadenas; validación de códigos de control con `tools/check_es_batch.py`: 0 problemas.
