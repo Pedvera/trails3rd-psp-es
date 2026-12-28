@@ -22,13 +22,13 @@ Actualizado: 2026-12-27
 - **Traducción (borradores IA, sin revisión humana)** (validado con `python tools/check_es_batch.py` → 0 problemas):
   - `e0110.json`: 204/211 (1 cofre, 6 vacías).
   - `e0610.json`: 40/40. `e0700.json`: 39/39. `e1100.json`: 22/22.
-  - `e0710.json`: 76/117 (parte 1; pendientes 1 ruby, resto de la escena).
+  - `e0710.json`: 116/117 (pendiente: 1 línea ruby).
   - `e0811.json`: 17/24 (1 ruby, 1 cofre, 5 vacías).
   - `e0900.json`: 48/53 (3 ruby, 1 vacía, 1 nota de desarrollo).
   - `e1110.json`: 392/426 (9 ruby, 12 cofres, 13 vacías).
   - `e1111.json`: 109/126 (2 ruby, 2 menús fullwidth, 13 vacías).
   - `e1210.json`: 117/121 (3 ruby, 1 vacía).
-  - Total: **1064 cadenas** traducidas JP→ES neutro.
+  - Total: **1104 cadenas** traducidas JP→ES neutro.
 - **Fuente y atlas (verificado en PPSSPP)**:
   - `data_3rd/start.dat` es un paquete precargado con 144 entradas; el juego carga desde ahí `sfont.itp` (crudo) y `pspfont.dat` (comprimido con FALCOM3; descomprime idéntico a `system/pspfont.dat`). Editar solo `system/sfont.itp` no surte efecto.
   - `tools/sfont_es.py` decodifica `sfont.itp` (ITP 1005, 128×256, celdas ASCII 8×16), dibuja 16 glifos españoles en huecos de símbolos ASCII no usados y reencoda (AFastMode2 + FALCOM3). Mapeo: `~ á`, `` ` é ``, `| í`, `{ ó`, `} ú`, `\ ü`, `^ ñ`, `& Á`, `+ É`, `< Í`, `> Ó`, `@ Ú`, `$ Ü`, `= Ñ`, `% ¿`, `* ¡`.
