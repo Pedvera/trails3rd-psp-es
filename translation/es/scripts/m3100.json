@@ -1,0 +1,31 @@
+{
+  "file": "m3100.bin",
+  "scope": "Fortress approach and warning sign (draft; 1 fullwidth menu + 1 empty string pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; max 3 lines per page.",
+  "strings": {
+    "m3100.bin:1502": "#119F#6PAh, ya veo...\\x02\\x03#118F«La fortaleza inexpugnable»...\\x01Así que es exactamente este lugar.\\x02",
+    "m3100.bin:2432": "#1802F#12PKevin...\\x01¿Qué es ese lugar tan imponente?\\x02",
+    "m3100.bin:2479": "#1065F#6PLa fortaleza de Leiston...\\x01Creo que es la base del Ejército del Reino.\\x02\\x03#1063FAdemás, parece que están\\x01deseando darnos la bienvenida.\\x02",
+    "m3100.bin:2578": "#1443F#12P...Eso parece.\\x02",
+    "m3100.bin:2613": "#1065F#6PLa fortaleza de Leiston...\\x01Creo que era la base del Ejército del Reino.\\x02\\x03#1063FAdemás, parece que están\\x01deseando darnos la bienvenida.\\x02",
+    "m3100.bin:2722": "#119F#6PJe, je, esto es mucho.\\x02\\x03Quienes nos esperan deben de ser\\x01formidables, sin duda...\\x02\\x03#110F...Parece que tendremos que atacar\\x01con la determinación de jugarnos la vida.\\x02",
+    "m3100.bin:2863": "#1020F#12PC-cierto...\\x02",
+    "m3100.bin:2907": "#1162F#12P...Sí, es verdad...\\x02",
+    "m3100.bin:2957": "#1525F#12POpino lo mismo...\\x02",
+    "m3100.bin:2995": "#074F#12P...Sin duda.\\x02",
+    "m3100.bin:3038": "#1317F#12PE-esto ya es demasiado,\\x01es hacer trampa...\\x02",
+    "m3100.bin:3101": "#1502F#12PParece que será\\x01una batalla dura...\\x02",
+    "m3100.bin:3162": "#178F#12PNunca pensé que visitaría\\x01este lugar así...\\x02",
+    "m3100.bin:3232": "#1545F#12PJe...\\x01bastante interesante.\\x02",
+    "m3100.bin:3291": "#278F#12PLa base del Ejército de Liberl,\\x01considerada inexpugnable...\\x02\\x03#277FVeremos qué tan sólida es su defensa.\\x02",
+    "m3100.bin:3394": "#413F#12PUf, de este lugar solo tengo\\x01malos recuerdos...\\x02",
+    "m3100.bin:3472": "#051F#12PJe, ya me toca otra vez\\x01meterme en este sitio.\\x02",
+    "m3100.bin:3544": "#065F#12P¿O-otra vez tendremos que\\x01luchar contra soldados...?\\x02",
+    "m3100.bin:3626": "#1306F#12PJe, je...\\x01me está empezando a emocionar.\\x02",
+    "m3100.bin:3928": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m3100.bin:4242": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m3100.bin:4288": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m3100.bin:5509": "\\x07\\x05    ¡ADVERTENCIA!    \\x01Prohibido tomar fotografías en zona militar.\\x02"
+  }
+}
