@@ -1,0 +1,33 @@
+{
+  "file": "t4132.bin",
+  "scope": "Grancel hotel reception and corridor (draft; 1 empty string pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; lines reused from t4131 where duplicated.",
+  "strings": {
+    "t4132.bin:358": "El otro día vinieron unas personas\\x01vestidas con trajes negros...\\x02",
+    "t4132.bin:419": "Dicen que buscaban a alguien.\\x02",
+    "t4132.bin:449": "Mmm, hay algo que no me termina de convencer...\\x02",
+    "t4132.bin:488": "Vaya, cliente, ¿se aloja aquí?\\x02",
+    "t4132.bin:520": "Lo sentimos mucho.\\x02",
+    "t4132.bin:544": "En este hotel, el registro de entrada\\x01es a partir de las tres.\\x02",
+    "t4132.bin:672": "Por cierto, hace un momento\\x01vinieron unos hombres sospechosos...\\x02",
+    "t4132.bin:729": "Ese ambiente tan tenso...\\x02",
+    "t4132.bin:757": "...No, no puede ser...\\x02",
+    "t4132.bin:790": "Tengo una cita para reunirme\\x01con alguien ahora.\\x02",
+    "t4132.bin:835": "Y pensé en aprovechar también\\x01para hacer un reportaje sobre Liberl.\\x02",
+    "t4132.bin:892": "Después de todo, el Reino de Liberl\\x01es famoso por haber rechazado a esa\\x01gran potencia, Erebonia.\\x02",
+    "t4132.bin:976": "¿De dónde habrá salido esa\\x01«fuerza oculta»...?\\x02",
+    "t4132.bin:1025": "Je, je, me interesa mucho.\\x02",
+    "t4132.bin:1066": "Vaya, ¿y ustedes son...?\\x02",
+    "t4132.bin:1108": "Son unos pasos que no me resultan familiares.\\x01¿Es la primera vez que nos vemos?\\x02",
+    "t4132.bin:1171": "#1643FS-sí.\\x01Creo que sí...\\x02",
+    "t4132.bin:1214": "#1653FEsto... ¿acaso...?\\x02\\x03#1650F¿Tiene algún problema\\x01de visión?\\x02",
+    "t4132.bin:1289": "Sí, así es.\\x01Estoy completamente ciego de ambos ojos.\\x02",
+    "t4132.bin:1350": "Pero... qué combinación tan curiosa.\\x01Una de ustedes es bracer, ¿verdad?\\x02",
+    "t4132.bin:1465": "Ja, ja, se nota.\\x01Tienen el mismo aire que un bracer que conozco.\\x02",
+    "t4132.bin:1526": "Cuando se pierde la vista, resulta que\\x01se ven mejor las cosas invisibles.\\x02",
+    "t4132.bin:1587": "#1643F¿E-en serio...?\\x02",
+    "t4132.bin:1617": "#1650F¿De veras...?\\x02",
+    "t4132.bin:1703": "\\x07\\x05       Oficina       \\x01※Se ruega a las personas ajenas al personal que no entren.\\x02"
+  }
+}
