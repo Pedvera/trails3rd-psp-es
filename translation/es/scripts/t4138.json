@@ -1,0 +1,29 @@
+{
+  "file": "t4138.bin",
+  "scope": "Olivier and Mueller departure from Liberl (draft; 1 empty string pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved.",
+  "strings": {
+    "t4138.bin:423": "\\x07\\x05Un tiempo después de que concluyera\\x01el incidente del «Anillo Radiante»...\\x02\\x03Como siguiendo los pasos de los compañeros\\x01que partieron hacia una nueva vida...\\x02\\x03He aquí que otro joven se disponía\\x01a abandonar Liberl.\\x02",
+    "t4138.bin:759": "#1100F¿N-no me diga que usted...?\\x02\\x03...¡N-no! Que Su Alteza\\x01el príncipe Olivier fuera...\\x02\\x03Aunque no tuve ocasión de ver\\x01su rostro en persona,\\x01le ruego que perdone mis muchas faltas de respeto.\\x02",
+    "t4138.bin:918": "#030F#5PJa, ja, ja.\\x01No se achique tanto.\\x02\\x03La culpa es mía por ocultar\\x01mi identidad, y usted,\\x01señor embajador, no tiene ninguna responsabilidad.\\x02",
+    "t4138.bin:1051": "#1100FLe agradezco sus palabras...\\x02\\x03Aun así, ocultar su identidad\\x01y recorrer el reino de incógnito...\\x02\\x03Por suerte no le pasó nada,\\x01pero estuvo a punto de convertirse en un incidente internacional.\\x02\\x03No, le guardo rencor... Su Alteza.\\x02",
+    "t4138.bin:1235": "#030F#5PJe, pero gracias a eso pude aprender\\x01sabiduría viva que jamás habría obtenido\\x01de los libros.\\x02\\x03Además, pienso volver de vez en cuando,\\x01así que contaré con su hospitalidad\\x01cuando llegue el momento.\\x02",
+    "t4138.bin:1463": "#1100F¿¡Q-qué dice!?\\x02",
+    "t4138.bin:1516": "#030F#5P¿Por qué no vamos juntos\\x01a algún balneario termal?\\x02\\x03Je, invitar a la embajadora Elsa\\x01de la República tampoco está mal...\\x02",
+    "t4138.bin:1663": "#1100FO-oh, Su Alteza...\\x02",
+    "t4138.bin:1715": "#270F#2PEjem, embajador...\\x02\\x03Si se toma todo lo que dice al pie de la letra,\\x01se le irá el día en ello.\\x02\\x03Y bien, sobre lo que le pedimos antes,\\x01nuestro regreso al país.\\x02",
+    "t4138.bin:1858": "#1100FAh, sí...\\x01Haré los arreglos para una nave aérea de inmediato.\\x02\\x03Si es una nave rápida para diplomáticos,\\x01creo que podrá estar lista mañana.\\x02",
+    "t4138.bin:1958": "#030F#5PJe, te lo agradezco.\\x02",
+    "t4138.bin:1997": "#1100FNo, poder ser útil a Su Alteza\\x01es más bien un placer para mí.\\x02\\x03Además, justo después de que\\x01la tensión en la frontera aumentara así...\\x02\\x03Como dice Su Alteza,\\x01quizá sea más prudente no usar\\x01una nave militar...\\x02",
+    "t4138.bin:2325": "#270F#6PEso dijo el embajador, pero...\\x02\\x03En realidad...\\x01¿de qué está alerta?\\x02",
+    "t4138.bin:2406": "#030F#2PJe, je, solo me he adelantado a descartar\\x01la posibilidad de un accidente fortuito.\\x02\\x03Con mi actuación de esta vez,\\x01la facción belicista del Ejército Imperial quedó completamente desacreditada.\\x02\\x03En sus manos, no sería extraño\\x01que tramaran cualquier cosa.\\x02",
+    "t4138.bin:2585": "#270F#6PUn asesinato disfrazado de accidente...\\x02\\x03¿Así que también es posible eso?\\x02",
+    "t4138.bin:2653": "#030F#2PNo creo que ese paciente canciller\\x01sea tan impaciente.\\x02\\x03Pero, si yo estuviera en su lugar,\\x01quizá aprovecharía esta oportunidad.\\x02\\x03...Simplemente se me ocurrió eso.\\x02",
+    "t4138.bin:2813": "#270F#6P...................\\x02\\x03La 7.ª División a la que pertenezco\\x01está de tu lado...\\x02\\x03En caso de emergencia, estamos listos\\x01para actuar de inmediato.\\x02",
+    "t4138.bin:2943": "#030F#2PMe alegra mucho oírlo, pero...\\x02",
+    "t4138.bin:2997": "#030F#2PPero, amigo mío...\\x01si actuamos torpemente aquí,\\x01caeremos justo en la trampa del enemigo.\\x02\\x03En una pelea callejera,\\x01el que saca primero el arma es el que está mal.\\x02\\x03Si yo acudiera a unidades armadas,\\x01sería ni más ni menos que una conspiración de rebelión.\\x02",
+    "t4138.bin:3185": "#270F#6PCierto...\\x02\\x03Tanto preparativo defensivo podría hacernos\\x01acabar acorralados.\\x02\\x03¿Habrá casos en que no hacer nada\\x01sea la mejor defensa?\\x02",
+    "t4138.bin:3325": "#030F#2PJe, exactamente.\\x02\\x03Si el enemigo no conoce nuestra postura,\\x01tampoco sabe cómo actuar.\\x02\\x03Primero regresaremos a la capital imperial\\x01e informaremos a su majestad el Emperador\\x01la verdad del incidente que vimos en Liberl...\\x02\\x03Después decidiremos las medidas\\x01según cómo se muevan.\\x02"
+  }
+}
