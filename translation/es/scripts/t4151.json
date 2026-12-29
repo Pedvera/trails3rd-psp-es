@@ -1,0 +1,25 @@
+{
+  "file": "t4151.bin",
+  "scope": "Kevin and Ries at the Grancel market (draft; no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved.",
+  "strings": {
+    "t4151.bin:610": "#1068F#6PNo pensé que de verdad\\x01ibas a comprar todo lo que quedaba...\\x02\\x03Hasta la dependienta de la tienda\\x01se quedó impresionada, ¿eh?\\x02",
+    "t4151.bin:707": "#1442F#4PTambién es una bendición de la Diosa.\\x02\\x03Si van a sobrar y tirarlos,\\x01mejor los aprovecho.\\x02",
+    "t4151.bin:797": "#1840F#6PAun así...\\x02\\x03No estarás gastando el sueldo de los caballeros\\x01solo en comida, ¿o sí?\\x02",
+    "t4151.bin:893": "#1447F#4P...No hace falta preocuparse.\\x02\\x03No hay muchas mujeres que amen\\x01las ofertas flash como yo.\\x02",
+    "t4151.bin:971": "#1840F#6PAy... bueno, como quieras.\\x02\\x03#1068FPero yo también tengo\\x01una pinta bastante sospechosa...\\x02\\x03Aunque comprar todas las sobras\\x01con ese hábito de hermana...\\x02",
+    "t4151.bin:1126": "#1801F#4PKevin, cállate.\\x02\\x03#1447F...Ya es casi la hora,\\x01vamos al muelle de embarque.\\x02\\x03Mi estómago está dando alaridos.\\x02",
+    "t4151.bin:1238": "#1840F#6PSí, sí...\\x02",
+    "t4151.bin:1293": "#1063F#6P........................\\x02",
+    "t4151.bin:1332": "#1444F#4P¿Qué pasa...?\\x02",
+    "t4151.bin:1534": "#1801F#4P........................\\x02",
+    "t4151.bin:1573": "#1840F#6P(...Parece que ya no es momento\\x01  de comerse el pan con calma.)\\x02",
+    "t4151.bin:1647": "#1446F#4P(...Imperdonable...)\\x02\\x03#1801F(Aunque no sé quién sea,\\x01  ¿puedo dejarlo medio muerto...?)\\x02",
+    "t4151.bin:1767": "#1068F#6P(...Entiendo cómo te sientes,\\x01  pero cálmate.)\\x02\\x03#1060F(Aun así,\\x01  qué manera tan torpe de seguirnos...)\\x02",
+    "t4151.bin:1872": "#1443F#4P(Como un aficionado con un poco de experiencia...)\\x02\\x03(Pero parece que tienen entrenamiento.)\\x02",
+    "t4151.bin:1949": "#1065F#6P(Qué fastidio...)\\x02\\x03#1063F(No hay remedio.\\x01  Mejor olvidarse del último vuelo.)\\x02",
+    "t4151.bin:2025": "#1443F#4P(¿Los enfrentamos en algún lugar...?)\\x02",
+    "t4151.bin:2066": "#1075F#6P(Sí...)\\x02\\x03#1060F(Para momentos así\\x01  hay un lugar perfecto.)\\x02"
+  }
+}
