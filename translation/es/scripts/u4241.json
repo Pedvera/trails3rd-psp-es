@@ -1,0 +1,26 @@
+{
+  "file": "u4241.bin",
+  "scope": "Phantasma: the elevator to the underground ruins (draft; 4 fullwidth menu/UI lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI and empty lines left untranslated.",
+  "strings": {
+    "u4241.bin:643": "#1444F#6P¿Esto es...?\\x01¿Un ascensor?\\x02",
+    "u4241.bin:689": "#173F#11PSí, sirve para bajar a las ruinas\\x01que están a 500 arge bajo tierra...\\x02\\x03#178F...Qué raro.\\x02",
+    "u4241.bin:784": "#1067F#6PSí... es cierto.\\x02",
+    "u4241.bin:829": "#270F#11P¿Hay algo extraño?\\x02",
+    "u4241.bin:900": "#1063F#6PCuando vine por primera vez a Liberl,\\x01fue Julia quien me trajo\\x01a este lugar...\\x02\\x03En aquel entonces esta sala\\x01no debería estar tan desordenada.\\x02",
+    "u4241.bin:1079": "#1504F#11P¿Algo le resulta extraño...?\\x02",
+    "u4241.bin:1130": "#064F#11P¿Q-qué pasa?\\x02",
+    "u4241.bin:1184": "#213F#11P¿Qué tiene de raro?\\x02",
+    "u4241.bin:1249": "#1063F#6PCuando vine por primera vez a Liberl,\\x01fue Julia quien me trajo\\x01a este lugar...\\x02\\x03En aquel entonces esta sala\\x01no debería estar tan desordenada.\\x02",
+    "u4241.bin:1432": "#176F#11PSí, que yo sepa,\\x01este lugar quedó ordenado\\x01y luego bajo llave.\\x02\\x03#178FMás bien,\\x01este ambiente es como...\\x02",
+    "u4241.bin:1575": "#1503F#11PComo si aún estuviera tal como\\x01en el incidente del golpe de estado...\\x02\\x03#1502FCiertamente, da esa impresión.\\x02",
+    "u4241.bin:1709": "#065F#11PNo lo recuerdo\\x01muy bien, pero...\\x02\\x03es como cuando estábamos juntos\\x01durante el golpe de estado...\\x02",
+    "u4241.bin:1820": "#176F#11PSí... tengo la misma impresión.\\x02",
+    "u4241.bin:1862": "#176F#11PSí... que yo sepa,\\x01este lugar quedó ordenado\\x01y luego bajo llave.\\x02\\x03#178F...Más bien...\\x02\\x03siento como si hubiéramos vuelto\\x01al incidente del golpe de estado.\\x02",
+    "u4241.bin:2037": "#1802F#6P¿Quiere decir...\\x01que el tiempo retrocedió?\\x02",
+    "u4241.bin:2091": "#175F#11PNo, por más que sea\\x01eso es imposible.\\x02\\x03Ojalá sea solo una confusión...\\x02",
+    "u4241.bin:2183": "#1063F#6P…………………………………\\x02\\x03#1065F...En cualquier caso,\\x01si confiamos en la guía del fantasma,\\x01parece que no queda más que avanzar.\\x02\\x03#1060FPreparemos el ánimo y\\x01bajemos al subterráneo.\\x02",
+    "u4241.bin:2347": "#172F#11P¡Sí...!\\x02"
+  }
+}

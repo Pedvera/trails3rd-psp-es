@@ -1,0 +1,31 @@
+{
+  "file": "u4100.bin",
+  "scope": "Phantasma: returning to a changed Grancel (draft; 4 menu/UI lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI and empty lines left untranslated.",
+  "strings": {
+    "u4100.bin:1319": "#1079F#6P¡Ah...!\\x02",
+    "u4100.bin:1597": "#1078F#5PLa estatua del halcón blanco...\\x01¡¿Eso significa que estamos...?!\\x02",
+    "u4100.bin:1655": "#171F#5PNo hay duda...\\x01¡Estamos en el distrito sur de Grancel!\\x02",
+    "u4100.bin:1706": "#067F#5PQué bien...\\x01¡Hemos podido volver...!\\x02",
+    "u4100.bin:1801": "#1444F#5P………………………………\\x02",
+    "u4100.bin:1989": "#1079F#5POye, Ries.\\x01¿Por qué pones esa cara de asombro?\\x02",
+    "u4100.bin:2053": "#1802F#5PSí...\\x01Quisiera preguntarte algo.\\x02\\x03¿La puerta de Grancel siempre tiene\\x01un ambiente tan inquietante...?\\x02",
+    "u4100.bin:2158": "#1064F#5P¿Eh...?\\x02",
+    "u4100.bin:2506": "#1069F#5P#4S¡¡!\\x02",
+    "u4100.bin:2690": "#065F#5PA-eso es...\\x02",
+    "u4100.bin:2720": "#177F#5P¿Q-qué es eso...?!\\x02",
+    "u4100.bin:3727": "#065F#5P¿S-soldado acorazado...?!\\x02",
+    "u4100.bin:3767": "#172F#5PE-esto...\\x02\\x03¿Por qué Grancel...?\\x01...¿Por qué la capital está así...?\\x02",
+    "u4100.bin:3848": "#1063F#6P...Esto sí que\\x01fue algo inesperado...\\x02\\x03#1067F¿Pasó algo mientras estábamos allí,\\x01o será...?\\x02",
+    "u4100.bin:3963": "#1446F#6P...Puede que la influencia del «Reino de las Sombras»\\x01haya llegado hasta aquí.\\x02",
+    "u4100.bin:4037": "#177F#5PUgh...\\x01¡Padre Kevin, señorita Ries!\\x02\\x03Disculpen, pero yo\\x01¡iré al castillo de Grancel!\\x02\\x03Me preocupan los ciudadanos,\\x01y también Su Majestad y Su Alteza.\\x02",
+    "u4100.bin:4201": "#1063F#6PEn ese caso,\\x01nosotros también te acompañamos.\\x02\\x03Aunque seas Julia,\\x01actuar sola sería\\x01demasiado peligroso.\\x02",
+    "u4100.bin:4319": "#172F#5PP-pero...\\x02",
+    "u4100.bin:4345": "#1446F#12P...No debemos precipitarnos.\\x02\\x03#1443FEn una situación anómala así,\\x01creo que hay que actuar con calma.\\x02",
+    "u4100.bin:4436": "#175F#5P……………………………\\x02\\x03#176F...Entendido.\\x01Tienen razón.\\x02",
+    "u4100.bin:4512": "#1063F#6PBien... entonces\\x01observemos la ciudad mientras\\x01vamos hacia el castillo.\\x02\\x03Parece que rondan enemigos\\x01bastante peligrosos,\\x01así que vayamos con cuidado.\\x02",
+    "u4100.bin:4683": "#1443F#4P...Entendido.\\x02",
+    "u4100.bin:4708": "#062F#2P¡S-sí!\\x02"
+  }
+}
