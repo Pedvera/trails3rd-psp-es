@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-30T15:36:13-03:00",
-  "updated_display": "30/12/2026 15:36 (-03:00)",
-  "translated_strings": 7847,
-  "translated_scripts": 157,
+  "updated_at": "2026-12-30T15:41:45-03:00",
+  "updated_display": "30/12/2026 15:41 (-03:00)",
+  "translated_strings": 7890,
+  "translated_scripts": 159,
   "total_spans": 23628,
   "total_files": 352,
-  "remaining_spans": 15781,
-  "pct_spans": 33.2,
-  "pct_scripts": 44.6,
+  "remaining_spans": 15738,
+  "pct_spans": 33.4,
+  "pct_scripts": 45.2,
   "by_prefix": [
     {
       "prefix": "m",
       "label": "Historia principal",
-      "strings": 1830,
-      "scripts": 41,
+      "strings": 1853,
+      "scripts": 42,
       "corpus_spans": 5774,
       "corpus_files": 115,
-      "pct": 31.7
+      "pct": 32.1
     },
     {
       "prefix": "t",
       "label": "Puertas y episodios",
-      "strings": 3217,
-      "scripts": 66,
+      "strings": 3237,
+      "scripts": 67,
       "corpus_spans": 8016,
       "corpus_files": 96,
-      "pct": 40.1
+      "pct": 40.4
     },
     {
       "prefix": "u",

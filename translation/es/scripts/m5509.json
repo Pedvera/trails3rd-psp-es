@@ -1,0 +1,31 @@
+{
+  "file": "m5509.bin",
+  "scope": "Phantasma: the changed training ground (draft; 9 chest placeholders, 9 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, ruby, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5509.bin:1915": "\\x07\\x05La energía orbment ya está conectada.\\x02",
+    "m5509.bin:2038": "\\x07\\x05La energía orbment no está conectada.\\x02",
+    "m5509.bin:2110": "\\x07\\x05La compuerta ya está abierta.\\x02",
+    "m5509.bin:2553": "\\x07\\x05Hay una ranura para tarjeta.\\x01Parece que hace falta una tarjeta de autenticación.\\x02",
+    "m5509.bin:2662": "\\x07\\x05La compuerta ya está abierta.\\x02",
+    "m5509.bin:3242": "#1317F#6P¿S-Schera...?\\x02\\x03¿La estructura de este lugar...\\x01no ha cambiado?\\x02",
+    "m5509.bin:3328": "#1534F#12PGià...\\x01así que tú también lo notas.\\x02",
+    "m5509.bin:3408": "#1504F#6P¿La estructura ha cambiado...?\\x02",
+    "m5509.bin:3478": "#812F#12PSí...\\x01siento que la disposición de pasillos\\x01y habitaciones es totalmente distinta.\\x02",
+    "m5509.bin:3547": "#1520F#12PBueno, quizá hicieron reformas\\x01después de que lo usara Anelace.\\x02",
+    "m5509.bin:3641": "#1317F#6P………………………………\\x02",
+    "m5509.bin:3768": "#1079F#6PHmm...?\\x01¿Qué pasa, Anelace?\\x02",
+    "m5509.bin:3816": "#813F#6PE-eh...\\x02\\x03#812FDesde hace un rato tengo\\x01una extraña sensación...\\x02\\x03Puede que la estructura de aquí\\x01haya cambiado desde el entrenamiento.\\x02",
+    "m5509.bin:3951": "#1504F#6P¿La estructura ha cambiado...?\\x02",
+    "m5509.bin:3990": "#1316F#6PSí...\\x01siento que la disposición de pasillos\\x01y habitaciones es totalmente distinta.\\x02\\x03#810FAunque quizá solo la reformaron\\x01después de nuestra visita.\\x02",
+    "m5509.bin:4140": "#1522F#6P………………………………\\x02",
+    "m5509.bin:4267": "#1079F#6PSchera...?\\x01¿Le pasa algo?\\x02",
+    "m5509.bin:4315": "#1526F#6PAh, sí.\\x01Creo que no me equivoco...\\x02\\x03#1522FParece que la estructura de aquí\\x01ha cambiado desde que lo usé.\\x02",
+    "m5509.bin:4440": "#1504F#5P¿La estructura ha cambiado...?\\x02",
+    "m5509.bin:4479": "#1525F#6PEn resumen, la disposición de pasillos\\x01y habitaciones es totalmente distinta.\\x02\\x03#1527FAunque quizá hicieron reformas\\x01después de que lo usé.\\x02",
+    "m5509.bin:4626": "#1065F#6P...La estructura del sector sellado\\x01también cambió bastante.\\x02\\x03#1063FEn cualquier caso,\\x01puede ser una trampa del enemigo.\\x02",
+    "m5509.bin:4746": "#1065F#6P...La estructura del sector sellado\\x01también cambió bastante.\\x02\\x03#1063FEn cualquier caso,\\x01puede ser una trampa del enemigo.\\x02",
+    "m5509.bin:4859": "#1502F#6PSí...\\x01parece que tendremos que avanzar con cautela.\\x02"
+  }
+}
