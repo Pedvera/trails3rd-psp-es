@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "2026-12-29-primer-cuarto",
+    "title": "Llegamos al 25% del texto",
+    "date": "2026-12-29",
+    "date_display": "29 de diciembre de 2026",
+    "tag": "Hito",
+    "image": "assets/capturas/prologo-03.png",
+    "image_alt": "El Caballero Enmascarado revela su nombre en el prólogo, en español",
+    "excerpt": "El contador superó las 6.000 cadenas traducidas y se ubica en torno al 25% del corpus total. El avance ya incluye capítulos, Puertas y escenas de Phantasma.",
+    "html": "<p>La traducción alcanzó las <strong>6.000 cadenas</strong> en más de un centenar de scripts, lo que representa alrededor de un <strong>25% del corpus total</strong> de 23.628 spans. El tablero de esta página se actualiza con el avance real de los archivos y muestra el detalle por tipo de script.</p>\n<p>!<a href=\"assets/capturas/prologo-03.png\">El Caballero Enmascarado revela su nombre en el salón del banquete</a></p>\n<p>En esta etapa el trabajo pasó por <strong>capítulos de la historia principal</strong>, las <strong>Puertas de la Luna, Estrella y Sol</strong> y escenas de <strong>Phantasma</strong>, con personajes como <strong>Estelle</strong>, <strong>Joshua</strong>, <strong>Kloe</strong>, <strong>Agate</strong>, <strong>Tita</strong>, <strong>Ries</strong> y <strong>Kevin</strong>, entre otros. Las tandas silenciosas siguen sumando texto y validando códigos; todo continua como <strong>borrador IA pendiente de revisión humana</strong>.</p>"
+  },
+  {
+    "slug": "2026-12-28-mas-alla-del-prologo",
+    "title": "Más allá del prólogo: Puertas y escenas nuevas",
+    "date": "2026-12-28",
+    "date_display": "28 de diciembre de 2026",
+    "tag": "Avance",
+    "image": "assets/capturas/prologo-02.png",
+    "image_alt": "El Caballero Enmascarado en el salón del banquete, con texto en español",
+    "excerpt": "La sesión silenciosa sumó decenas de scripts de historia y de las Puertas de la Luna, Estrella y Sol, con paradas en Grancel, Zeiss y Ruan.",
+    "html": "<p>La traducción dejó atrás el prólogo y avanzó sobre decenas de scripts nuevos. Los lotes recorren la historia principal y varias <strong>Puertas de la Luna, Estrella y Sol</strong>, con escenas ambientadas en lugares como <strong>Grancel</strong>, <strong>Zeiss</strong> y <strong>Ruan</strong>.</p>\n<p>!<a href=\"assets/capturas/prologo-02.png\">El Caballero Enmascarado en el salón del banquete</a></p>\n<p>Entre los personajes que aparecen en este tramo están <strong>Estelle</strong>, <strong>Joshua</strong>, <strong>Kloe</strong>, <strong>Agate</strong>, <strong>Tita</strong>, <strong>Ries</strong> y <strong>Kevin</strong>, además de caras secundarias de cada zona. Cada tanda se validó con el comprobador de códigos de control y se documentó en <code>docs/STATUS.md</code>; todo el texto continúa como <strong>borrador IA pendiente de revisión humana</strong>.</p>"
+  },
+  {
+    "slug": "2026-12-27-primer-prologo",
+    "title": "Primer hito: el prólogo ya se lee en español",
+    "date": "2026-12-27",
+    "date_display": "27 de diciembre de 2026",
+    "tag": "Hito",
+    "image": "assets/capturas/prologo-01.png",
+    "image_alt": "Salón del banquete del prólogo con un diálogo en español",
+    "excerpt": "El prólogo debuta en pantalla con acentos, eñes y signos ¿¡ funcionando en la fuente del juego, y queda armada la base para extraer, validar y reinsertar texto.",
+    "html": "<p>Los primeros textos del prólogo ya se ven en pantalla. La escena arranca en el salón del banquete, con el <strong>Anfitrión</strong> recibiendo a los invitados y con el <strong>Caballero Enmascarado</strong> presentándose ante los asistentes. También aparece <strong>Hermann Conrad</strong>, y los diálogos ya muestran tildes, eñes y signos de apertura <strong>¿</strong> y <strong>¡</strong> sin plegar a ASCII.</p>\n<p>!<a href=\"assets/capturas/prologo-01.png\">Salón del banquete con el Anfitrión hablando en español</a></p>\n<p>Además de la primera prueba visual, quedó armada la base técnica del proyecto: extracción del guion japonés, validación de códigos de control y un builder local para probar lotes en una ISO propia sin tocar la original. El texto sigue marcado como <strong>borrador IA pendiente de revisión humana</strong>.</p>"
+  }
+]

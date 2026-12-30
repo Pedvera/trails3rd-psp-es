@@ -4,7 +4,9 @@ Traducción fan al **español** de **The Legend of Heroes: Trails in the Sky the
 
 Proyecto abierto y sin fines de lucro. No distribuye ni aloja el juego: solo herramientas, datos de traducción propios y, cuando esté listo, un parche para aplicar sobre tu propia copia.
 
-> **Estado:** M0 — base técnica y extracción del texto japonés en curso. Todavía no hay parche público.
+> **Estado:** M0 - base técnica y extracción del texto japonés en curso. Todavía no hay parche público.
+
+**Sitio del proyecto:** [pedvera.github.io/trails3rd-psp-es](https://pedvera.github.io/trails3rd-psp-es/) — tablero de avance, bitácora con capturas y visor del borrador del guion para revisión.
 
 ## Objetivo
 

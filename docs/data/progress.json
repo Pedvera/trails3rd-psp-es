@@ -1,0 +1,85 @@
+{
+  "updated_at": "2026-12-29T21:32:31-03:00",
+  "updated_display": "29/12/2026 21:32 (-03:00)",
+  "translated_strings": 6100,
+  "translated_scripts": 102,
+  "total_spans": 23628,
+  "total_files": 352,
+  "remaining_spans": 17528,
+  "pct_spans": 25.8,
+  "pct_scripts": 29.0,
+  "by_prefix": [
+    {
+      "prefix": "m",
+      "label": "Historia principal",
+      "strings": 1481,
+      "scripts": 27,
+      "corpus_spans": 5774,
+      "corpus_files": 115,
+      "pct": 25.6
+    },
+    {
+      "prefix": "t",
+      "label": "Puertas y episodios",
+      "strings": 2458,
+      "scripts": 44,
+      "corpus_spans": 8016,
+      "corpus_files": 96,
+      "pct": 30.7
+    },
+    {
+      "prefix": "u",
+      "label": "Escenas",
+      "strings": 396,
+      "scripts": 7,
+      "corpus_spans": 5401,
+      "corpus_files": 80,
+      "pct": 7.3
+    },
+    {
+      "prefix": "c",
+      "label": "Misiones y escenas",
+      "strings": 463,
+      "scripts": 10,
+      "corpus_spans": 1135,
+      "corpus_files": 23,
+      "pct": 40.8
+    },
+    {
+      "prefix": "e",
+      "label": "Prólogo y epílogo",
+      "strings": 1169,
+      "scripts": 11,
+      "corpus_spans": 1961,
+      "corpus_files": 13,
+      "pct": 59.6
+    },
+    {
+      "prefix": "p",
+      "label": "Escenas",
+      "strings": 58,
+      "scripts": 1,
+      "corpus_spans": 818,
+      "corpus_files": 13,
+      "pct": 7.1
+    },
+    {
+      "prefix": "r",
+      "label": "Registros",
+      "strings": 75,
+      "scripts": 2,
+      "corpus_spans": 467,
+      "corpus_files": 9,
+      "pct": 16.1
+    },
+    {
+      "prefix": "otros",
+      "label": "Otros",
+      "strings": 0,
+      "scripts": 0,
+      "corpus_spans": 56,
+      "corpus_files": 3,
+      "pct": 0.0
+    }
+  ]
+}

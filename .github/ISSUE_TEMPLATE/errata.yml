@@ -1,0 +1,55 @@
+name: Errata de traducción (ES)
+description: Reportar una frase, nombre o término que se pueda mejorar en el borrador al español.
+title: "Errata ES: "
+labels: ["traducción", "errata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a revisar la traducción. No subas archivos del juego (ISO, ROM, ejecutables ni assets); solo texto, capturas puntuales si hacen falta y una explicación breve.
+  - type: input
+    id: archivo
+    attributes:
+      label: Archivo / script
+      description: Por ejemplo, m5513.bin o t0100.bin.
+      placeholder: m5513.bin
+    validations:
+      required: true
+  - type: input
+    id: clave
+    attributes:
+      label: Clave o línea
+      description: Si la conocés, copiala del visor de guion (por ejemplo, m5513.bin:2913).
+      placeholder: m5513.bin:2913
+    validations:
+      required: false
+  - type: textarea
+    id: actual
+    attributes:
+      label: Texto actual
+      description: Copiá la frase que querés revisar.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Corrección propuesta
+      description: Escribí el texto alternativo o describí el problema (tono, nombre, naturalidad, etiqueta, etc.).
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas opcionales
+      description: Contexto, captura, número de línea o cualquier detalle que ayude a revisar.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmacion
+    attributes:
+      label: Confirmación
+      options:
+        - label: No incluí archivos del juego ni corpus originales en este reporte.
+          required: true

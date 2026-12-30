@@ -9,6 +9,8 @@
 !/LICENSE
 !/requirements.txt
 !/patch.py
+!/.github/
+!/.github/**
 !/patcher/
 !/patcher/*.py
 !/patcher/recipes/

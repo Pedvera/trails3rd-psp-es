@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guion — Trails 3rd ES</title>
+  <meta name="description" content="Visor del borrador de traducción al español de Trails in the Sky the 3rd.">
+  <meta name="theme-color" content="#100d15">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Trails 3rd ES, inicio">
+      <span class="brand-mark" aria-hidden="true">T3</span>
+      <span class="brand-text"><strong>Trails 3rd ES</strong><span>Traducción fan · PSP</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="bitacora.html">Bitácora</a><a href="guion.html" aria-current="page">Guion</a><a href="colaborar.html">Colaborar</a></nav>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Borrador abierto</span>
+    <h1>Guion traducido.</h1>
+    <p>Todo lo que ya tiene borrador en español, ordenado por archivo. Podés buscar por texto, archivo o zona, abrir un script y reportar una línea concreta. Son <strong>102 scripts</strong> y <strong>6.100 cadenas</strong> al 29/12/2026 21:32 (-03:00).</p>
+    <div class="notice"><span class="notice-dot" aria-hidden="true"></span><span><strong>Importante:</strong> estos textos son borradores de IA pendientes de revisión humana. Los códigos de control se muestran atenuados; <code></code> se representa como salto de línea. No hay texto japonés ni archivos del juego en este visor.</span></div>
+  </div>
+</section>
+<section class="section" style="padding-top:.8rem">
+  <div class="wrap">
+    <div class="viewer-tools">
+      <label class="skip-link" for="script-search">Buscar en el guion</label>
+      <input class="search" id="script-search" type="search" placeholder="Buscar archivo, zona o texto en español…" autocomplete="off">
+      <div class="chips" id="script-chips" aria-label="Filtrar por tipo de script"><button class="chip" type="button" data-prefix="all" aria-pressed="true">Todos</button><button class="chip" type="button" data-prefix="m" aria-pressed="false">m · historia</button><button class="chip" type="button" data-prefix="t" aria-pressed="false">t · puertas</button><button class="chip" type="button" data-prefix="u" aria-pressed="false">u · escenas</button><button class="chip" type="button" data-prefix="c" aria-pressed="false">c · misiones</button><button class="chip" type="button" data-prefix="e" aria-pressed="false">e · prólogo</button><button class="chip" type="button" data-prefix="p" aria-pressed="false">p · escenas</button><button class="chip" type="button" data-prefix="r" aria-pressed="false">r · registros</button></div>
+    </div>
+    <p class="results-count" id="results-count" aria-live="polite">Cargando guiones…</p>
+    <div class="script-grid" id="script-grid"></div>
+    <noscript><p class="notice">El visor necesita JavaScript para cargar el índice de guiones. También podés revisar los JSON directamente en <a href="https://github.com/Pedvera/trails3rd-psp-es/tree/main/translation/es/scripts">translation/es/scripts</a>.</p></noscript>
+  </div>
+</section>
+<dialog class="script-dialog" id="script-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-head">
+    <div><h2 id="dialog-title">Guion</h2><p id="dialog-meta"></p></div>
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="Cerrar visor">×</button>
+  </div>
+  <div class="dialog-body" id="dialog-body"></div>
+</dialog>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p><strong style="color:var(--cream)">Trails 3rd ES</strong> · Traducción fan al español de <em>The Legend of Heroes: Trails in the Sky the 3rd</em> (PSP, ULJM05353 v1.01).</p>
+      <p>Proyecto abierto y sin fines de lucro. No se distribuye el juego: solo herramientas, documentación y traducción propia. Textos en <strong>CC BY-SA 4.0</strong>; código del toolkit base bajo MIT.</p>
+      <p>Obra original © Nihon Falcom / XSEED Games. Proyecto no oficial, sin afiliación ni respaldo.</p>
+    </div>
+    <div>
+      <p><a href="https://github.com/Pedvera/trails3rd-psp-es" target="_blank" rel="noopener noreferrer">Repositorio en GitHub ↗</a></p>
+      <p><a href="https://github.com/Pedvera/trails3rd-psp-es/issues" target="_blank" rel="noopener noreferrer">Issues / erratas ↗</a></p>
+      <p><a href="colaborar.html">Cómo colaborar</a></p>
+      <p><small>Actualizado: 29/12/2026 21:32</small></p>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
