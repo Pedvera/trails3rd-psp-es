@@ -1,0 +1,23 @@
+{
+  "file": "m7306.bin",
+  "scope": "Phantasma: the Purgatory memories (draft; 3 chest lines, 6 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth sign/menu, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m7306.bin:1097": "\\x07\\x07#80W......Perdón............\\x07\\x00\\x02",
+    "m7306.bin:1663": "\\x07\\x07#80W...Perdón... Kevin......\\x01#1000W \\x01#80W...Pero... mamá......#400W \\x01#80WYa... estoy muy cansada......\\x07\\x00\\x02",
+    "m7306.bin:1822": "#1847F#5P............Ah...............\\x02",
+    "m7306.bin:1861": "#1949F#5P¿S-será...?!\\x02",
+    "m7306.bin:1928": "\\x07\\x07#80W......Por eso............#500W \\x01#80W......Por eso, Kevin......\\x01#1000W \\x01#80W...Así, tal como estamos......#300W \\x01#80W...junto a mamá...#160W......\\x07\\x00\\x02",
+    "m7306.bin:2492": "#1076F#6P#40W……………………………………\\x02\\x03#1844F...Ja, ja...\\x01Eso sí que me dolió...\\x02",
+    "m7306.bin:2590": "#1950F#6P#40WKevin... ya basta...\\x02",
+    "m7306.bin:2631": "#1071F#6PSi este «Purgatorio» es de verdad\\x01lo que yo deseaba...\\x02\\x03entonces debo de ser bastante...\\x01masoquista, ¿no?\\x02",
+    "m7306.bin:2755": "#1954F#6P#3S¡Ya basta...!\\x01¡En un momento así no hace falta que hables!\\x02",
+    "m7306.bin:2840": "#1076F#6P#40W............Perdón...............\\x02",
+    "m7306.bin:2976": "#1065F#6P#40W...En cierto sentido,\\x01esto de ahora también era inevitable.\\x02\\x03Desde aquel día de invierno...\\x01solo he estado huyendo\\x01de la muerte de mamá...\\x02\\x03Con esto...\\x01...siento que por fin podré enfrentarlo.\\x02",
+    "m7306.bin:3165": "#1955F#6P#40W......Kevin............\\x02",
+    "m7306.bin:3316": "#1063F#12P...Ries.\\x01Por ahora apresurémonos.\\x02\\x03#1065FLamentarse y arrepentirse...\\x01podemos hacerlo todo lo que queramos después.\\x02\\x03#1840FTodo...\\x01después de sobrevivir aquí.\\x02",
+    "m7306.bin:3471": "#1950F#6P#40W………………………………\\x02",
+    "m7306.bin:3519": "#1952F#6P#40W...Sí... entendido...!\\x02"
+  }
+}

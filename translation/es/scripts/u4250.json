@@ -1,0 +1,25 @@
+{
+  "file": "u4250.bin",
+  "scope": "Phantasma: exploring the empty castle (draft; 4 menu/UI lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth sign/menu, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u4250.bin:916": "#178F………………………………\\x02",
+    "u4250.bin:965": "#1503F...Sí, no hay\\x01ni rastro de nadie.\\x02",
+    "u4250.bin:1031": "#276F...En efecto, no parece\\x01haber nadie.\\x02",
+    "u4250.bin:1094": "#215FSí, ya decía yo...\\x01Parece no haber ni un alma.\\x02",
+    "u4250.bin:1167": "#063FSí, ya decía yo...\\x01Parece que no hay nadie.\\x02",
+    "u4250.bin:1219": "#1067F#6PNo...\\x01no parece que no haya nadie.\\x02",
+    "u4250.bin:1263": "#1441F#6P...Cuidado.\\x01Se están reuniendo.\\x02",
+    "u4250.bin:1329": "#172F¡¿Qué...?!\\x02",
+    "u4250.bin:1364": "#065F¿Eh...?!\\x02",
+    "u4250.bin:1402": "#213F¿Eh...?!\\x02",
+    "u4250.bin:1440": "#273FMmm...!\\x02",
+    "u4250.bin:1476": "#1502F¡¿Qué...?!\\x02",
+    "u4250.bin:2061": "#1063F#11PAsí que nos reciben de inmediato...\\x02",
+    "u4250.bin:2101": "#1446F#2PDiosa...\\x02\\x03#1443FConcede descanso\\x01a estas almas extraviadas...!\\x02",
+    "u4250.bin:2678": "#175F#12PUgh, ¿cómo es posible...?\\x02\\x03#177F¿Adónde habrá ido\\x01toda la gente del castillo?\\x02",
+    "u4250.bin:2827": "#1065F#6PPor ahora...\\x01exploremos el castillo.\\x02\\x03#1063FPuede que encontremos\\x01alguna pista.\\x02",
+    "u4250.bin:2934": "#176F#12PSí...\\x02\\x03#178FLa sala de audiencias, el puesto de la guardia,\\x01la zona subterránea y el palacio de la Reina...\\x02\\x03Tendremos que recorrerlos todos.\\x02"
+  }
+}

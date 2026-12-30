@@ -1,0 +1,25 @@
+{
+  "file": "u4203.bin",
+  "scope": "Phantasma: before entering the castle (draft; 2 empty lines, 3 menu/UI/shrine lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth sign/menu, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u4203.bin:1653": "#065F#11PA-ay, ay, ay...\\x02",
+    "u4203.bin:1696": "#212F#11PGul...\\x02",
+    "u4203.bin:1721": "#1068F#5PJa, ja, qué decirte...\\x01me da escalofríos.\\x02",
+    "u4203.bin:1785": "#1446F#5PComo es un castillo antiguo,\\x01el ambiente no falta...\\x02\\x03#1443FAunque quizá esté demasiado recargado.\\x02",
+    "u4203.bin:1887": "#175F#11PUgh...\\x01¡No podemos quedarnos así!\\x02\\x03#178F¡Padre Kevin!\\x01¡Entremos cuanto antes!\\x02",
+    "u4203.bin:2001": "#1065F#5PSí, lo entiendo.\\x02\\x03#1063FEntonces...\\x01¡preparemos el ánimo y entremos!\\x02",
+    "u4203.bin:2114": "#270F#11PPadre Kevin...\\x01¿Entramos así como así?\\x02",
+    "u4203.bin:2194": "#1065F#5P...No.\\x01Si es posible, sería mejor\\x01traer a Julia.\\x02\\x03#1063FEstaba muy preocupada\\x01por la gente del castillo,\\x01y parece conocer bien el interior.\\x02",
+    "u4203.bin:2351": "#277F#11PYa veo... es cierto.\\x02",
+    "u4203.bin:2403": "#1502F#11P...¿Qué hacemos?\\x01¿Entramos así como así?\\x02",
+    "u4203.bin:2488": "#1065F#5P...No.\\x01Si es posible, sería mejor\\x01traer a Julia.\\x02\\x03#1063FEstaba muy preocupada\\x01por la gente del castillo,\\x01y parece conocer bien el interior.\\x02",
+    "u4203.bin:2631": "#1500F#11PCierto...\\x02",
+    "u4203.bin:2674": "#063F#11PEh, eh...\\x01¿Entramos así como así?\\x02",
+    "u4203.bin:2754": "#1065F#5P...No.\\x01Si es posible, sería mejor\\x01traer a Julia.\\x02\\x03#1063FEstaba muy preocupada\\x01por la gente del castillo,\\x01y parece conocer bien el interior.\\x02",
+    "u4203.bin:2897": "#560F#11PA-ah, ya veo...\\x01Tiene sentido.\\x02",
+    "u4203.bin:2947": "#1448F#5PSi vamos a traerla,\\x01volvamos primero a la «Base».\\x02",
+    "u4203.bin:3524": "#1063F#6P(...Antes de entrar al castillo,\\x01  traigamos a Julia.)\\x02\\x03(Estaba muy preocupada,\\x01  y parece conocer bien el interior.)\\x02"
+  }
+}
