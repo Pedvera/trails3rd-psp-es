@@ -1,0 +1,16 @@
+{
+  "file": "u4138.bin",
+  "scope": "Phantasma: the sealed stone from the embassy (draft; 7 chest placeholders, 7 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder, ruby and empty lines left untranslated.",
+  "strings": {
+    "u4138.bin:1357": "#1441F#6P...Uh............\\x02",
+    "u4138.bin:1393": "#1069F#6P¿Así de repente...?!\\x02",
+    "u4138.bin:1426": "#065F#5P¡A-ay, ay...!\\x02",
+    "u4138.bin:1557": "#177F#5P...¡Ahí viene!\\x02",
+    "u4138.bin:4504": "#173F#5PEso es... ¿quizá...?\\x02",
+    "u4138.bin:4540": "#1448F#12P...Sí.\\x01La piedra donde estaba la capitana\\x01era igual a esta.\\x02\\x03Así que alguien debe de estar\\x01sellado en su interior.\\x02",
+    "u4138.bin:4665": "#062F#5PHmm, si estaba en la embajada\\x01del Imperio...\\x02\\x03#064FAh, pero Joshua también\\x01nació en Erebonia...\\x02\\x03#067FHmm...\\x01¿Quién saldrá?\\x02",
+    "u4138.bin:4848": "#1075F#2PBueno, lo sabremos cuando\\x01liberemos esto.\\x02\\x03#1060FPor ahora, volvamos a la «Base»\\x01cuando llegue el momento.\\x02"
+  }
+}

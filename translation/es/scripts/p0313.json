@@ -1,0 +1,15 @@
+{
+  "file": "p0313.bin",
+  "scope": "Phantasma: Julia and the group (draft; 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder, ruby and empty lines left untranslated.",
+  "strings": {
+    "p0313.bin:629": "#178F#6P………………………………\\x02",
+    "p0313.bin:708": "#176F#12P...Lo siento.\\x01Te hice perder el tiempo.\\x02",
+    "p0313.bin:770": "#063F#6PJulia...\\x02",
+    "p0313.bin:798": "#1840F#6PNo, no...\\x01no se preocupe.\\x02\\x03En su posición, es natural\\x01que quisiera comprobarlo.\\x02",
+    "p0313.bin:901": "#1446F#6P...Busquemos alguna pista para\\x01superar esta situación.\\x02\\x03#1448FAsí también podremos confirmar\\x01que sus subordinados están bien.\\x02",
+    "p0313.bin:1038": "#176F#12PSí... es cierto.\\x02\\x03#170F...Gracias.\\x01Entonces, sigamos adelante.\\x02",
+    "p0313.bin:1605": "\\x07\\x05La puerta está firmemente cerrada.\\x02"
+  }
+}

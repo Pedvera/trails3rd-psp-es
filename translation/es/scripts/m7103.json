@@ -1,0 +1,16 @@
+{
+  "file": "m7103.bin",
+  "scope": "Phantasma: Ries finds a familiar weapon (draft; 4 menu/UI, 12 chest, 10 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder, ruby and empty lines left untranslated.",
+  "strings": {
+    "m7103.bin:1192": "#1444F#6P............Eh...............\\x02\\x03(Esto...\\x01  me suena de algo.........)\\x02",
+    "m7103.bin:1333": "#1504F#5P...¿Ries?\\x02",
+    "m7103.bin:1409": "#064F#5P¿Ries...?\\x01¿Le pasa algo?\\x02",
+    "m7103.bin:1501": "#213F#5P¿Qué, pasa algo?\\x02",
+    "m7103.bin:1580": "#1164F#5PEh...\\x01¿le ocurre algo?\\x02",
+    "m7103.bin:1671": "#173F#5P¿Ries...?\\x01¿te pasa algo?\\x02",
+    "m7103.bin:1734": "#1446F#4P...Me pareció haberlo visto\\x01en algún lugar,\\x01pero debí de imaginármelo.\\x02\\x03#1448FEs un arma bastante buena...\\x01Ya que estamos, la probaré.\\x02",
+    "m7103.bin:3759": "\\x07\\x02#56Isepith de tierra × 50\\x01\\x07\\x02#57Isepith de agua × 50\\x01\\x07\\x02#58Isepith de fuego × 50\\x01\\x07\\x02#59Isepith de viento × 50\\x01\\x07\\x02#62Isepith de tiempo × 100\\x01\\x07\\x02#60Isepith de espacio × 100\\x01\\x07\\x02#61Isepith de espejismo × 100\\x01\\x07\\x00 obtenidos.\\x02"
+  }
+}

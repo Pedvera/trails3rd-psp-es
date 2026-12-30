@@ -1,0 +1,15 @@
+{
+  "file": "t3118.bin",
+  "scope": "Star Door / episode: a chat at home (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder, ruby and empty lines left untranslated.",
+  "strings": {
+    "t3118.bin:330": "Hmm, el señor Murdock\\x01todavía no ha venido hoy...\\x02",
+    "t3118.bin:391": "¿Se habrá ido\\x01a la iglesia?\\x02",
+    "t3118.bin:432": "Allí puede rezar\\x01y matar dos pájaros de un tiro.\\x02",
+    "t3118.bin:482": "............Parece que Erika\\x01ha vuelto.\\x02",
+    "t3118.bin:527": "Esa chica también se parece\\x01en algo al doctor Russell...\\x02",
+    "t3118.bin:584": "Seguro que el señor Murdock\\x01volverá corriendo con dolor de estómago.\\x02",
+    "t3118.bin:665": "¿Miau?\\x02"
+  }
+}

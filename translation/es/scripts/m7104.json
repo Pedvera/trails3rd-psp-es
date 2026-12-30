@@ -1,0 +1,17 @@
+{
+  "file": "m7104.bin",
+  "scope": "Phantasma: Kevin finds a crossbow (draft; 4 menu/UI, 14 chest, 13 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder, ruby and empty lines left untranslated.",
+  "strings": {
+    "m7104.bin:1214": "#1079F#6P...¿Q-qué...?!\\x02\\x03#1063F(...E-esto es.........)\\x02",
+    "m7104.bin:1343": "#064F#5P¿Kevin...?\\x01¿Le pasa algo?\\x02",
+    "m7104.bin:1438": "#213F#5P¿Qué, pasa algo?\\x02",
+    "m7104.bin:1520": "#1504F#5P...¿Kevin?\\x02",
+    "m7104.bin:1599": "#1164F#5PEh...\\x01¿le ocurre algo?\\x02",
+    "m7104.bin:1693": "#173F#5P¿Padre Kevin...?\\x01¿te pasa algo?\\x02",
+    "m7104.bin:1769": "#1075F#4PNo...\\x01solo me quedé mirando lo impresionante\\x01que es esta ballesta.\\x02\\x03#1840FYa que está aquí...\\x01creo que le daré buen uso.\\x02",
+    "m7104.bin:1902": "#1075F#4PNo...\\x01solo me quedé mirando lo impresionante\\x01que es esta ballesta.\\x02\\x03#1840FYa que está aquí...\\x01creo que le daré buen uso.\\x02",
+    "m7104.bin:4219": "\\x07\\x02#56Isepith de tierra × 100\\x01\\x07\\x02#57Isepith de agua × 100\\x01\\x07\\x02#58Isepith de fuego × 100\\x01\\x07\\x02#59Isepith de viento × 100\\x01\\x07\\x02#62Isepith de tiempo × 50\\x01\\x07\\x02#60Isepith de espacio × 50\\x01\\x07\\x02#61Isepith de espejismo × 50\\x01\\x07\\x00 obtenidos.\\x02"
+  }
+}
