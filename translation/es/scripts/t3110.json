@@ -1,0 +1,32 @@
+{
+  "file": "t3110.bin",
+  "scope": "Star Door / episode: morning conversations in Zeiss (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved.",
+  "strings": {
+    "t3110.bin:890": "¿Por qué nadie\\x01vino a despertarme?!\\x02",
+    "t3110.bin:933": "Ay, qué lío...\\x01¿Qué excusa me invento esta vez...?\\x02",
+    "t3110.bin:993": "...¿Eh? ¡¿Ya es mediodía?!\\x02",
+    "t3110.bin:1023": "¡Ups, otra vez se me pasó la hora!!\\x02",
+    "t3110.bin:1083": "En toda esta semana, solo llegué a tiempo\\x01los dos días que el señor Urus vino a despertarme.\\x02",
+    "t3110.bin:1158": "Si no tienes disciplina,\\x01al menos deberías reconocerlo.\\x02",
+    "t3110.bin:1218": "Uf, parece que otra vez\\x01no logró levantarse sola.\\x02",
+    "t3110.bin:1269": "Mi hermana mayor\\x01de verdad que es un desastre.\\x02",
+    "t3110.bin:1340": "En realidad, no conozco bien\\x01el principio del mecanismo de vuelo.\\x02",
+    "t3110.bin:1399": "Tampoco puedo dar\\x01una explicación a medias...\\x02",
+    "t3110.bin:1448": "Quizá sería mejor\\x01volver a estudiarlo bien........\\x02",
+    "t3110.bin:1502": "En el trabajo me encargo de\\x01tratos con aeronaves y cosas así...\\x02",
+    "t3110.bin:1561": "Últimamente un cliente me preguntó\\x01si se estrella cuando se detiene la energía orbment.\\x02",
+    "t3110.bin:1632": "Eh, eh... según recuerdo,\\x01aunque se pare el motor, no debería\\x01estrellarse de inmediato...\\x02",
+    "t3110.bin:1744": "Últimamente mi esposo se queda en casa.\\x02",
+    "t3110.bin:1778": "Je, je, así sí vale la pena\\x01cocinar.\\x02",
+    "t3110.bin:1830": "Mi esposo siempre andaba\\x01de viaje por negociaciones...\\x02",
+    "t3110.bin:1875": "Últimamente vuelve a casa\\x01mucho más seguido.\\x02",
+    "t3110.bin:1930": "Je, je, así sí vale la pena\\x01cocinar.\\x02",
+    "t3110.bin:2003": "Ese tipo de cosas\\x01son más difíciles de ajustar al final.\\x02",
+    "t3110.bin:2054": "Yo también fui técnica en su momento,\\x01así que entiendo la dificultad de crearlas.\\x02",
+    "t3110.bin:2118": "Parece que el nuevo modelo de arma\\x01de Carnot por fin se comercializará.\\x02",
+    "t3110.bin:2173": "Escuché que ahora están\\x01haciendo los ajustes finales.\\x02",
+    "t3110.bin:2220": "Sí, qué ilusión.\\x02"
+  }
+}
