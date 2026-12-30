@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29T22:29:29-03:00",
-  "updated_display": "29/12/2026 22:29 (-03:00)",
-  "translated_strings": 6627,
-  "translated_scripts": 108,
+  "updated_at": "2026-12-29T22:32:40-03:00",
+  "updated_display": "29/12/2026 22:32 (-03:00)",
+  "translated_strings": 6723,
+  "translated_scripts": 109,
   "total_spans": 23628,
   "total_files": 352,
-  "remaining_spans": 17001,
-  "pct_spans": 28.0,
-  "pct_scripts": 30.7,
+  "remaining_spans": 16905,
+  "pct_spans": 28.5,
+  "pct_scripts": 31.0,
   "by_prefix": [
     {
       "prefix": "m",
@@ -39,11 +39,11 @@
     {
       "prefix": "c",
       "label": "Misiones y escenas",
-      "strings": 552,
-      "scripts": 11,
+      "strings": 648,
+      "scripts": 12,
       "corpus_spans": 1135,
       "corpus_files": 23,
-      "pct": 48.6
+      "pct": 57.1
     },
     {
       "prefix": "e",
