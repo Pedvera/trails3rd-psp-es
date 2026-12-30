@@ -1,0 +1,32 @@
+{
+  "file": "u2500.bin",
+  "scope": "Phantasma: the academy of colorless learning (draft; 4 menu/UI, 1 ruby, 6 chest, 3 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, ruby, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u2500.bin:1954": "\\x07\\x021000 miras\\x07\\x00 obtenidas.\\x02",
+    "u2500.bin:2117": "\\x07\\x021000 miras\\x07\\x00 obtenidas.\\x02",
+    "u2500.bin:2280": "\\x07\\x021000 miras\\x07\\x00 obtenidas.\\x02",
+    "u2500.bin:5236": "#1079F#5P¿Q-qué...?!\\x02",
+    "u2500.bin:5269": "#1163F#5PLa Academia Real...\\x01pero, este estado...\\x02",
+    "u2500.bin:6372": "#1169F#6PSí...\\x02",
+    "u2500.bin:6407": "#1162F#12PPrimero exploremos\\x01la academia entera.\\x02\\x03Hay cinco edificios: el principal, el club,\\x01los dormitorios de chicas y chicos, y el auditorio...\\x02\\x03Y detrás está\\x01el antiguo edificio escolar.\\x02",
+    "u2500.bin:6566": "#1065F#6PEntendido.\\x02\\x03#1063FComo en la capital, parece que\\x01rondan soldados acorazados,\\x01así que avancemos con cautela.\\x02",
+    "u2500.bin:6673": "#1162F#12P¡Sí...!\\x02",
+    "u2500.bin:6713": "#1002F#6P¡Vale!\\x02",
+    "u2500.bin:6755": "#212F#6P¡Vale!\\x02",
+    "u2500.bin:6793": "#057F#6P¡Oh!\\x02",
+    "u2500.bin:6830": "#072F#6P¡Oh!\\x02",
+    "u2500.bin:6864": "#178F#6PEntendido...!\\x02",
+    "u2500.bin:6907": "#112F#6PEntendido...!\\x02",
+    "u2500.bin:6947": "#270F#6PEntendido...!\\x02",
+    "u2500.bin:6985": "#065F#6P¡E-entendido!\\x02",
+    "u2500.bin:7034": "#812F#6P¡Entendido!\\x02",
+    "u2500.bin:7076": "#1443F#6PEntendido...!\\x02",
+    "u2500.bin:7122": "#1502F#6PEntendido...!\\x02",
+    "u2500.bin:7168": "#1522F#6PEntendido...!\\x02",
+    "u2500.bin:7209": "#1545F#6PJe...\\x01Entonces, vamos.\\x02",
+    "u2500.bin:7265": "#263F#6PUfufu...\\x01qué emocionante.\\x02",
+    "u2500.bin:9620": "\\x07\\x05La puerta está cerrada con llave.\\x02"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "file": "u7004.bin",
+  "scope": "Phantasma: Kevin and Ries wake in a strange library (draft; 1 fullwidth menu line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, ruby, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u7004.bin:497": "Kevin",
+    "u7004.bin:505": "\\x07\\x00#1065F(Mmm...)\\x02\\x03#1067F(¿Qué...?\\x01  ¿Por qué estoy...?)\\x02\\x03#1063F#3S¡¡¡!\\x02",
+    "u7004.bin:710": "#1067F#6P¿Qué lugar es este...?\\x02",
+    "u7004.bin:791": "#1069F#4P¡Oye, Ries!\\x02",
+    "u7004.bin:916": "#1069F#12P¡Ries!\\x01¡Reacciona!\\x02\\x03#1067F¡Ugh...!\\x01...¿Qué demonios pasa...?\\x02",
+    "u7004.bin:1020": "#1445F#6P#40WMmm...\\x02",
+    "u7004.bin:1161": "#1802F#6P#40W...¿Kevin...?\\x02\\x03¿Por qué estás aquí...?\\x02",
+    "u7004.bin:1216": "#1068F#12PUf...\\x01¿Ya despertaste?\\x02\\x03#1840F¿Cómo te sientes?\\x01¿Tienes náuseas?\\x02",
+    "u7004.bin:1303": "#1445F#6P#40W...Me siento mal.\\x02",
+    "u7004.bin:1338": "#1069F#12P¡¿D-de verdad?!\\x02",
+    "u7004.bin:1370": "#1446F#6PDe tanta hambre que tengo.\\x02\\x03#1801FYa no puedo más...\\x01voy a comerme el pan\\x01que compraste hace poco.\\x02",
+    "u7004.bin:1459": "#1068F#12PQué decaimiento...\\x01¡Entiendo cómo te sientes!\\x02\\x03#1069FPero antes de eso,\\x01¡deberías preguntarte qué pasa aquí!\\x02",
+    "u7004.bin:1551": "#1805F#6PMmm...\\x01comer es la base de todo...\\x02",
+    "u7004.bin:1686": "#1802F#6P...Ahora que lo pienso.\\x02\\x03Ese hombre extraño apareció\\x01y la «Piedra Direccional» brilló en blanco...\\x02\\x03#1445F#40W...Y entonces.........\\x02",
+    "u7004.bin:1820": "#1065F#12PSí...\\x01no entiendo casi nada.\\x02\\x03#1063FAdemás...\\x01mira a tu alrededor.\\x02",
+    "u7004.bin:1904": "#1802F#6P………………………………\\x02",
+    "u7004.bin:2155": "#1802F#6P...Estanterías de piedra...\\x02\\x03¿Dentro de unas ruinas...?\\x01No, aunque sean ruinas...\\x02",
+    "u7004.bin:2271": "#1444F#6P............Eh...............\\x02",
+    "u7004.bin:3043": "#1067F#6P...Esto es demasiado.\\x02\\x03#1065FParece que fue una misión...\\x01más problemática de lo que pensaba.\\x02"
+  }
+}
