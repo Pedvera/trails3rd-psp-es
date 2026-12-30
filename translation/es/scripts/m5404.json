@@ -1,0 +1,24 @@
+{
+  "file": "m5404.bin",
+  "scope": "Phantasma: the restricted elevator in the hangar (draft; 3 fullwidth menu lines, 39 chest placeholders, 42 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5404.bin:5831": "Voz sintética",
+    "m5404.bin:5839": "\\x07\\x05Este ascensor tiene restringido\\x01su uso en este momento.\\x02",
+    "m5404.bin:5898": "\\x07\\x05Si desea usarlo,\\x01autentíquese con la tarjeta\\x01de seguridad más reciente.\\x02",
+    "m5404.bin:6448": "Voz sintética",
+    "m5404.bin:6456": "\\x07\\x05──Autenticación completada.\\x02",
+    "m5404.bin:6524": "#1505F#6PBien...\\x02",
+    "m5404.bin:6572": "#1004F#11P¿N-no me digas que la tarjeta de antes\\x01de verdad funciona...?\\x02",
+    "m5404.bin:6641": "#1306F#11P¿Simple casualidad...\\x01o quizá era inevitable?\\x02",
+    "m5404.bin:6711": "#1004F#11P¿N-no me digas que la tarjeta de antes\\x01de verdad funciona...?\\x02",
+    "m5404.bin:6797": "#263F#11PUfufu...\\x01¡así que la tarjeta del señor\\x01sí funcionaba!\\x02\\x03#1306F¿Casualidad?\\x01¿O era inevitable?\\x02",
+    "m5404.bin:6922": "#1840F#12PFufu...\\x01No pensé que la tarjeta de ese hombre\\x01fuera a funcionar de verdad...\\x02\\x03#1067F...Entonces.........\\x02",
+    "m5404.bin:7032": "#1503F#6P…………………………………\\x02",
+    "m5404.bin:7085": "#1513F#6PEn cualquier caso...\\x01así ya podemos bajar al hangar.\\x02\\x03#1500FVamos a echar un vistazo.\\x02",
+    "m5404.bin:7179": "#1060F#12PSí... es cierto.\\x02",
+    "m5404.bin:7309": "\\x07\\x05La compuerta está firmemente cerrada.\\x02",
+    "m5404.bin:7879": "\\x07\\x05#40W  Los que carecen de «hazañas» pueden irse...\\x01       Si desean ser reconocidos,\\x01no hay otro camino que acumular batallas...\\x01\\x01Cuando superen 400 combates,\\x01  abriré mi «Puerta»...\\x07\\x00\\x02"
+  }
+}
