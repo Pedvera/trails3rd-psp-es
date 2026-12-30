@@ -1,0 +1,24 @@
+{
+  "file": "m7302.bin",
+  "scope": "Phantasma: the heretic Owen (draft; 1 ruby, 6 chest, 11 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m7302.bin:1450": "\\x07\\x02#80W#3S¡Uoooooooooo...!\\x07\\x00\\x02",
+    "m7302.bin:2012": "\\x07\\x02#60WKevin... Graham......\\x01#500W \\x01#60W...Cómo te atreves......\\x01cómo te atreves...... a mí......\\x07\\x00\\x02",
+    "m7302.bin:2134": "#1934F#5P¿Eh...?!\\x02",
+    "m7302.bin:2159": "#1075F#5PVaya...\\x01un «Hereje» al que yo eliminé.\\x02",
+    "m7302.bin:2243": "\\x07\\x02#60WSí......!\\x01Mi nombre es Owen......!\\x01#500W \\x01#60WFui enviado por ti......\\x01...¡fui tu primera víctima...!\\x07\\x00\\x02",
+    "m7302.bin:2400": "#1942F#5P¿O-Owen...?\\x02",
+    "m7302.bin:2435": "#1065F#5PEl antiguo obispo del Departamento de Ceremonias...\\x02\\x03#1072FEl que, por rencor tras ser expulsado\\x01por corrupción, contrató jaegers\\x01para atacar la «Casa Aster».\\x02",
+    "m7302.bin:2574": "#1931F#5P......Ah............\\x02",
+    "m7302.bin:2607": "#1075F#5PTambién fue la primera presa\\x01que abatí como «Cazador de Herejes».\\x02\\x03#1073FJe, je, quién iba a decir que volveríamos\\x01a encontrarnos en un lugar así...\\x02\\x03Oye, ¿qué se siente?\\x01Vagar por el «Purgatorio» sin poder\\x01ni siquiera morir entre las llamas.\\x02",
+    "m7302.bin:2845": "\\x07\\x02#80WArde...... duele...... te odio......\\x07\\x00\\x02",
+    "m7302.bin:2916": "\\x07\\x02#60W...Te odio... arde... te odio...\\x01#50WTe odio... duele... te odio... ayúdame...\\x01#40W...Arde... te odio... duele... te odio...\\x01#30WAyúdame... arde... te odio... te odio...\\x01#20W...Te odio... ayúdame... te odio... arde...\\x01#15WAyúdame... ayúdame... ayúdame... ayúdame...\\x01#10WAyúdame... ayúdame... ayúdame... ayúdame...\\x01#10WAyúdame... ayúdame... ayúdame... ayúdame...\\x01#10WAyúdame... ayúdame... ayúdame... ayúdame...\\x07\\x00\\x02",
+    "m7302.bin:3410": "#1935F#5P......Uh............\\x02",
+    "m7302.bin:3441": "#1075F#5PHa, ha, qué lástima das.\\x02\\x03#1073FBueno, da igual...\\x01parece que has sufrido bastante,\\x01así que te daré el golpe de gracia una vez más.\\x02",
+    "m7302.bin:4078": "#1067F#6P……………………………………\\x02",
+    "m7302.bin:4121": "#1949F#6P...Kevin............\\x02",
+    "m7302.bin:4168": "#1075F#12P...Y bien.\\x01Todavía queda un largo camino.\\x02\\x03#1840FAvancemos rápido.\\x02"
+  }
+}

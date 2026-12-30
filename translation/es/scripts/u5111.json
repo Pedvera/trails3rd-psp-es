@@ -1,0 +1,24 @@
+{
+  "file": "u5111.bin",
+  "scope": "Phantasma: Gilberts hungry night (draft; 4 menu/UI, 13 chest, 9 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u5111.bin:3170": "#1079F#5P¿Esto es...?\\x02",
+    "u5111.bin:3195": "#1504F#5P¿La iluminación cambió de repente...?\\x02\\x03#1503FY además...\\x01parece que también está oscuro afuera.\\x02",
+    "u5111.bin:3277": "#1065F#5PSí...\\x01parece que se hizo de noche,\\x01como en la capital.\\x02\\x03#1063FPuede que haya algún cambio...\\x01Exploremos con cuidado.\\x02",
+    "u5111.bin:3415": "#1502F#5PEntendido.\\x02",
+    "u5111.bin:4201": "Voz de Gilbert",
+    "u5111.bin:4216": "#5P#40WÑam, ñam, ñam...\\x01...Hmph... mastic, mastic...\\x02\\x03¿Quién ayuda a esa gente...? mastic...\\x01...Ayudar... mastic, mastic...\\x02",
+    "u5111.bin:4368": "Voz de Gilbert",
+    "u5111.bin:4383": "#5P#60W¡Ugh!#500W \\x01#40WMmmgggggggg... #500W \\x01#20WToc, toc (← golpes en el pecho)\\x02",
+    "u5111.bin:4483": "Voz de Gilbert",
+    "u5111.bin:4498": "#5P#4S¡Buaaaahh!!\\x02",
+    "u5111.bin:4556": "Voz de Gilbert",
+    "u5111.bin:4571": "#5P#40W...P-pensé que moriría...\\x02",
+    "u5111.bin:4615": "Voz de Gilbert",
+    "u5111.bin:4630": "#5P#40W...Eh... ¿qué será?\\x01............Me sale sudor de los ojos...\\x02",
+    "u5111.bin:4703": "Voz de Gilbert",
+    "u5111.bin:4718": "#5P#40WNo estoy llorando... no estoy llorando...\\x02\\x03Ugh... mastic...\\x01...hip, hip... ñam, ñam...\\x02"
+  }
+}

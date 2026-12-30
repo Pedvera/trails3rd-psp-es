@@ -1,0 +1,24 @@
+{
+  "file": "m5504.bin",
+  "scope": "Phantasma: the sealed training ground of the Guild (draft; 4 menu/UI, 4 chest, 4 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5504.bin:2085": "#1506F#11P¡Schera!\\x02",
+    "m5504.bin:2113": "#529F#6P………………………………\\x02",
+    "m5504.bin:2165": "#1543F#11POh... ¡Schera!\\x02",
+    "m5504.bin:2215": "#1317F#11P¡Schera...!\\x02",
+    "m5504.bin:2264": "#072F#11P¡Scherazard...!\\x02",
+    "m5504.bin:2314": "#065F#11P¡S-Schera...!\\x02",
+    "m5504.bin:2368": "#1163F#11P¡Scherazard...!\\x02",
+    "m5504.bin:2406": "#1065F#11PAhora es la señorita Schera...\\x02\\x03#1063FComo era de esperar en el campo de entrenamiento del Gremio,\\x01parece que todos son bracers.\\x02",
+    "m5504.bin:2513": "#1502F#11P...Derrotémoslo como sea\\x01y recuperemos la piedra de sellado.\\x02\\x03Así deberíamos poder liberar\\x01a la verdadera Schera.\\x02",
+    "m5504.bin:2621": "#1069F#11P¡Sí...!\\x02",
+    "m5504.bin:3992": "#1078F#6P¡Bien...!\\x02",
+    "m5504.bin:4017": "#1513F#11PAsí...\\x01ya podemos liberar a Schera.\\x02",
+    "m5504.bin:4086": "#413F#11PUf...\\x01la señorita del látigo, ¿eh?\\x02",
+    "m5504.bin:4148": "#1541F#11PFufu...\\x01Así que por fin nos reencontramos.\\x02\\x03#1540FEntonces, sin más,\\x01volvamos a la base.\\x02",
+    "m5504.bin:4263": "#1075F#6PSí, no hay duda.\\x02\\x03#1060FBien...\\x01volvamos enseguida a la base.\\x02",
+    "m5504.bin:4359": "#811F#11PJe, je, qué ganas tengo.\\x02\\x03#1310FCon Schera de nuestro lado,\\x01somos invencibles, sin duda.\\x02"
+  }
+}
