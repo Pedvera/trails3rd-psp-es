@@ -1,0 +1,18 @@
+{
+  "file": "m5508.bin",
+  "scope": "Phantasma: the final training ground (draft; 11 menu/UI, 4 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, ruby, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5508.bin:751": "#270FHmm...\\x01es una instalación bastante completa.\\x02",
+    "m5508.bin:812": "#178FEsto es...\\x01una instalación bastante completa.\\x02",
+    "m5508.bin:875": "#073FOh...\\x01esto sí es bastante completo.\\x02",
+    "m5508.bin:924": "#1079F#6PEsto es...\\x01una instalación bastante completa.\\x02",
+    "m5508.bin:988": "#1316FSí, el interior también es bastante complicado\\x01y me hizo esforzarme mucho.\\x02\\x03#812FHubo lugares tan malos como para\\x01no ver nada en la oscuridad.\\x02",
+    "m5508.bin:1131": "#1525FSí, recuerdo que yo también\\x01me esforcé bastante.\\x02",
+    "m5508.bin:1207": "#1525FSí, el interior también es bastante complicado\\x01y recuerdo haber sufrido mucho.\\x02\\x03#1522FHubo lugares de lo más siniestros,\\x01tan oscuros que no se veía nada.\\x02",
+    "m5508.bin:1342": "#1502F#12PProbablemente aquí...\\x01se realizó el entrenamiento final\\x01de Estelle y los demás.\\x02\\x03#1505FEl interior es complicado, y al cortarse la luz\\x01hay zonas donde no se ve nada.\\x02",
+    "m5508.bin:1493": "#1067F#6PHmm, será mejor suponer\\x01que hay trampas...\\x02\\x03#1063FEl último «campo de entrenamiento»...\\x01¡vamos con todo!\\x02",
+    "m5508.bin:1612": "#1502F#12P¡Sí...!\\x02"
+  }
+}

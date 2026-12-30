@@ -1,0 +1,17 @@
+{
+  "file": "u4200.bin",
+  "scope": "Phantasma: the sealed castle gate (draft; 4 menu/UI, 3 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, ruby, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u4200.bin:886": "\\x07\\x05Un soldado acorazado especialmente grande\\x01bloquea la puerta del castillo.\\x02",
+    "u4200.bin:1992": "#178F#5P...¿Esto es...?\\x02",
+    "u4200.bin:2020": "#065F#11P¿U-un emblema mágico...?\\x02",
+    "u4200.bin:2055": "#1443F#11P...Parece estar sellado\\x01por un poder espiritual.\\x02\\x03Quizá sea difícil abrirlo\\x01por la fuerza.\\x02",
+    "u4200.bin:2165": "#176F#5PSí...\\x01tiene ese aire.\\x02\\x03#175FAsí que si no hacemos algo,\\x01el sello no se abrirá...\\x02",
+    "u4200.bin:2266": "#1065F#11PLa probabilidad es alta.\\x02\\x03#1063F...¿Qué hacemos?\\x01¿Probamos en otro lugar?\\x02",
+    "u4200.bin:2369": "#178F#5PSí...\\x01por ahora solo nos queda rogar a la Diosa\\x01por la seguridad de Su Majestad.\\x02\\x03Volvamos a explorar la ciudad.\\x02",
+    "u4200.bin:2469": "#1060F#11PEntendido.\\x02\\x03En todo caso, recorramos\\x01todos los lugares accesibles.\\x02",
+    "u4200.bin:3076": "\\x07\\x05#40WTú, la espada guardiana del palacio,\\x01  junto a la espada firme que sirve a la familia real,\\x01  tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02"
+  }
+}
