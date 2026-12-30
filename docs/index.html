@@ -6,9 +6,11 @@
   <title>Trails 3rd ES — Traducción al español</title>
   <meta name="description" content="Traducción fan al español de The Legend of Heroes: Trails in the Sky the 3rd (PSP). Avance, bitácora y guion abierto para revisión.">
   <meta name="theme-color" content="#100d15">
+  <script>document.documentElement.classList.add("js");</script>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<div class="read-progress" id="read-progress" aria-hidden="true"></div>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="site-header">
   <div class="wrap nav">
@@ -22,8 +24,9 @@
 <main id="contenido">
 
 <section class="hero">
+  <div class="hero-bg" aria-hidden="true"><img src="assets/arte/monitor-codigo.jpg" alt=""></div>
   <div class="wrap hero-grid">
-    <div>
+    <div class="hero-enter">
       <span class="eyebrow">Fan translation · japonés → español</span>
       <h1>Trails in the Sky the 3rd,<br>en español.</h1>
       <p class="hero-lead">Un proyecto abierto para traducir al español neutro el tercer capítulo de la trilogía de Liberl en PSP. Acá podés seguir el avance, leer la bitácora y revisar el borrador completo del guion.</p>
@@ -37,7 +40,7 @@
       <div class="ring" role="img" aria-label="Avance global: 27.7%">
         <svg viewBox="0 0 240 240" aria-hidden="true">
           <circle class="ring-track" cx="120" cy="120" r="104"></circle>
-          <circle class="ring-fill" cx="120" cy="120" r="104" stroke-dasharray="653.45" stroke-dashoffset="472.45"></circle>
+          <circle class="ring-fill" cx="120" cy="120" r="104" stroke-dasharray="653.45" stroke-dashoffset="472.45" style="--ring-circ:653.45;--target-offset:472.45"></circle>
         </svg>
         <div class="ring-label"><span class="ring-pct">27.7%</span><span class="ring-sub">del corpus</span></div>
       </div>
@@ -45,11 +48,11 @@
         <div><strong>6.538</strong>cadenas traducidas</div>
         <div><strong>107 / 352</strong>scripts iniciados</div>
       </div>
-      <p class="muted" style="margin:0;font-size:.76rem">Actualizado: 29/12/2026 22:13 (-03:00)</p>
+      <p class="muted" style="margin:0;font-size:.76rem">Actualizado: 29/12/2026 22:15 (-03:00)</p>
     </aside>
   </div>
   <div class="wrap">
-    <div class="stat-grid" aria-label="Resumen de avance">
+    <div class="stat-grid reveal" aria-label="Resumen de avance">
       <div class="panel stat"><span class="stat-value">6.538</span><span class="stat-label">Cadenas en borrador</span><span class="stat-note">100% pendiente de revisión humana</span></div>
       <div class="panel stat"><span class="stat-value">107 <small style="font-size:.55em;color:var(--muted)">de 352</small></span><span class="stat-label">Scripts iniciados</span><span class="stat-note">30.4% del total de archivos</span></div>
       <div class="panel stat"><span class="stat-value">17.090</span><span class="stat-label">Spans restantes</span><span class="stat-note">sobre 23.628 del corpus</span></div>
@@ -58,55 +61,77 @@
   </div>
 </section>
 
+<section class="section" style="padding-top:2.4rem">
+  <div class="wrap">
+    <div class="atelier reveal">
+      <figure class="atelier-figure">
+        <img src="assets/arte/taller-nocturno.jpg" alt="Escritorio de trabajo nocturno junto a una ventana, con libros, cuadernos y una lámpara cálida" loading="lazy">
+        <figcaption>El taller de traducción: imágenes de atmósfera generadas para el sitio; no son capturas del juego.</figcaption>
+      </figure>
+      <div class="atelier-side">
+        <blockquote class="pull-quote">«Cada tanda elige un script, traduce sus cadenas, valida los códigos de control y deja el borrador listo para que alguien lo revise.»<footer>El proceso detrás del contador</footer></blockquote>
+        <figure class="atelier-mini">
+          <img src="assets/arte/monitor-codigo.jpg" alt="Monitor retro con líneas de código iluminando un escritorio oscuro" loading="lazy">
+          <figcaption>Del texto extraído al borrador revisable. Imagen generada para el sitio.</figcaption>
+        </figure>
+        <div class="panel">
+          <h3>Un guion, tres capas</h3>
+          <p><strong>Extracción y corpus:</strong> los spans del guion japonés marcan el total. <strong>Traducción:</strong> las cadenas en español viven en archivos JSON versionados. <strong>Revisión:</strong> cada línea se puede abrir, leer y reportar desde el visor.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head reveal">
       <div><p class="section-kicker">Panorama</p><h2>Avance por tipo de script</h2></div>
       <p>El contador global suma todas las cadenas traducidas y las compara con los 23.628 spans extraídos del guion japonés. Las barras muestran cuánto se avanzó en cada prefijo de archivo.</p>
     </div>
     <div class="two-col">
-      <div class="panel prefix-bars" aria-label="Avance por prefijo de archivo">
+      <div class="panel prefix-bars reveal" aria-label="Avance por prefijo de archivo">
         <div class="bar-row">
   <span class="bar-name">m</span>
-  <div class="bar-track" title="Historia principal: 1.515 de 5.774 spans"><div class="bar-fill" style="width:26.2%"></div></div>
+  <div class="bar-track" title="Historia principal: 1.515 de 5.774 spans"><div class="bar-fill" style="--bar-scale:0.2620;--bar-delay:0ms"></div></div>
   <span class="bar-val">1.515 · 26.2%</span>
 </div><div class="bar-row">
   <span class="bar-name">t</span>
-  <div class="bar-track" title="Puertas y episodios: 2.862 de 8.016 spans"><div class="bar-fill" style="width:35.7%"></div></div>
+  <div class="bar-track" title="Puertas y episodios: 2.862 de 8.016 spans"><div class="bar-fill" style="--bar-scale:0.3570;--bar-delay:70ms"></div></div>
   <span class="bar-val">2.862 · 35.7%</span>
 </div><div class="bar-row">
   <span class="bar-name">u</span>
-  <div class="bar-track" title="Escenas: 396 de 5.401 spans"><div class="bar-fill" style="width:7.3%"></div></div>
+  <div class="bar-track" title="Escenas: 396 de 5.401 spans"><div class="bar-fill" style="--bar-scale:0.0730;--bar-delay:140ms"></div></div>
   <span class="bar-val">396 · 7.3%</span>
 </div><div class="bar-row">
   <span class="bar-name">c</span>
-  <div class="bar-track" title="Misiones y escenas: 463 de 1.135 spans"><div class="bar-fill" style="width:40.8%"></div></div>
+  <div class="bar-track" title="Misiones y escenas: 463 de 1.135 spans"><div class="bar-fill" style="--bar-scale:0.4080;--bar-delay:210ms"></div></div>
   <span class="bar-val">463 · 40.8%</span>
 </div><div class="bar-row">
   <span class="bar-name">e</span>
-  <div class="bar-track" title="Prólogo y epílogo: 1.169 de 1.961 spans"><div class="bar-fill" style="width:59.6%"></div></div>
+  <div class="bar-track" title="Prólogo y epílogo: 1.169 de 1.961 spans"><div class="bar-fill" style="--bar-scale:0.5960;--bar-delay:280ms"></div></div>
   <span class="bar-val">1.169 · 59.6%</span>
 </div><div class="bar-row">
   <span class="bar-name">p</span>
-  <div class="bar-track" title="Escenas: 58 de 818 spans"><div class="bar-fill" style="width:7.1%"></div></div>
+  <div class="bar-track" title="Escenas: 58 de 818 spans"><div class="bar-fill" style="--bar-scale:0.0710;--bar-delay:350ms"></div></div>
   <span class="bar-val">58 · 7.1%</span>
 </div><div class="bar-row">
   <span class="bar-name">r</span>
-  <div class="bar-track" title="Registros: 75 de 467 spans"><div class="bar-fill" style="width:16.1%"></div></div>
+  <div class="bar-track" title="Registros: 75 de 467 spans"><div class="bar-fill" style="--bar-scale:0.1610;--bar-delay:420ms"></div></div>
   <span class="bar-val">75 · 16.1%</span>
 </div><div class="bar-row">
   <span class="bar-name">otros</span>
-  <div class="bar-track" title="Otros: 0 de 56 spans"><div class="bar-fill" style="width:0.6%"></div></div>
+  <div class="bar-track" title="Otros: 0 de 56 spans"><div class="bar-fill" style="--bar-scale:0.0120;--bar-delay:490ms"></div></div>
   <span class="bar-val">0 · 0.0%</span>
 </div>
       </div>
       <div class="stack">
-        <div class="panel highlight">
+        <div class="panel highlight reveal" style="--delay:80ms">
           <span class="num">01</span>
           <h3>Tablero transparente</h3>
           <p>Los números salen directo de <code>translation/es/scripts/*.json</code>: qué scripts existen, cuántas cadenas tienen y qué porcentaje representan. Nada de capturas de pantalla estáticas como única fuente.</p>
         </div>
-        <div class="panel highlight">
+        <div class="panel highlight reveal" style="--delay:160ms">
           <span class="num">02</span>
           <h3>Guion abierto a revisión</h3>
           <p>El <a href="guion.html">visor de guion</a> permite leer todos los borradores, buscar por texto o archivo y abrir un issue de GitHub desde una línea concreta.</p>
@@ -118,11 +143,11 @@
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head reveal">
       <div><p class="section-kicker">Bitácora</p><h2>Últimos avances</h2></div>
       <a class="btn btn-ghost" href="bitacora.html">Ver toda la bitácora →</a>
     </div>
-    <div class="post-list"><a class="panel post-card" href="bitacora.html#2026-12-29-primer-cuarto">
+    <div class="post-list reveal"><a class="panel post-card" href="bitacora.html#2026-12-29-primer-cuarto">
   <img src="assets/capturas/prologo-03.png" alt="El Caballero Enmascarado revela su nombre en el prólogo, en español" loading="lazy">
   <div class="post-card-body">
     <div class="post-meta"><span class="tag">Hito</span><time datetime="2026-12-29">29 de diciembre de 2026</time></div>
@@ -169,7 +194,7 @@
       <p><a href="https://github.com/Pedvera/trails3rd-psp-es" target="_blank" rel="noopener noreferrer">Repositorio en GitHub ↗</a></p>
       <p><a href="https://github.com/Pedvera/trails3rd-psp-es/issues" target="_blank" rel="noopener noreferrer">Issues / erratas ↗</a></p>
       <p><a href="colaborar.html">Cómo colaborar</a></p>
-      <p><small>Actualizado: 29/12/2026 22:13</small></p>
+      <p><small>Actualizado: 29/12/2026 22:15</small></p>
     </div>
   </div>
 </footer>

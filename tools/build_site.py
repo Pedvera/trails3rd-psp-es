@@ -271,9 +271,11 @@ def page(title: str, current: str, body: str, description: str = "") -> str:
   <title>{e(title)}</title>
   <meta name="description" content="{e(desc)}">
   <meta name="theme-color" content="#100d15">
+  <script>document.documentElement.classList.add("js");</script>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<div class="read-progress" id="read-progress" aria-hidden="true"></div>
 {header(current)}
 <main id="contenido">
 {body}
@@ -306,16 +308,17 @@ def render_index(progress: dict, posts: list[dict]) -> str:
     offset = circumference * (1 - p["pct_spans"] / 100)
     latest = "\n".join(post_card(post) for post in posts[:3])
     bars = []
-    for item in p["by_prefix"]:
+    for idx, item in enumerate(p["by_prefix"]):
         bars.append(f"""<div class="bar-row">
   <span class="bar-name">{e(item["prefix"])}</span>
-  <div class="bar-track" title="{e(item["label"])}: {fmt_int(item["strings"])} de {fmt_int(item["corpus_spans"])} spans"><div class="bar-fill" style="width:{max(item["pct"], 0.6):.1f}%"></div></div>
+  <div class="bar-track" title="{e(item["label"])}: {fmt_int(item["strings"])} de {fmt_int(item["corpus_spans"])} spans"><div class="bar-fill" style="--bar-scale:{max(item["pct"] / 100, 0.012):.4f};--bar-delay:{idx * 70}ms"></div></div>
   <span class="bar-val">{fmt_int(item["strings"])} · {item["pct"]:.1f}%</span>
 </div>""")
     body = f"""
 <section class="hero">
+  <div class="hero-bg" aria-hidden="true"><img src="assets/arte/monitor-codigo.jpg" alt=""></div>
   <div class="wrap hero-grid">
-    <div>
+    <div class="hero-enter">
       <span class="eyebrow">Fan translation · japonés → español</span>
       <h1>Trails in the Sky the 3rd,<br>en español.</h1>
       <p class="hero-lead">Un proyecto abierto para traducir al español neutro el tercer capítulo de la trilogía de Liberl en PSP. Acá podés seguir el avance, leer la bitácora y revisar el borrador completo del guion.</p>
@@ -329,7 +332,7 @@ def render_index(progress: dict, posts: list[dict]) -> str:
       <div class="ring" role="img" aria-label="Avance global: {p["pct_spans"]}%">
         <svg viewBox="0 0 240 240" aria-hidden="true">
           <circle class="ring-track" cx="120" cy="120" r="{circle_r}"></circle>
-          <circle class="ring-fill" cx="120" cy="120" r="{circle_r}" stroke-dasharray="{circumference:.2f}" stroke-dashoffset="{offset:.2f}"></circle>
+          <circle class="ring-fill" cx="120" cy="120" r="{circle_r}" stroke-dasharray="{circumference:.2f}" stroke-dashoffset="{offset:.2f}" style="--ring-circ:{circumference:.2f};--target-offset:{offset:.2f}"></circle>
         </svg>
         <div class="ring-label"><span class="ring-pct">{p["pct_spans"]:.1f}%</span><span class="ring-sub">del corpus</span></div>
       </div>
@@ -341,7 +344,7 @@ def render_index(progress: dict, posts: list[dict]) -> str:
     </aside>
   </div>
   <div class="wrap">
-    <div class="stat-grid" aria-label="Resumen de avance">
+    <div class="stat-grid reveal" aria-label="Resumen de avance">
       <div class="panel stat"><span class="stat-value">{fmt_int(p["translated_strings"])}</span><span class="stat-label">Cadenas en borrador</span><span class="stat-note">100% pendiente de revisión humana</span></div>
       <div class="panel stat"><span class="stat-value">{p["translated_scripts"]} <small style="font-size:.55em;color:var(--muted)">de {p["total_files"]}</small></span><span class="stat-label">Scripts iniciados</span><span class="stat-note">{p["pct_scripts"]:.1f}% del total de archivos</span></div>
       <div class="panel stat"><span class="stat-value">{fmt_int(p["remaining_spans"])}</span><span class="stat-label">Spans restantes</span><span class="stat-note">sobre {fmt_int(p["total_spans"])} del corpus</span></div>
@@ -350,23 +353,45 @@ def render_index(progress: dict, posts: list[dict]) -> str:
   </div>
 </section>
 
+<section class="section" style="padding-top:2.4rem">
+  <div class="wrap">
+    <div class="atelier reveal">
+      <figure class="atelier-figure">
+        <img src="assets/arte/taller-nocturno.jpg" alt="Escritorio de trabajo nocturno junto a una ventana, con libros, cuadernos y una lámpara cálida" loading="lazy">
+        <figcaption>El taller de traducción: imágenes de atmósfera generadas para el sitio; no son capturas del juego.</figcaption>
+      </figure>
+      <div class="atelier-side">
+        <blockquote class="pull-quote">«Cada tanda elige un script, traduce sus cadenas, valida los códigos de control y deja el borrador listo para que alguien lo revise.»<footer>El proceso detrás del contador</footer></blockquote>
+        <figure class="atelier-mini">
+          <img src="assets/arte/monitor-codigo.jpg" alt="Monitor retro con líneas de código iluminando un escritorio oscuro" loading="lazy">
+          <figcaption>Del texto extraído al borrador revisable. Imagen generada para el sitio.</figcaption>
+        </figure>
+        <div class="panel">
+          <h3>Un guion, tres capas</h3>
+          <p><strong>Extracción y corpus:</strong> los spans del guion japonés marcan el total. <strong>Traducción:</strong> las cadenas en español viven en archivos JSON versionados. <strong>Revisión:</strong> cada línea se puede abrir, leer y reportar desde el visor.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head reveal">
       <div><p class="section-kicker">Panorama</p><h2>Avance por tipo de script</h2></div>
       <p>El contador global suma todas las cadenas traducidas y las compara con los {fmt_int(CORPUS_TOTAL_SPANS)} spans extraídos del guion japonés. Las barras muestran cuánto se avanzó en cada prefijo de archivo.</p>
     </div>
     <div class="two-col">
-      <div class="panel prefix-bars" aria-label="Avance por prefijo de archivo">
+      <div class="panel prefix-bars reveal" aria-label="Avance por prefijo de archivo">
         {''.join(bars)}
       </div>
       <div class="stack">
-        <div class="panel highlight">
+        <div class="panel highlight reveal" style="--delay:80ms">
           <span class="num">01</span>
           <h3>Tablero transparente</h3>
           <p>Los números salen directo de <code>translation/es/scripts/*.json</code>: qué scripts existen, cuántas cadenas tienen y qué porcentaje representan. Nada de capturas de pantalla estáticas como única fuente.</p>
         </div>
-        <div class="panel highlight">
+        <div class="panel highlight reveal" style="--delay:160ms">
           <span class="num">02</span>
           <h3>Guion abierto a revisión</h3>
           <p>El <a href="guion.html">visor de guion</a> permite leer todos los borradores, buscar por texto o archivo y abrir un issue de GitHub desde una línea concreta.</p>
@@ -378,11 +403,11 @@ def render_index(progress: dict, posts: list[dict]) -> str:
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head reveal">
       <div><p class="section-kicker">Bitácora</p><h2>Últimos avances</h2></div>
       <a class="btn btn-ghost" href="bitacora.html">Ver toda la bitácora →</a>
     </div>
-    <div class="post-list">{latest}</div>
+    <div class="post-list reveal">{latest}</div>
   </div>
 </section>
 
@@ -406,7 +431,7 @@ def render_bitacora(posts: list[dict]) -> str:
   <img src="{e(post["image"])}" alt="{e(post["image_alt"] or post["title"])}" loading="lazy">
   <figcaption class="figcaption">{e(post["image_alt"])}</figcaption>
 </figure>"""
-        articles.append(f"""<article class="panel blog-post" id="{e(post["slug"])}">
+        articles.append(f"""<article class="panel blog-post reveal" id="{e(post["slug"])}">
   <header>
     <div class="post-meta"><span class="tag">{e(post["tag"])}</span><time datetime="{e(post["date"])}">{e(post["date_display"])}</time></div>
     <h2>{e(post["title"])}</h2>
@@ -416,7 +441,7 @@ def render_bitacora(posts: list[dict]) -> str:
 </article>""")
     body = f"""
 <section class="page-head">
-  <div class="wrap">
+  <div class="wrap reveal">
     <span class="eyebrow">Bitácora del proyecto</span>
     <h1>Avances, sin spoilers pesados.</h1>
     <p>Entradas breves sobre hitos de traducción, zonas del juego que se van cubriendo y capturas de cómo se ve el texto en pantalla. La bitácora se actualiza por día, no por cada tanda automática.</p>
@@ -441,7 +466,7 @@ def render_guion(scripts: list[dict], progress: dict) -> str:
         chips.append('<button class="chip" type="button" data-prefix="' + e(other[0]) + '" aria-pressed="false">otros</button>')
     body = f"""
 <section class="page-head">
-  <div class="wrap">
+  <div class="wrap reveal">
     <span class="eyebrow">Borrador abierto</span>
     <h1>Guion traducido.</h1>
     <p>Todo lo que ya tiene borrador en español, ordenado por archivo. Podés buscar por texto, archivo o zona, abrir un script y reportar una línea concreta. Son <strong>{progress["translated_scripts"]} scripts</strong> y <strong>{fmt_int(progress["translated_strings"])} cadenas</strong> al {e(progress["updated_display"])}.</p>
@@ -473,7 +498,7 @@ def render_guion(scripts: list[dict], progress: dict) -> str:
 def render_colaborar(progress: dict) -> str:
     body = f"""
 <section class="page-head">
-  <div class="wrap">
+  <div class="wrap reveal">
     <span class="eyebrow">Revisión humana</span>
     <h1>Tu mirada también traduce.</h1>
     <p>La traducción está en borrador y necesita hablantes nativos de español que lean, marquen dudas y propongan mejores formas de decir las cosas. No hace falta saber programar ni conocer el juego de memoria.</p>

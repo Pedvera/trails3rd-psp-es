@@ -262,4 +262,51 @@
       window.open(url, "_blank", "noopener,noreferrer");
     });
   }
+
+  /* ---------- Movimiento editorial: scroll reveal, progreso de lectura y parallax ---------- */
+  const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const revealEls = Array.from(document.querySelectorAll(".reveal"));
+  if (!reduceMotion && "IntersectionObserver" in window && revealEls.length) {
+    const io = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      }
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    revealEls.forEach((el) => io.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add("is-visible"));
+  }
+
+  const progressBar = document.getElementById("read-progress");
+  const heroBg = document.querySelector(".hero-bg");
+  let ticking = false;
+  function onScrollFrame() {
+    ticking = false;
+    const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+    if (progressBar && !reduceMotion) {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = max > 0 ? Math.min(1, Math.max(0, scrollTop / max)) : 0;
+      progressBar.style.transform = "scaleX(" + ratio.toFixed(4) + ")";
+    }
+    if (heroBg && !reduceMotion && scrollTop < window.innerHeight * 1.2) {
+      heroBg.style.setProperty("--hero-shift", (scrollTop * 0.08).toFixed(2));
+    }
+  }
+  function requestScrollFrame() {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(onScrollFrame);
+    }
+  }
+  if (!reduceMotion) {
+    window.addEventListener("scroll", requestScrollFrame, { passive: true });
+    window.addEventListener("resize", requestScrollFrame);
+    requestScrollFrame();
+  } else if (progressBar) {
+    progressBar.style.display = "none";
+  }
+
 })();
