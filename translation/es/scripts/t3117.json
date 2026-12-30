@@ -1,0 +1,19 @@
+{
+  "file": "t3117.bin",
+  "scope": "Star Door / episode: the greenhouse and the orbal puppet project (draft; 1 ruby line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, ruby and empty lines left untranslated.",
+  "strings": {
+    "t3117.bin:346": "Sin embargo, las marionetas orbal\\x01no son mi especialidad.\\x02",
+    "t3117.bin:397": "Je, je, primero reunamos datos\\x01y hagamos el diseño básico.\\x02",
+    "t3117.bin:457": "Los experimentos del invernadero\\x01ya están todos terminados.\\x02",
+    "t3117.bin:605": "Je, je, primero el diseño básico...\\x02",
+    "t3117.bin:639": "#053F(La madre de Tita también\\x01  tenía una mirada peligrosa...)\\x02\\x03#057F(............¿También debería\\x01  detener a este tipo...?)\\x02",
+    "t3117.bin:779": "Desde ahora, el cuidado del invernadero\\x01está a mi cargo.\\x02",
+    "t3117.bin:830": "Así debería poder dedicarme a mi investigación\\x01todo lo que quiera............\\x02",
+    "t3117.bin:891": "Ay, ¿en qué debería trabajar?\\x01¡No se me ocurre nada...!\\x02",
+    "t3117.bin:959": "El senior Ray creó en solo tres meses\\x01una planta que trae\\x01«sanación».\\x02",
+    "t3117.bin:1035": "Uf, no me lo puedo creer...\\x02",
+    "t3117.bin:1065": "Crear algo así sin apenas\\x01mejorar la variedad...\\x02"
+  }
+}

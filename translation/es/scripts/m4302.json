@@ -1,0 +1,16 @@
+{
+  "file": "m4302.bin",
+  "scope": "Phantasma: the distorted ruins (draft; 4 fullwidth menu/UI lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, ruby and empty lines left untranslated.",
+  "strings": {
+    "m4302.bin:646": "#178F#6P...Imposible...\\x02\\x03¿Cómo hemos podido llegar\\x01tan pronto al nivel más profundo...?\\x02",
+    "m4302.bin:719": "#1802F#6P¿El espacio está distorsionado...?\\x02",
+    "m4302.bin:762": "#1065F#6PNo, eso solo no explica\\x01por qué cambió la estructura\\x01de las ruinas.\\x02\\x03#1063FEn todo caso...\\x01avancemos hasta el fondo.\\x02\\x03Algo debe de estar esperándonos.\\x02",
+    "m4302.bin:914": "#1443F#6P...Entendido.\\x02",
+    "m4302.bin:957": "#1502F#6PParece mejor que preparemos\\x01todo con cuidado.\\x02",
+    "m4302.bin:1028": "#062F#6PS-será mejor que nos preparemos\\x01bien.\\x02",
+    "m4302.bin:1106": "#212F#6PNo entiendo bien, pero...\\x01será mejor ir con cuidado.\\x02",
+    "m4302.bin:1186": "#272F#6PHmm...\\x01parece que hará falta estar preparados.\\x02"
+  }
+}
