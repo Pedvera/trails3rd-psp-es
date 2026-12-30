@@ -1,0 +1,25 @@
+{
+  "file": "m7102.bin",
+  "scope": "Phantasma: the gremlin and the shrine of the fist (draft; 2 menu/UI, 5 ruby, 15 chest, 11 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, ruby, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m7102.bin:2990": "#1063F#11PTsk...\\x02",
+    "m7102.bin:3028": "#065F#11P¿Ay, ay, ay...?\\x02",
+    "m7102.bin:3072": "#216F#11P¿P-pero...?!\\x02",
+    "m7102.bin:3126": "#1162F#11P...Ugh.........\\x02",
+    "m7102.bin:3173": "#270F#11P...¡Ahí vienen...!\\x02",
+    "m7102.bin:3221": "#172F#11P¡¿Así de repente...?!\\x02",
+    "m7102.bin:4158": "#1068F#6PUf...\\x01Por fin lo ahuyentamos.\\x02\\x03#1063FPero...\\x01qué criatura tan extraña era esa.\\x02",
+    "m7102.bin:5125": "#1840F#6PEntiendo... buena descripción.\\x02\\x03#1068FEsqueletos, armaduras, fantasmas\\x01y ahora un duendecillo de cuento...\\x02",
+    "m7102.bin:5228": "#1840F#6PEntiendo... buena descripción.\\x02\\x03#1068FEsqueletos, armaduras, fantasmas\\x01y ahora un duendecillo de cuento...\\x02",
+    "m7102.bin:5349": "#1162F#6P...Parece que no nos lo pondrán\\x01nada fácil.\\x02",
+    "m7102.bin:5439": "#178F#6P...Parece que no nos lo pondrán\\x01nada fácil.\\x02",
+    "m7102.bin:5522": "#277F#6PHmph...\\x01parece que no será sencillo.\\x02",
+    "m7102.bin:5595": "#413F#6PUf...\\x01parece que no será nada fácil.\\x02",
+    "m7102.bin:7414": "\\x07\\x05#40WTú, que hablas de ti mismo con el puño,\\x01  tráelo ante mí.\\x01#500W \\x01#40W  Si lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
+    "m7102.bin:9057": "\\x07\\x02#56Isepith de tierra × 100\\x01\\x07\\x02#57Isepith de agua × 100\\x01\\x07\\x02#58Isepith de fuego × 100\\x01\\x07\\x02#59Isepith de viento × 100\\x01\\x07\\x02#62Isepith de tiempo × 100\\x01\\x07\\x02#60Isepith de espacio × 100\\x01\\x07\\x02#61Isepith de espejismo × 100\\x01\\x07\\x00 obtenidos.\\x02",
+    "m7102.bin:9383": "\\x07\\x021000 miras\\x07\\x00 obtenidas.\\x02",
+    "m7102.bin:9569": "\\x07\\x02#56Isepith de tierra × 100\\x01\\x07\\x02#57Isepith de agua × 100\\x01\\x07\\x02#58Isepith de fuego × 100\\x01\\x07\\x02#59Isepith de viento × 100\\x01\\x07\\x02#62Isepith de tiempo × 100\\x01\\x07\\x02#60Isepith de espacio × 100\\x01\\x07\\x02#61Isepith de espejismo × 100\\x01\\x07\\x00 obtenidos.\\x02"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "file": "u4406.bin",
+  "scope": "Phantasma: the «Lince» docked in Grancel (draft; 3 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, ruby, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u4406.bin:572": "#1079F¿Q-qué...?\\x02",
+    "u4406.bin:642": "#1444F¿Eh...?\\x02",
+    "u4406.bin:710": "#065F¿Eeeh...?\\x02",
+    "u4406.bin:781": "#173F¿Eh...?\\x02",
+    "u4406.bin:850": "#273FMmm...?\\x02",
+    "u4406.bin:1194": "#065F#11PEl «Lince»...\\x01¿Qué hace aquí...?\\x02",
+    "u4406.bin:1259": "#270F#11PEl «Lince»...\\x01¿Por qué en un lugar así?\\x02",
+    "u4406.bin:1309": "#1443F#11P...Así que es\\x01una nave conocida.\\x02",
+    "u4406.bin:1362": "#1065F#5PComo el «Arseille»,\\x01es la aeronave de los piratas aéreos\\x01que abordaron la ciudad flotante...\\x02\\x03#1063FAunque escuché que ya\\x01dejaron la piratería.\\x02",
+    "u4406.bin:1524": "#176F#11PDespués del incidente,\\x01fueron indultados por Su Majestad\\x01y quedaron libres de cargos.\\x02\\x03#175FDeberían de estar trabajando\\x01en transporte con aeronaves...\\x02",
+    "u4406.bin:1678": "#272F#11PTras el incidente,\\x01debieron de quedar sin cargos\\x01por el indulto de la reina Alicia.\\x02\\x03Escuché que ahora se dedican\\x01al transporte en aeronave...\\x02",
+    "u4406.bin:1816": "#1840F#5PYa veo, así que era eso.\\x02",
+    "u4406.bin:1857": "#1446F#11P...Entiendo.\\x02\\x03#1802FPero, ¿por qué está\\x01esa nave en un lugar así?\\x02",
+    "u4406.bin:1932": "#1067F#5PSi trabajan en transporte,\\x01podrían haber venido a Grancel\\x01por trabajo...\\x02\\x03#1060FBueno, no importa;\\x01en todo caso, exploremos adentro.\\x02",
+    "u4406.bin:2315": "\\x07\\x05La cerradura de la puerta se abrió.\\x02",
+    "u4406.bin:2426": "\\x07\\x05La puerta está cerrada con llave.\\x02",
+    "u4406.bin:2694": "\\x07\\x05La puerta está cerrada con llave.\\x02",
+    "u4406.bin:2746": "#1841F#6PVaya, eso no vale.\\x02\\x03#1063FPuede que haya alguien adentro...\\x02",
+    "u4406.bin:2823": "#1803F#6P…………………………………\\x02\\x03#1440F...¿Rompemos la puerta por la fuerza?\\x02",
+    "u4406.bin:2910": "#1061F#4PSí, claro──\\x02\\x01#1063F¡Pero bueno, los métodos radicales para después!\\x02\\x03¡Pensemos en otra forma\\x01de abrirla!?\\x02",
+    "u4406.bin:3032": "#560F#5PAl ser la puerta de una aeronave,\\x01debe de ser bastante resistente.\\x02\\x03Puede que no se rompa\\x01tan fácilmente...\\x02",
+    "u4406.bin:3147": "#272F#5PUna puerta de aeronave\\x01debe de ser muy resistente.\\x02\\x03#270FNo cederá tan fácilmente.\\x02",
+    "u4406.bin:3241": "#1447F#5PSí, por supuesto que era una broma.\\x02",
+    "u4406.bin:3280": "#1068F#4P(Por eso te miraba\\x01  tan en serio...)\\x02\\x03#1060FBueno, quizá encontremos\\x01la llave en algún lugar.\\x02\\x03Dejemos esto por ahora.\\x02"
+  }
+}
