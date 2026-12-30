@@ -1,0 +1,22 @@
+{
+  "file": "m4113.bin",
+  "scope": "Phantasma: the Elbe scenic route (draft; 4 fullwidth menu/UI lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m4113.bin:1314": "#1164F#6PEsto es...\\x01parece el estanque Romar.\\x02",
+    "m4113.bin:1381": "#173F#6PEsto es...\\x01parece el estanque Romar.\\x02",
+    "m4113.bin:1445": "#1004F#6P¿Esto es...?\\x01¿No es el estanque Romar?\\x02",
+    "m4113.bin:1510": "#1504F#6PEsto es...\\x01¿No es el estanque Romar?\\x02",
+    "m4113.bin:1577": "#265F#6PAy...\\x01parece el extremo del camino turístico de Elbe.\\x02",
+    "m4113.bin:1645": "#073F#6PEsto es...\\x01el extremo del camino turístico, creo.\\x02",
+    "m4113.bin:1711": "#052F#6PEsto es...\\x01el extremo del camino turístico, creo.\\x02",
+    "m4113.bin:1777": "#1523F#6PEsto es...\\x01el extremo del camino turístico, creo.\\x02",
+    "m4113.bin:1842": "#814F#6P¿Esto es...?\\x01el extremo del camino turístico, ¿verdad?\\x02",
+    "m4113.bin:1912": "#113F#6PEsto es...\\x01parece el estanque Romar.\\x02",
+    "m4113.bin:1976": "#1543F#6POh...\\x01parece el extremo del camino turístico de Elbe.\\x02",
+    "m4113.bin:2047": "#065F#6P¿Esto es...?\\x01creo que cerca de la capital...\\x02",
+    "m4113.bin:2113": "#1442F#6P...Un lugar hermoso...\\x02",
+    "m4113.bin:2146": "#1065F#6PEl camino turístico de Elbe...\\x01así que han recreado la zona\\x01cerca del palacio real de Liberl.\\x02\\x03#1063FYa que ellos lo prepararon,\\x01debe de haber algún truco.\\x02\\x03Primero exploremos todo\\x01el alcance al que podamos llegar.\\x02"
+  }
+}

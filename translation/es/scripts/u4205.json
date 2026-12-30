@@ -1,0 +1,20 @@
+{
+  "file": "u4205.bin",
+  "scope": "Phantasma: a mysterious spirit (draft; 1 chest placeholder, 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u4205.bin:1339": "#1444F#12P...Ah.........\\x02",
+    "u4205.bin:1367": "#1063F#6P¿Q-qué...?!\\x02",
+    "u4205.bin:1746": "\\x07\\x0c\\x18#2S#80WBien...... hasta aquí......\\x01......han llegado......\\x02",
+    "u4205.bin:1807": "\\x07\\x0c\\x18#2S#80WA ustedes......\\x01......les confío esto......\\x02",
+    "u4205.bin:1860": "\\x07\\x0c\\x18#2S#80W...Por favor...... mi...... ...\\x02",
+    "u4205.bin:2434": "#1063F#6P...¿Qué era eso...?\\x02",
+    "u4205.bin:2465": "#1802F#6P………………………………\\x02",
+    "u4205.bin:2504": "#173F#11P¿U-un fantasma...?\\x02\\x03#175F...N-no...\\x01esa presencia me suena de algo...\\x02",
+    "u4205.bin:2595": "#1503F#11P...Parece que no era\\x01un simple espíritu.\\x02",
+    "u4205.bin:2669": "#063F#11PMe asusté, pero...\\x02\\x03no parecía dar\\x01tanto miedo...\\x02",
+    "u4205.bin:2766": "#212F#11PMe asusté, pero...\\x02\\x03no parecía dar\\x01tanto miedo...\\x02",
+    "u4205.bin:2865": "#272F#11P...Parece que no era\\x01un simple espíritu.\\x02"
+  }
+}

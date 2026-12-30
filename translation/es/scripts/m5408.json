@@ -1,0 +1,22 @@
+{
+  "file": "m5408.bin",
+  "scope": "Phantasma: the black ark Glorioso (draft; 4 fullwidth menu/UI lines, 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5408.bin:1484": "#1506F#6P¡Esto es...!\\x02",
+    "m5408.bin:2266": "#1306F#6PEl «Arca Carmesí», Glorioso...\\x02\\x03parece que su color se volvió\\x01negro como un cuervo.\\x02\\x03#261FUfufu, ¿se habrá comido\\x01algo quemado?\\x02",
+    "m5408.bin:2419": "#1065F#6PEl «Arca Carmesí», Glorioso...\\x02\\x03#1063Fpero en una versión\\x01de color totalmente negro.\\x02",
+    "m5408.bin:2525": "#1002F#6PV-vaya, es justo el «Arca Negra»...\\x02",
+    "m5408.bin:2568": "#1505F#6PPor lo que se ve, la forma y el tamaño del casco\\x01son casi iguales al original.\\x02\\x03#1502FParece que tendremos que entrar\\x01y explorar el interior.\\x02",
+    "m5408.bin:2718": "#212F#6PEs justo el «Arca Negra»...\\x02",
+    "m5408.bin:2758": "#1505F#6PPor lo que se ve, la forma y el tamaño del casco\\x01son casi iguales al original.\\x02\\x03#1502FParece que tendremos que entrar\\x01y explorar el interior.\\x02",
+    "m5408.bin:2908": "#1505F#6PSí...\\x01es justo el «Arca Negra».\\x02\\x03#1502FPor lo que se ve, la forma y el tamaño del casco\\x01son casi iguales al original.\\x02\\x03Parece que tendremos que entrar\\x01y explorar el interior.\\x02",
+    "m5408.bin:3093": "#1505F#6PSí...\\x01es justo el «Arca Negra».\\x02\\x03#1502FPor lo que se ve, la forma y el tamaño del casco\\x01son casi iguales al original.\\x02\\x03Parece que tendremos que entrar\\x01y explorar el interior.\\x02",
+    "m5408.bin:3263": "#1841F#6PSí, como era de esperar del último dominio...\\x01no parece que vaya a ser sencillo.\\x02\\x03#1063FComo en el laboratorio, es muy probable\\x01que ronden las armas humanoides de la Sociedad.\\x02\\x03Avancemos con cuidado.\\x02",
+    "m5408.bin:3430": "#1500F#6PSí... entendido.\\x02",
+    "m5408.bin:3931": "\\x07\\x05Josette ha aprendido la S-Craft\\x01\\x07\\x02«Wildcat II»\\x07\\x05.\\x02",
+    "m5408.bin:4005": "\\x07\\x05La S-Craft de Josette\\x01\\x07\\x02«Wildcat»\\x07\\x05 se ha mejorado.\\x02",
+    "m5408.bin:4081": "\\x07\\x05Con la participación de Dorn y Keel,\\x01además del ataque de cañón Gatling,\\x01se añade un potente ataque de misiles.\\x02"
+  }
+}
