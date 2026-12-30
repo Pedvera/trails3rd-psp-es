@@ -1,0 +1,25 @@
+{
+  "file": "t0301.bin",
+  "scope": "Prologue memory: a late-night conversation with Cassius (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved.",
+  "strings": {
+    "t0301.bin:1121": "Voz de hombre",
+    "t0301.bin:1130": "…………Joshua.\\x02",
+    "t0301.bin:1204": "#085F#5P¿Otra vez vas a dormir afuera?\\x02",
+    "t0301.bin:1236": "#1676F#6P………………………………\\x02",
+    "t0301.bin:1275": "#080F#5PAsí que no quieres\\x01compartir habitación con Estelle.\\x02",
+    "t0301.bin:1436": "#1671F#6P...Esa chica se mete demasiado.\\x02\\x03Y no entiende nada.\\x02\\x03#1675FNi siquiera cuánto peligro corre\\x01con lo que hace...\\x02",
+    "t0301.bin:1571": "#1670F#6PCassius Bright.\\x01Usted debería enseñarle.\\x02\\x03...¿Por qué no dice nada?\\x02",
+    "t0301.bin:1698": "#085F#6P...La habitación junto a la de Estelle,\\x01ahora es un cuarto de trastos...\\x02\\x03#080FSi la ordenas, puedes usarla.\\x02\\x03Creo que también había una cama.\\x02",
+    "t0301.bin:1832": "#1676F#6P............Mejor no.\\x02\\x03#1676FNo la necesito.\\x02",
+    "t0301.bin:1899": "#085F#6PHmm............\\x02\\x03Es cierto que Estelle\\x01se mete en todo.\\x02\\x03A tus ojos, no debe de ser más\\x01que una niña simple\\x01que no entiende nada.\\x02\\x03Pero, Joshua...\\x02\\x03#082F...¿No será que el que no entiende nada\\x01eres tú?\\x02",
+    "t0301.bin:2136": "#1678F#6P...¡¡!\\x02",
+    "t0301.bin:2193": "#080F#6PAl menos ella sabe,\\x01a su manera, qué desea\\x01y qué debe hacer.\\x02\\x03Eso es lo que necesita\\x01para ser\\x01quien es.\\x02\\x03#083F...Aunque, como padre,\\x01sí que me gustaría que creciera\\x01un poco más como una niña...\\x02",
+    "t0301.bin:2418": "#1675F#6P………………………………\\x02",
+    "t0301.bin:2457": "#085F#6PAun así, Joshua...\\x02\\x03Tú, que has perdido\\x01lo que deseas y lo que debes hacer...\\x02\\x03#082F¿Cuál de los dos tiene razón?\\x02",
+    "t0301.bin:2577": "#1675F#6P#40W………Yo………………\\x02",
+    "t0301.bin:2618": "#085F#6P...Te lo advierto,\\x01no pienso consentirte.\\x02\\x03No voy a decirte que te vayas ni que te quedes.\\x02\\x03#080FTú decidirás\\x01adónde ir a partir de ahora y qué hacer...\\x02\\x03Y qué clase de persona quieres ser;\\x01eso lo decides tú mismo.\\x02\\x03#085FPorque eso todavía...\\x01nadie lo sabe.\\x02",
+    "t0301.bin:2866": "#1675F#6P#40W………………………………\\x02\\x03#40W……Yo, yo............\\x02\\x03#60W(Yo... ¿qué soy...?)\\x02"
+  }
+}
