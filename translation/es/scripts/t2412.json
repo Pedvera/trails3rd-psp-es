@@ -1,0 +1,33 @@
+{
+  "file": "t2412.bin",
+  "scope": "Star Door / episode: cleaning day at the Marcia orphanage (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved.",
+  "strings": {
+    "t2412.bin:769": "#750FHoy podría limpiar también\\x01mi habitación.\\x02\\x03#751FJe, je, quizá haya cosas\\x01para llevar al bazar.\\x02",
+    "t2412.bin:878": "#750FMientras limpio,\\x01estoy reuniendo cosas para el bazar,\\x01pero...\\x02\\x03#751FJe, je, todas tienen recuerdos\\x01y no puedo deshacerme de ellas.\\x02",
+    "t2412.bin:1003": "#1714FAh, ¡profe!\\x01Si es para limpiar, ¡yo...!\\x02",
+    "t2412.bin:1057": "#750FMary, ¿no te dije que hoy\\x01tenías el día libre?\\x02\\x03Deja la limpieza a la profe\\x01y vete a jugar.\\x02",
+    "t2412.bin:1155": "#750FEstá bien, Mary.\\x02\\x03De vez en cuando hay que dejar los quehaceres\\x01y jugar a gusto.\\x02\\x03Hoy hace buen día,\\x01diviértete.\\x02",
+    "t2412.bin:1283": "#751FPor supuesto, Polly también viene.\\x02",
+    "t2412.bin:1322": "#1732F¡Sííí!\\x02",
+    "t2412.bin:1375": "#750FVamos, hoy\\x01juega todo lo que quieras.\\x02",
+    "t2412.bin:1426": "#750FHoy descansa de los quehaceres,\\x01Mary.\\x02\\x03...Siempre estabas\\x01ocupada con el trabajo, ¿verdad?\\x02",
+    "t2412.bin:1521": "#753FAy, ustedes dos...\\x02\\x03#751FJe, je, huelen a mar.\\x01¿Fueron a la playa?\\x02",
+    "t2412.bin:1622": "#1714FE-eh...\\x01bueno, esto...\\x02",
+    "t2412.bin:1663": "#750FEstá bien, Mary.\\x02\\x03De vez en cuando hay que dejar los quehaceres\\x01y jugar a gusto.\\x02\\x03Hoy hace buen día,\\x01diviértete.\\x02",
+    "t2412.bin:1784": "#1712F...¡S-sí!\\x02\\x03(Lo del regalo\\x01  tengo que mantenerlo en secreto...)\\x02\\x03#1713F(¡Perdón, profe!\\x01  ¡Hoy me tomo el día libre!)\\x02",
+    "t2412.bin:1932": "#750FHoy hay un bazar en la aldea\\x01de Manoria.\\x02\\x03Más tarde tendré que ir\\x01a ayudar.\\x02",
+    "t2412.bin:2024": "#750FAy, Mary y Polly.\\x02\\x03¿Qué pasa con ustedes dos?\\x02",
+    "t2412.bin:2083": "#1714F¡N-nada, nada!\\x02",
+    "t2412.bin:2117": "#1732FNada, nada.\\x02",
+    "t2412.bin:2361": "#1718F#12PProfe, le ayudo con la comida.\\x02",
+    "t2412.bin:2422": "#751F#6PNo, está bien.\\x01Gracias, Mary.\\x02\\x03#750F...Siempre te dejamos los quehaceres\\x01y el cuidado de todos,\\x01perdón.\\x02",
+    "t2412.bin:2554": "#1714F#12P¿Eh...?\\x02\\x03#1710FNo,\\x01no se preocupe, profe.\\x02\\x03Soy la mayor, así que esto\\x01no es nada para mí.\\x02\\x03#1719FKloe, mi hermana mayor,\\x01también se esfuerza en la capital...\\x01¡Yo también tengo que hacerlo bien!\\x02\\x03#1718F...Bueno, entonces\\x01voy a limpiar mi habitación.\\x02\\x03#1710FEsta mañana Klam volvió a desordenar,\\x01así que tengo que recoger...\\x02",
+    "t2412.bin:2902": "#753F#10A#6PAh, Mary...\\x02",
+    "t2412.bin:2993": "#1714F#6P¿Eh? ¿Qué será?\\x02\\x03¿Será que Daniel les echó\\x01agua a las gallinas?\\x02",
+    "t2412.bin:3085": "#1710F#12P¡Voy a echar un vistazo!\\x02",
+    "t2412.bin:3138": "#1710F#6PUf, qué ocupada estoy...\\x02",
+    "t2412.bin:3296": "#754F#6PMe alegra mucho que siempre\\x01ayudes, pero...\\x02\\x03Últimamente, ¿no te estás esforzando\\x01un poco de más...?\\x02"
+  }
+}
