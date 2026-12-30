@@ -1,0 +1,29 @@
+{
+  "file": "t3131.bin",
+  "scope": "Star Door / episode: lunchtime at the Zeiss café (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved.",
+  "strings": {
+    "t3131.bin:504": "Abuelo,\\x01no se preocupe tanto.\\x02",
+    "t3131.bin:541": "Erika, aunque lo parezca,\\x01sí piensa las cosas cuando hace falta.\\x02",
+    "t3131.bin:607": "O-oh, ¿qué se te ofrece?\\x02",
+    "t3131.bin:635": "La barra la dejé\\x01a cargo de la nueva.\\x02",
+    "t3131.bin:678": "Si quieres pedir algo,\\x01hazlo allí.\\x02",
+    "t3131.bin:745": "...Uy, olvidé ir\\x01a despertar a Luise.\\x02",
+    "t3131.bin:798": "Bueno, Ute también está.\\x01............Estará bien, supongo.\\x02",
+    "t3131.bin:864": "Parece que la nueva empleada\\x01es la nieta del abuelo Landa.\\x02",
+    "t3131.bin:921": "No cocina mal,\\x01y atender parece que se le da bien...\\x02",
+    "t3131.bin:978": "Gracias a eso, el maestro se está volviendo\\x01cada vez más vago.\\x02",
+    "t3131.bin:1070": "Solo trabajo a mediodía\\x01en este local.\\x02",
+    "t3131.bin:1115": "Es que en la Fábrica Central\\x01solo hago recados y tareas varias.\\x02",
+    "t3131.bin:1170": "¿No crees que una chica radiante\\x01como imagen del local me queda mejor\\x01que ser recepcionista de un taller sombrío?\\x02",
+    "t3131.bin:1257": "¡Holaaa, bienvenidos!\\x02",
+    "t3131.bin:1287": "Ahora mismo estamos con\\x01la promoción del mediodía.\\x02",
+    "t3131.bin:1338": "Si quieren, ¡quédense a comer! ♪\\x02",
+    "t3131.bin:1396": "Si Dan está con ella,\\x01supongo que no será nada grave...\\x02",
+    "t3131.bin:1447": "¿Esos dos investigando juntos...?\\x01...Ay, qué preocupación.\\x02",
+    "t3131.bin:1507": "Parece que Russell ha empezado\\x01otra cosa.\\x02",
+    "t3131.bin:1550": "Y según escuché, Erika\\x01también está con él.\\x02",
+    "t3131.bin:1595": "Ay, con esto, pedir que no me preocupe\\x01sería imposible.\\x02"
+  }
+}
