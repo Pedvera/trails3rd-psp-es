@@ -316,7 +316,7 @@ def render_index(progress: dict, posts: list[dict]) -> str:
 </div>""")
     body = f"""
 <section class="hero">
-  <div class="hero-bg" aria-hidden="true"><img src="assets/arte/monitor-codigo.jpg" alt=""></div>
+  <div class="hero-bg" aria-hidden="true"><img src="assets/arte/taller-gemini.jpg" alt=""></div>
   <div class="wrap hero-grid">
     <div class="hero-enter">
       <span class="eyebrow">Fan translation · japonés → español</span>
@@ -357,14 +357,14 @@ def render_index(progress: dict, posts: list[dict]) -> str:
   <div class="wrap">
     <div class="atelier reveal">
       <figure class="atelier-figure">
-        <img src="assets/arte/taller-nocturno.jpg" alt="Escritorio de trabajo nocturno junto a una ventana, con libros, cuadernos y una lámpara cálida" loading="lazy">
-        <figcaption>El taller de traducción: imágenes de atmósfera generadas para el sitio; no son capturas del juego.</figcaption>
+        <img src="assets/arte/mapa-gemini.jpg" alt="Mapa antiguo dibujado a mano con brújula de latón, sello de lacre, pluma y tintero sobre terciopelo borgoña" loading="lazy">
+        <figcaption>El taller de traducción: mapa de trabajo generado con Gemini para el sitio; no es una captura del juego.</figcaption>
       </figure>
       <div class="atelier-side">
         <blockquote class="pull-quote">«Cada tanda elige un script, traduce sus cadenas, valida los códigos de control y deja el borrador listo para que alguien lo revise.»<footer>El proceso detrás del contador</footer></blockquote>
         <figure class="atelier-mini">
-          <img src="assets/arte/monitor-codigo.jpg" alt="Monitor retro con líneas de código iluminando un escritorio oscuro" loading="lazy">
-          <figcaption>Del texto extraído al borrador revisable. Imagen generada para el sitio.</figcaption>
+          <img src="assets/arte/taller-gemini.jpg" alt="Escritorio nocturno con monitor CRT retro mostrando código, consola portátil, libros y una lámpara cálida" loading="lazy">
+          <figcaption>Del texto extraído al borrador revisable. Imagen generada con Gemini para el sitio.</figcaption>
         </figure>
         <div class="panel">
           <h3>Un guion, tres capas</h3>
