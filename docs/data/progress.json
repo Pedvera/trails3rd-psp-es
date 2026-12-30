@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-30T12:51:37-03:00",
-  "updated_display": "30/12/2026 12:51 (-03:00)",
-  "translated_strings": 7296,
-  "translated_scripts": 124,
+  "updated_at": "2026-12-30T13:01:46-03:00",
+  "updated_display": "30/12/2026 13:01 (-03:00)",
+  "translated_strings": 7349,
+  "translated_scripts": 127,
   "total_spans": 23628,
   "total_files": 352,
-  "remaining_spans": 16332,
-  "pct_spans": 30.9,
-  "pct_scripts": 35.2,
+  "remaining_spans": 16279,
+  "pct_spans": 31.1,
+  "pct_scripts": 36.1,
   "by_prefix": [
     {
       "prefix": "m",
@@ -21,11 +21,11 @@
     {
       "prefix": "t",
       "label": "Puertas y episodios",
-      "strings": 3008,
-      "scripts": 55,
+      "strings": 3044,
+      "scripts": 57,
       "corpus_spans": 8016,
       "corpus_files": 96,
-      "pct": 37.5
+      "pct": 38.0
     },
     {
       "prefix": "u",
@@ -57,11 +57,11 @@
     {
       "prefix": "p",
       "label": "Escenas",
-      "strings": 87,
-      "scripts": 2,
+      "strings": 104,
+      "scripts": 3,
       "corpus_spans": 818,
       "corpus_files": 13,
-      "pct": 10.6
+      "pct": 12.7
     },
     {
       "prefix": "r",

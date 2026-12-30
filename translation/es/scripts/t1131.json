@@ -1,0 +1,25 @@
+{
+  "file": "t1131.bin",
+  "scope": "Star Door / episode: second witness testimony about Rilla (draft; 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved.",
+  "strings": {
+    "t1131.bin:1604": "\\x07\\x00#15A#4STestimonio ①\\x18\\x02",
+    "t1131.bin:1669": "#4PSí, esos dos sí vinieron\\x01a este local.\\x02",
+    "t1131.bin:1723": "#4PEstuvieron conversando\\x01muy amigablemente en una mesa.\\x02",
+    "t1131.bin:1777": "#4PNo sé de qué hablaban,\\x01claro...\\x02",
+    "t1131.bin:1829": "#4PComo Rilla, tan seria, hablaba\\x01sonriendo, lo recuerdo bien.\\x02",
+    "t1131.bin:1895": "#819F#6P¿A-ah, sonriendo...?\\x02\\x03#816FY, Plata,\\x01¿recuerdas cómo era\\x01el hombre que la acompañaba?\\x02",
+    "t1131.bin:2002": "#4PHmm, parecía una persona\\x01limpia y agradable, ¿no?\\x02",
+    "t1131.bin:2062": "#4PPero no sabría decirle más\\x01sobre su personalidad.\\x02",
+    "t1131.bin:2112": "#817F#6PMmm, ya veo.\\x02",
+    "t1131.bin:2146": "#4P...Y, Anelace,\\x01¿por qué pregunta todo esto?\\x02",
+    "t1131.bin:2204": "#819F#6PEs que, verá...\\x02",
+    "t1131.bin:2242": "#4PNo, la entiendo.\\x01Esto es amor, ¿verdad?\\x02",
+    "t1131.bin:2298": "#4PPensándolo bien,\\x01la expresión de Rilla aquella vez...\\x02",
+    "t1131.bin:2346": "#4PEra sin duda\\x01la cara de una doncella enamorada.\\x02",
+    "t1131.bin:2422": "#4PHmm, así que a Rilla también\\x01le llegó la primavera.\\x02",
+    "t1131.bin:2506": "#1316F#6PYa te dije que eso\\x01todavía no se sabe.\\x02\\x03#1314FPlata...\\x01por favor, no se lo cuentes\\x01a los otros clientes, ¿sí?\\x02",
+    "t1131.bin:2634": "#4PSííí, ¡claro que sí! ☆\\x02"
+  }
+}
