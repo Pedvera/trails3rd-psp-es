@@ -1,0 +1,24 @@
+{
+  "file": "t3132.bin",
+  "scope": "Star Door / episode: hotel staff and guest in Ruan (draft; 1 fullwidth sign, 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth sign/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "t3132.bin:460": "Últimamente están llegando\\x01más clientes de la República,\\x01y aun así...\\x02",
+    "t3132.bin:526": "Con Emma así, me preocupa\\x01que termine molestando\\x01a los clientes.\\x02",
+    "t3132.bin:609": "...Hace un momento miré\\x01en el cuarto de ropa...\\x02",
+    "t3132.bin:654": "Debajo de la estantería había\\x01muchísimas lámparas escondidas.\\x02",
+    "t3132.bin:703": "...Seguro que fue obra de Emma.\\x02",
+    "t3132.bin:735": "De verdad, ¿para qué habrá comprado\\x01tantas cosas?\\x02",
+    "t3132.bin:818": "Así, aunque falle la luz orbal,\\x01estaremos seguras... ¡¿verdad?!\\x02",
+    "t3132.bin:877": "¡Vamos, a trabajar a tope!\\x02",
+    "t3132.bin:912": "El otro día la luz orbal\\x01no quería encenderse\\x01y estábamos en apuros.\\x02",
+    "t3132.bin:982": "Así que, para no repetirlo,\\x01compré todas las lámparas\\x01que pude.\\x02",
+    "t3132.bin:1060": "Así ya estamos\\x01completamente tranquilas... ¡¿verdad?!\\x02",
+    "t3132.bin:1127": "Sí, esta vez parece que\\x01no hay ese tipo de problemas...\\x02",
+    "t3132.bin:1180": "La negociación también\\x01parece ir sobre ruedas.\\x02",
+    "t3132.bin:1224": "Me dedico a comprar\\x01orbments.\\x02",
+    "t3132.bin:1279": "Pero la vez anterior,\\x01la energía orbal se detuvo en toda la ciudad...\\x02",
+    "t3132.bin:1338": "Al final me fui\\x01con las manos vacías.\\x02"
+  }
+}

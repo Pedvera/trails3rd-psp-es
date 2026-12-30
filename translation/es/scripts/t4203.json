@@ -1,0 +1,24 @@
+{
+  "file": "t4203.bin",
+  "scope": "Star Door / episode: Dorothy and Nial rush to the royal celebration (draft; 2 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth sign/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "t4203.bin:529": "\\x07\\x00\\x18#20W#5S#20A¡Edición extra!!\\x02",
+    "t4203.bin:573": "\\x07\\x00#20W       #4SNoticias de Liberl  Edición especial#3S\\x01 \\x01«¡La ciudad flotante colapsa!  ¡El reino supera la crisis!»#2S\\x01 \\x01  ¡Frenada una conspiración sin precedentes!  ¡Felicidades a los jóvenes bracers!\\x02",
+    "t4203.bin:1083": "#145F#6P#40WJade, jade, jade............\\x02",
+    "t4203.bin:1217": "#144F#6P#3S¡Dorothy, ¿qué haces?!#2S\\x02\\x03#3S¡Te dejo atrás!!#2S\\x02",
+    "t4203.bin:1359": "#152F#1PEsperen, por favooor...\\x01¡Nial, senpai...!\\x02",
+    "t4203.bin:1496": "#144F#6P¡No te entretengas!\\x01¡Va a empezar la fiesta de celebración!\\x02\\x03#142FEs una fiesta especial organizada\\x01por la reina Alicia para celebrar\\x01el fin de la «anomalía», ¿sabes?\\x02\\x03¡Y no puedo llegar tarde\\x01por culpa de esto!\\x02",
+    "t4203.bin:1677": "#156F#12P#40WY-ya no puedo más,\\x01tengo mucha hambre...\\x02",
+    "t4203.bin:1804": "#152F#12P#40WNo puedo dar ni un paso más...\\x02",
+    "t4203.bin:1876": "#145F#6P¿Tú, por casualidad...?\\x02\\x03#142FNo me digas que te saltaste el almuerzo\\x01para darte un banquete\\x01en la fiesta...\\x02",
+    "t4203.bin:1987": "#154F#12P¿Almuerzo? ¡Si no como\\x01desde ayer!\\x02\\x03#152FCuando el ayuno pasa de 30 horas,\\x01ay, me da tanto mareo...\\x02",
+    "t4203.bin:2133": "#144F#6P#3S¡Dorothy, ¿qué demonios\\x01piensas?!\\x02",
+    "t4203.bin:2204": "#152F#12P¡Nial, cárgame,\\x01por favor!\\x02",
+    "t4203.bin:2260": "#145F#6P¡Bah, no me importa!\\x02",
+    "t4203.bin:2341": "#144F#6PHoy se reúnen los famosos\\x01de todo el reino.\\x01¡Espabila de una vez!\\x02\\x03#141FPrimero hay que conseguir una foto\\x01de Su Majestad la Reina\\x01y de la princesa Klaudia...\\x02",
+    "t4203.bin:2535": "#152F#12P#40WAuauauauu...\\x02",
+    "t4203.bin:2604": "#153F#12P¿A-ah, eh...?\\x02\\x03#151FPuede que sea bastante cómodo ♪\\x02"
+  }
+}

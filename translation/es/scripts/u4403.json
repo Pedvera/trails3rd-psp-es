@@ -1,0 +1,24 @@
+{
+  "file": "u4403.bin",
+  "scope": "Phantasma: the warehouse and the materialized ghost (draft; 1 chest placeholder, 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth sign/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u4403.bin:758": "#1079F#6PAsí que esto es...\\x01el almacén donde escondían el tanque del que hablaban.\\x02\\x03Vaya, por dentro\\x01se veía así.\\x02",
+    "u4403.bin:867": "#176FAhora mismo, este almacén\\x01parece tener otro arrendatario.\\x02\\x03#170FPor supuesto, su identidad\\x01debe de estar bien comprobada.\\x02",
+    "u4403.bin:991": "#1060F#6PEntiendo.\\x01Bueno, era de esperarse.\\x02",
+    "u4403.bin:1054": "#063F¿Cómo pudieron esconderlo\\x01tanto tiempo en un sitio así?\\x02\\x03El mantenimiento habrá sido\\x01muy complicado...\\x02",
+    "u4403.bin:1155": "#1066F#6PBueno, con esa oficial\\x01y esa gente tan empeñada,\\x01no me extraña.\\x02",
+    "u4403.bin:1299": "#1441F#6PKevin...!\\x02",
+    "u4403.bin:1326": "#1063F#6P¡!\\x02",
+    "u4403.bin:1551": "#1069F#5P¡Tsk...!\\x01¡¿Un fantasma materializado?!\\x02",
+    "u4403.bin:1611": "#271F#5P¡Ahí vienen...!\\x02",
+    "u4403.bin:1654": "#065F#5P¡Ay, ay, ay...!\\x02",
+    "u4403.bin:2962": "#1444F#6P¿Eso es...?\\x01¿De la aeronave de antes?\\x02",
+    "u4403.bin:3068": "#1065F#4PParece que sí...\\x02\\x03#1063FPero, ¿por qué habrá caído\\x01en un lugar así?\\x02",
+    "u4403.bin:3162": "#176FTodo esto es muy incomprensible...\\x02\\x03#170FPero al menos así ya podremos\\x01entrar en esa nave.\\x02",
+    "u4403.bin:3259": "#1060F#4PSí...\\x01Vayamos enseguida.\\x02",
+    "u4403.bin:3324": "#560FNo entiendo casi nada,\\x01la verdad...\\x02\\x03Pero al menos así por fin podremos\\x01entrar en esa nave.\\x02",
+    "u4403.bin:3429": "#1060F#4PSí.\\x01Vayamos enseguida.\\x02"
+  }
+}
