@@ -1,0 +1,16 @@
+{
+  "file": "m5502.bin",
+  "scope": "Phantasma: the shrine of the white blade and the levers (draft; 10 fullwidth menu lines, 21 chest placeholders, 30 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Ruby, chest placeholder, fullwidth menu/UI and empty lines left untranslated.",
+  "strings": {
+    "m5502.bin:1776": "\\x07\\x05#40WTú, la muchacha que confía sus sentimientos a la espada blanca,\\x01  tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
+    "m5502.bin:4539": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02",
+    "m5502.bin:4938": "\\x07\\x05No ocurrió nada.\\x02",
+    "m5502.bin:5196": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02",
+    "m5502.bin:5595": "\\x07\\x05No ocurrió nada.\\x02",
+    "m5502.bin:5853": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02",
+    "m5502.bin:6149": "\\x07\\x05No ocurrió nada.\\x02",
+    "m5502.bin:6525": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02"
+  }
+}
