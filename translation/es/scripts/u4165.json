@@ -1,0 +1,29 @@
+{
+  "file": "u4165.bin",
+  "scope": "Phantasma: the Gran Arena and the shrine of the challenger (draft; 8 menu/UI, 5 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI and empty lines left untranslated.",
+  "strings": {
+    "u4165.bin:819": "#1444F#6P...¿Dónde es esto?\\x02",
+    "u4165.bin:846": "#1060F#6PEl coliseo real...\\x01se llama Gran Arena.\\x02\\x03Escuché que allí se celebran\\x01torneos de artes marciales y eventos.\\x02",
+    "u4165.bin:977": "#170FEn el torneo del año pasado,\\x01el señor Zin y Estelle\\x01ganaron en este lugar.\\x02\\x03Este año, por diversas razones,\\x01todavía no se ha celebrado.\\x02",
+    "u4165.bin:1101": "#1078F#6PAh, ¿así que fue eso?\\x02",
+    "u4165.bin:1159": "#272FEl año pasado ese vividor\\x01participó junto a Estelle.\\x02\\x03#276FCuando me di cuenta, ya era tarde\\x01y habían ganado...\\x02",
+    "u4165.bin:1299": "#1066F#6PJa, ja...\\x01seguro que se quedó de piedra.\\x02",
+    "u4165.bin:1368": "#560FEl año pasado, Estelle y los demás\\x01participaron y ganaron\\x01el torneo de artes marciales.\\x02\\x03Agate se lamentaba\\x01de que él también\\x01quería participar.\\x02",
+    "u4165.bin:1505": "#1066F#6PJa, ja, muy típico de Agate.\\x02",
+    "u4165.bin:1597": "#1060F#12PAh, ¿Josette y los suyos\\x01también participaron en el torneo?\\x02\\x03Creo que se lo oí contar\\x01a Estelle y los demás.\\x02",
+    "u4165.bin:1791": "#416F...Algo así.\\x02\\x03Como estábamos como criminales,\\x01no fue una experiencia muy agradable.\\x02\\x03#216F...Y además, oye.\\x02\\x03¿Por qué me tratas\\x01con tanta confianza?\\x02",
+    "u4165.bin:1959": "#1064F#12P¿E-eh, no te gusta?\\x02\\x03#1068FPero con «señorita» queda muy distante,\\x01y sin tratamiento suena a pareja.\\x02\\x03#1066FAh, pero si Josette dice\\x01que le da igual, puedo llamarla\\x01solo por su nombre──\\x02",
+    "u4165.bin:2140": "#214F¡Ay, ya!\\x01¡He dicho que me llames con cariño!\\x02",
+    "u4165.bin:2186": "#1440F#12P…………………………………\\x02\\x03#1446F...En cualquier caso,\\x01parece que algo acecha aquí.\\x02\\x03Si vamos a inspeccionar,\\x01creo que conviene tener cuidado.\\x02",
+    "u4165.bin:2326": "#1060F#6PSí, es cierto.\\x02",
+    "u4165.bin:2558": "\\x07\\x05Está cerrado con llave; no se puede pasar.\\x02",
+    "u4165.bin:3816": "\\x07\\x05#40W    El camino ya se ha abierto...\\x01#500W \\x01#40W    Porta la «Prueba» de desafío,\\x01  y atraviesa la «Puerta»...\\x07\\x00\\x02",
+    "u4165.bin:3925": "\\x07\\x05#40W     El camino ya se ha abierto...\\x01#500W \\x01#40WPasa a través de la «Puerta».\\x07\\x00\\x02",
+    "u4165.bin:4028": "\\x07\\x05#40W    El camino ya se ha abierto...\\x01#500W \\x01#40W    Porta la «Prueba» de desafío,\\x01  y atraviesa la «Puerta»...\\x07\\x00\\x02",
+    "u4165.bin:4137": "\\x07\\x05#40W     El camino ya se ha abierto...\\x01#500W \\x01#40WPasa a través de la «Puerta».\\x07\\x00\\x02",
+    "u4165.bin:4219": "\\x07\\x05#40WTú, el musculoso luchador inquebrantable,\\x01  tráelo ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
+    "u4165.bin:4886": "\\x07\\x05La puerta está cerrada con llave.\\x02"
+  }
+}

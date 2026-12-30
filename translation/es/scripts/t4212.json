@@ -1,0 +1,33 @@
+{
+  "file": "t4212.bin",
+  "scope": "Star Door / episode: Aina inherits and becomes a bracer (draft; 5 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI and empty lines left untranslated.",
+  "strings": {
+    "t4212.bin:648": "#1650F#3PUf, por fin\\x01llegamos...\\x02",
+    "t4212.bin:696": "#1645F#4PJade, jade, jade...\\x02\\x03Correr así, a mi ritmo,\\x01no está nada mal...\\x02",
+    "t4212.bin:835": "#1640F#4P...Vamos, termina el trámite\\x01de una vez.\\x02\\x03Aquí me quedo mirando.\\x02",
+    "t4212.bin:921": "#1650F#3P............Sí.\\x02\\x03#1651FEspera un momento.\\x02",
+    "t4212.bin:1735": "\\x07\\x05Aina firmó los documentos de sucesión.\\x02",
+    "t4212.bin:1796": "#1640F#4P(Qué bien, Aina.)\\x02\\x03(............Felicidades.)\\x02",
+    "t4212.bin:2006": "#1650F#6POye, Scherazard.\\x02\\x03Al parecer hace falta\\x01un testigo...\\x02",
+    "t4212.bin:2082": "#1643F#4P¿Eh...?\\x02",
+    "t4212.bin:2109": "#1650F#6P¿Podría pedírtelo a ti?\\x02",
+    "t4212.bin:2148": "#1643F#4PS-sí.\\x02\\x01Si yo sirvo...\\x02",
+    "t4212.bin:2195": "#1650F#6P...Sí.\\x02\\x03#1651FQuiero pedírtelo a ti.\\x02",
+    "t4212.bin:2248": "#1643F#4P........................\\x02\\x03#1640FClaro, eso es pan comido.\\x02",
+    "t4212.bin:2464": "\\x18\\x07\\x0c#40WJamás habría imaginado que yo\\x01podría ser testigo de alguien.\\x02",
+    "t4212.bin:2540": "\\x18\\x07\\x0c#40WPoder llamarme bracer hecha y derecha.\\x02",
+    "t4212.bin:2587": "\\x18\\x07\\x0c#40WSentirme tan orgullosa...\\x02",
+    "t4212.bin:2653": "\u0007\u0005Aina Holden.\u0001Por testamento de Saul John Holden,\u0001hereda sus bienes.\u0002  　\u0001  　\u0001　　　　　　　Testigo, Scherazard Harvey.\u0002",
+    "t4212.bin:2806": "Aina",
+    "t4212.bin:2814": "\\x07\\x00#1650FGracias, Scherazard.\\x02",
+    "t4212.bin:2917": "#1640F#1P...Terminó................\\x02",
+    "t4212.bin:3004": "#1640F#1PCon esto el encargo está listo, ¿verdad?\\x02",
+    "t4212.bin:3041": "#1654F#4P...No, queda un trabajo\\x01más.\\x02",
+    "t4212.bin:3156": "#1643F#3S#1P¿Eeeh...?!#2S\\x02",
+    "t4212.bin:3226": "#1650F#4PDisculpe...\\x01¿me da un formulario de solicitud?\\x02",
+    "t4212.bin:3322": "Aina",
+    "t4212.bin:3330": "\\x07\\x00Quisiera donar\\x01al fondo de bienestar de Su Majestad...\\x02"
+  }
+}
