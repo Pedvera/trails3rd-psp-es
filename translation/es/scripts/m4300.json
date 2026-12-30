@@ -1,0 +1,17 @@
+{
+  "file": "m4300.bin",
+  "scope": "Phantasma: the first ruins (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m4300.bin:650": "#1444F#5P¿Esto es...?\\x02",
+    "m4300.bin:998": "#216F#5PHemos bajado a un lugar\\x01increíble...\\x02",
+    "m4300.bin:1068": "#270F#5PDel idiota de Olivier\\x01solo había oído hablar...\\x02",
+    "m4300.bin:1125": "#178F#5PSi vamos a explorar esto,\\x01quizá necesitemos\\x01una buena preparación.\\x02\\x03#176FHmm...\\x01¿Estará bien seguir adelante así?\\x02",
+    "m4300.bin:1287": "#1502F#5PSi vamos a explorar esto,\\x01parece que necesitaremos\\x01una buena preparación.\\x02",
+    "m4300.bin:1381": "#065F#5PInvestigar este lugar\\x01parece bastante difícil...\\x02",
+    "m4300.bin:1440": "#175F#5PHmm...\\x01¿Estará bien seguir adelante así?\\x02",
+    "m4300.bin:1489": "#1063FPor lo menos, conviene comprobar\\x01cómo están las ruinas.\\x02\\x03No se sabe qué clase de monstruos\\x01pueden rondar por aquí.\\x02",
+    "m4300.bin:1607": "#176F#5P...Cierto.\\x02\\x03#170FAvancemos un poco más\\x01y veamos.\\x02"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "file": "t2813.bin",
+  "scope": "Phantasma / academy: Kloe at the training hall (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "t2813.bin:259": "(Vaya, tienes muy mal semblante...)\\x02",
+    "t2813.bin:293": "Kloe, si no te sientes bien,\\x01será mejor que descanses pronto.\\x02",
+    "t2813.bin:351": "...Kloe,\\x01¿te pasa algo?\\x02",
+    "t2813.bin:388": "#047FNo, verá...\\x01de verdad que no es nada.\\x02",
+    "t2813.bin:440": "Y-ya veo...\\x02",
+    "t2813.bin:466": "¿Kloe...?\\x02",
+    "t2813.bin:486": "¿Qué haces a estas horas?\\x02",
+    "t2813.bin:516": "#043FAh, instructor Rigel...\\x02\\x03#047FNo, no es nada.\\x02\\x03Perdón por interrumpir\\x01su práctica...\\x02",
+    "t2813.bin:621": "No es una molestia, pero...\\x02"
+  }
+}

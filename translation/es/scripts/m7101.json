@@ -1,0 +1,26 @@
+{
+  "file": "m7101.bin",
+  "scope": "Phantasma: the reaper and the shrine of the apprentice (draft; 2 menu/UI, 23 chest, 23 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m7101.bin:2784": "#1443F#11P¡Ugh...!\\x02",
+    "m7101.bin:2822": "#270F#11P...¡Ahí viene...!\\x02",
+    "m7101.bin:2870": "#172F#11P¡¿De repente...?!\\x02",
+    "m7101.bin:2918": "#1502F#11P...¡Viene...!\\x02",
+    "m7101.bin:2965": "#1162F#11P...Ugh.........\\x02",
+    "m7101.bin:3012": "#216F#11P¿P-pero...?!\\x02",
+    "m7101.bin:3829": "#1445F#6P………………………………\\x02",
+    "m7101.bin:3885": "#065F#6PE-eso de ahora...\\x02\\x03parecía la Muerte\\x01de los cuentos...\\x02",
+    "m7101.bin:3988": "#216F#6P¿Q-qué es eso...?\\x02\\x03¡¿No parecía la Muerte\\x01de los cuentos?!\\x02",
+    "m7101.bin:4091": "#1163F#6PE-eso de ahora...\\x02\\x03tenía el aire de la Muerte\\x01de los cuentos.\\x02",
+    "m7101.bin:4195": "#1502F#6PEso de ahora...\\x02\\x03tenía el aire de la Muerte\\x01de los cuentos.\\x02",
+    "m7101.bin:4295": "#178F#6P...Eso de ahora...\\x02\\x03tenía el aire de la Muerte\\x01de las leyendas.\\x02",
+    "m7101.bin:4388": "#1446F#6P...Sí, es cierto.\\x02\\x03#1443FEs un monstruo «imposible»\\x01en un sentido distinto al de un demonio.\\x02",
+    "m7101.bin:4503": "#1167F#6P...Parece que no nos dejarán\\x01avanzar fácilmente.\\x02",
+    "m7101.bin:4591": "#176F#6P...Parece que no nos dejarán\\x01avanzar fácilmente.\\x02",
+    "m7101.bin:4676": "#1505F#6P...Parece que no nos dejarán\\x01avanzar fácilmente.\\x02",
+    "m7101.bin:4762": "#413F#6PUf...parece que no nos dejarán\\x01avanzar fácilmente.\\x02",
+    "m7101.bin:6483": "\\x07\\x05#40WTú, la muchacha que oculta un resplandor purísimo,\\x01  porta la «Prueba» de aprendiz\\x01  y tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02"
+  }
+}

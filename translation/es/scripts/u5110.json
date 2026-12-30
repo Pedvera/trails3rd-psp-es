@@ -1,0 +1,23 @@
+{
+  "file": "u5110.bin",
+  "scope": "Phantasma: the dice shrine (draft; 6 menu/UI, 13 chest, 11 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u5110.bin:2903": "\\x07\\x05La puerta está firmemente cerrada con llave.\\x02",
+    "u5110.bin:2965": "Voz de Gilbert",
+    "u5110.bin:2980": "#5P#40WÑam, ñam, ñam...\\x01...Hmph... mastic, mastic...\\x02\\x03¿Quién ayuda a esa gente...? mastic...\\x01...Ayudar... mastic, mastic...\\x02",
+    "u5110.bin:3132": "Voz de Gilbert",
+    "u5110.bin:3147": "#5P#60W¡Ugh!#500W \\x01#40WMmmgggggggg... #500W \\x01#20WToc, toc (← golpes en el pecho)\\x02",
+    "u5110.bin:3247": "Voz de Gilbert",
+    "u5110.bin:3262": "#5P#4S¡Buaaaahh!!\\x02",
+    "u5110.bin:3320": "Voz de Gilbert",
+    "u5110.bin:3335": "#5P#40W...P-pensé que moriría...\\x02",
+    "u5110.bin:3379": "Voz de Gilbert",
+    "u5110.bin:3394": "#5P#40W...Eh... ¿qué será?\\x01............Me sale sudor de los ojos...\\x02",
+    "u5110.bin:3467": "Voz de Gilbert",
+    "u5110.bin:3482": "#5P#40WNo estoy llorando... no estoy llorando...\\x02\\x03Ugh... mastic...\\x01...hip, hip... ñam, ñam...\\x02",
+    "u5110.bin:3881": "\\x07\\x05Una voz resuena en mi cabeza――\\x02",
+    "u5110.bin:3928": "\\x07\\x0c\\x18#2S#80W       Bienvenidos......\\x02\\x03Encomienda tu destino a los dados......\\x01 ¿Será buena o mala suerte...?\\x01    Solo los dados lo saben.\\x01  Muestra tus «dados».\\x02\\x03Y la «Puerta» se abrirá......\\x02"
+  }
+}
