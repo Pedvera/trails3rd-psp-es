@@ -1,0 +1,13 @@
+{
+  "file": "m5501.bin",
+  "scope": "Phantasma: the levers in the ruins (draft; fullwidth choice menus, 15 chest placeholders, 20 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, ruby, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5501.bin:2533": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02",
+    "m5501.bin:2932": "\\x07\\x05No ocurrió nada.\\x02",
+    "m5501.bin:3190": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02",
+    "m5501.bin:3470": "\\x07\\x05No ocurrió nada.\\x02",
+    "m5501.bin:3629": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02"
+  }
+}

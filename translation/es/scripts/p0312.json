@@ -1,0 +1,20 @@
+{
+  "file": "p0312.bin",
+  "scope": "Phantasma: the engine room of the Arseille (draft; CAPEL/fullwidth UI, chest placeholders and empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, ruby, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "p0312.bin:868": "\\x07\\x02300 miras\\x07\\x00 obtenidas.\\x02",
+    "p0312.bin:1106": "#1444F¿Esto es...? ¿Un taller?\\x02",
+    "p0312.bin:1134": "#063FAh, sí.\\x02\\x03Es donde trabaja el personal\\x01de mantenimiento, pero...\\x02",
+    "p0312.bin:1202": "#1065FNo hay ni una sola persona.\\x02\\x03#1067FDe verdad...\\x01¿Adónde habrán ido?\\x02",
+    "p0312.bin:1443": "#1079F#6PEsto es...\\x01la sala de máquinas, creo.\\x02",
+    "p0312.bin:1491": "#060F#6PAh, sí.\\x02\\x03Aquí se guardan los ocho motores\\x01del nuevo modelo «XG-02»,\\x01el motor principal del Arseille...\\x02\\x03#560FEh, eh, ¡voy a ver\\x01cómo está todo!\\x02",
+    "p0312.bin:1796": "#561F#6P...No funciona...\\x01No se mueven en absoluto.\\x02\\x03Tampoco entiendo por qué\\x01no funcionan...\\x02",
+    "p0312.bin:1900": "#1067F#6PHmm... ya veo.\\x02",
+    "p0312.bin:1935": "#1448F#12P...En un lugar donde parecen regir\\x01leyes fuera de lo común.\\x02\\x03No sería extraño que las máquinas\\x01hayan dejado de funcionar.\\x02",
+    "p0312.bin:2061": "#562F#6PUf... qué vergüenza.\\x02\\x03#062FAh, pero ¡aun así\\x01logramos asegurar la línea\\x01de energía orbment de reserva!\\x02",
+    "p0312.bin:2176": "#560F#12PCreo que el terminal de ahí\\x01ya se puede usar.\\x02",
+    "p0312.bin:2238": "#1840F#6PYa veo, qué alivio.\\x02\\x03#1078FBien, investiguemos enseguida.\\x02"
+  }
+}
