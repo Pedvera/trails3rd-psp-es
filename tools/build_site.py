@@ -42,6 +42,50 @@ CORPUS_BY_PREFIX = {
 }
 PREFIX_ORDER = ["m", "t", "u", "c", "e", "p", "r", "otros"]
 REPO_URL = "https://github.com/Pedvera/trails3rd-psp-es"
+CHARACTERS = [
+    {
+        "id": "kevin",
+        "img": "kevin.jpg",
+        "name": "Kevin Graham",
+        "role": "Sacerdote · protagonista",
+        "desc": "Sacerdote de la Iglesia Septiana y eje de esta historia. Su mirada tranquila esconde más de una capa.",
+    },
+    {
+        "id": "ries",
+        "img": "ries.jpg",
+        "name": "Ries Argent",
+        "role": "Escudera de los Gralsritter",
+        "desc": "Directa, leal y con un fuerte sentido del deber. Acompaña a Kevin con una determinación serena.",
+    },
+    {
+        "id": "estelle",
+        "img": "estelle.jpg",
+        "name": "Estelle Bright",
+        "role": "Bracer oficial de Liberl",
+        "desc": "Energía, honestidad y una determinación que no se apaga. Una de las caras más reconocibles de la saga.",
+    },
+    {
+        "id": "joshua",
+        "img": "joshua.jpg",
+        "name": "Joshua Bright",
+        "role": "Bracer y espadachín",
+        "desc": "Sereno, observador y protector con quienes aprecia. Su calma contrasta con su precisión en combate.",
+    },
+    {
+        "id": "kloe",
+        "img": "kloe.jpg",
+        "name": "Kloe Rinz",
+        "role": "Princesa de Liberl · estudiante",
+        "desc": "Cortesía y firmeza en partes iguales. Estudia en la Academia Real Jenis y representa a la corona liberliana.",
+    },
+    {
+        "id": "agate",
+        "img": "agate.jpg",
+        "name": "Agate Crosner",
+        "role": "Bracer oficial · «Espada Pesada»",
+        "desc": "Directo, seco y confiable en combate. Su apodo no es casualidad: cuando empuña la espada, no hay vuelta atrás.",
+    },
+]
 
 
 def e(value) -> str:
@@ -219,6 +263,7 @@ def load_blog_posts():
 def nav(current: str) -> str:
     links = [
         ("index.html", "Inicio"),
+        ("personajes.html", "Personajes"),
         ("bitacora.html", "Bitácora"),
         ("guion.html", "Guion"),
         ("colaborar.html", "Colaborar"),
@@ -299,6 +344,38 @@ def post_card(p: dict) -> str:
     <p>{e(p["excerpt"])}</p>
   </div>
 </a>"""
+
+
+def character_card(c: dict, compact: bool = False) -> str:
+    cls = "character-card compact" if compact else "character-card"
+    return f"""<article class="{cls}" id="{e(c["id"])}">
+  <div class="character-art"><img src="assets/personajes/{e(c["img"])}" alt="Fan art de {e(c["name"])} en estilo anime" loading="lazy"></div>
+  <div class="character-copy">
+    <h3>{e(c["name"])}</h3>
+    <p class="character-role">{e(c["role"])}</p>
+    <p class="character-desc">{e(c["desc"])}</p>
+  </div>
+</article>"""
+
+
+def render_personajes(progress: dict) -> str:
+    cards = "\n".join(character_card(c) for c in CHARACTERS)
+    body = f"""
+<section class="page-head">
+  <div class="wrap reveal">
+    <span class="eyebrow">Galería de personajes</span>
+    <h1>Caras de la historia.</h1>
+    <p>Una primera tanda de retratos en estilo anime de los personajes principales de <em>Trails in the Sky the 3rd</em>. Son fan art original generada con Gemini para el sitio, no arte oficial del juego; se irán sumando más caras a medida que avance el proyecto.</p>
+    <div class="notice"><span class="notice-dot" aria-hidden="true"></span><span>Retratos ilustrativos para acompañar la traducción. Los nombres y roles se mantienen según el glosario del proyecto; el arte oficial pertenece a Nihon Falcom / XSEED Games.</span></div>
+  </div>
+</section>
+<section class="section" style="padding-top:.8rem">
+  <div class="wrap">
+    <div class="character-grid reveal">{cards}</div>
+    <p class="muted" style="margin-top:1.4rem;font-size:.84rem">¿Falta tu personaje favorito? Se puede ampliar la galería con Tita, Olivier, Scherazard, Zin, Anelace, Julia y el resto del elenco.</p>
+  </div>
+</section>"""
+    return page("Personajes — Trails 3rd ES", "personajes.html", body, "Fan art en estilo anime de los personajes principales de Trails in the Sky the 3rd.")
 
 
 def render_index(progress: dict, posts: list[dict]) -> str:
@@ -397,6 +474,18 @@ def render_index(progress: dict, posts: list[dict]) -> str:
           <p>El <a href="guion.html">visor de guion</a> permite leer todos los borradores, buscar por texto o archivo y abrir un issue de GitHub desde una línea concreta.</p>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><p class="section-kicker">Personajes</p><h2>Caras de la historia</h2></div>
+      <a class="btn btn-ghost" href="personajes.html">Ver los seis personajes →</a>
+    </div>
+    <div class="character-strip reveal">
+      {''.join(character_card(c, compact=True) for c in CHARACTERS[:3])}
     </div>
   </div>
 </section>
@@ -560,6 +649,7 @@ def main() -> int:
     (DOCS / "bitacora.html").write_text(render_bitacora(posts), encoding="utf-8")
     (DOCS / "guion.html").write_text(render_guion(scripts, progress), encoding="utf-8")
     (DOCS / "colaborar.html").write_text(render_colaborar(progress), encoding="utf-8")
+    (DOCS / "personajes.html").write_text(render_personajes(progress), encoding="utf-8")
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
 
     print(f"Sitio generado en {DOCS}")
