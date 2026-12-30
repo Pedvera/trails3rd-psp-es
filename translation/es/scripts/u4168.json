@@ -1,0 +1,27 @@
+{
+  "file": "u4168.bin",
+  "scope": "Phantasma: the crashed airship and Josette (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved.",
+  "strings": {
+    "u4168.bin:816": "#213F#11P¿E-en un lugar así...?\\x02\\x03#215F¿Será que el hermano Keel\\x01hizo un aterrizaje de emergencia...?\\x02",
+    "u4168.bin:915": "#1513F#11PCierto...\\x01Keel sería capaz de hacer\\x01algo así.\\x02",
+    "u4168.bin:1003": "#1500F#11P...¿Qué hacemos?\\x01¿Lo comprobamos juntos adentro?\\x02",
+    "u4168.bin:1074": "#210F#5PAh, sí...\\x01¿podrías?\\x02",
+    "u4168.bin:1122": "#1065F#11PHmm...\\x01puede que sea posible.\\x02\\x03#1060F¿Qué hacemos?\\x01¿Echamos un vistazo adentro?\\x02",
+    "u4168.bin:1228": "#210F#5P...Sí.\\x01Eso haremos.\\x02",
+    "u4168.bin:1785": "#413F#6P...Perdón por la espera.\\x02",
+    "u4168.bin:1827": "#1067F#11PAh...\\x01¿Ya estás bien?\\x02",
+    "u4168.bin:1868": "#215F#6PSí...\\x01por fin pude asimilarlo.\\x02",
+    "u4168.bin:1915": "#1503F#6P...El motor del «Lince» tampoco\\x01parecía querer arrancar.\\x02",
+    "u4168.bin:1984": "#1067F#11PAh...\\x01¿Ya estás bien?\\x02",
+    "u4168.bin:2025": "#215F#6PSí...\\x01por fin pude asimilarlo.\\x02\\x03Y el motor del «Lince»\\x01no quiere arrancar por alguna razón...\\x02",
+    "u4168.bin:2119": "#1841F#11PYa veo...\\x02",
+    "u4168.bin:2145": "#1446F#11P...Por ahora, sigamos adelante.\\x02\\x03#1448FSi lo hacemos, sin falta\\x01tendremos la guía de la Diosa.\\x02",
+    "u4168.bin:2238": "#210F#6PSí... tienes razón.\\x02\\x03#211F...¡Bien, ya que estamos así,\\x01encontraré a mis hermanos como sea\\x01y les cobraré bien el favor!\\x02",
+    "u4168.bin:2377": "#1514F#6PJosette...\\x02",
+    "u4168.bin:2420": "#067F#11PJe, je...\\x01esa es la actitud.\\x02",
+    "u4168.bin:2477": "#179F#11PHa, ha... esa es la actitud.\\x02",
+    "u4168.bin:2529": "#278F#11PJe... esa es la actitud.\\x02"
+  }
+}

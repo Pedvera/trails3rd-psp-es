@@ -1,0 +1,30 @@
+{
+  "file": "m4308.bin",
+  "scope": "Phantasma: the ruins change their layout (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved.",
+  "strings": {
+    "m4308.bin:681": "#1064F#6P¿Eh...?\\x02",
+    "m4308.bin:702": "#173F#6P¡¿Qué...?!\\x02",
+    "m4308.bin:946": "#1444F#12P...¿Hay algún problema?\\x02",
+    "m4308.bin:1005": "#1841F#6P¿P-problema...?\\x02",
+    "m4308.bin:1054": "#1503F#11P¿Esto es...?\\x01¿La estructura de las ruinas ha cambiado?\\x02",
+    "m4308.bin:1124": "#065F#11PE-eh...\\x01parece que la estructura de las ruinas ha cambiado...\\x02",
+    "m4308.bin:1187": "#1841F#6P¿Problema...?\\x02\\x03#1063F¿No será que la estructura de las ruinas\\x01ha cambiado por completo?\\x02",
+    "m4308.bin:1281": "#176F#11PSí... no hay duda.\\x02\\x03#178FAquí debería haber\\x01un pasillo que lleva\\x01a la primera trifurcación...\\x02\\x03¿Entonces por qué...?\\x02",
+    "m4308.bin:1413": "#215F#11PNo parece...\\x01que sea una confusión.\\x02",
+    "m4308.bin:1474": "#270F#11PNo parece...\\x01que sea una confusión.\\x02",
+    "m4308.bin:1521": "#1802F#12PNo parece...\\x01que sea una confusión.\\x02",
+    "m4308.bin:1568": "#1067F#6P………………………………\\x02\\x03#1075F...Ya veo.\\x01Así que era eso.\\x02",
+    "m4308.bin:1660": "#1502F#11PSí...\\x01es muy probable.\\x02",
+    "m4308.bin:1730": "#1840F#6POh...\\x01así que Joshua también se dio cuenta.\\x02\\x03Entonces puede que sea seguro.\\x02",
+    "m4308.bin:1808": "#173F#11P¿Ustedes dos...?\\x01¿Se dieron cuenta de algo?\\x02",
+    "m4308.bin:1873": "#064F#11P¿K-Kevin...?\\x02",
+    "m4308.bin:1921": "#212F#11P¿Q-qué pasa?\\x01Te quedas convencido tú solo.\\x02",
+    "m4308.bin:1990": "#273F#11PHmm...?\\x02",
+    "m4308.bin:2015": "#173F#11PPadre Kevin...\\x01¿Se dio cuenta de algo?\\x02",
+    "m4308.bin:2084": "#1060F#6PNo...\\x01Por ahora bajemos con esto.\\x02\\x03Más adelante debe de estar\\x01esperándonos la respuesta.\\x02",
+    "m4308.bin:2183": "#178F#11PEntiendo... está bien.\\x02",
+    "m4308.bin:2218": "#1446F#12P...Parece que habrá que\\x01prepararse para lo peor.\\x02"
+  }
+}
