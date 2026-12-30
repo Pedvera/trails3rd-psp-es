@@ -1,6 +1,6 @@
 {
   "file": "m4111.bin",
-  "scope": "Episode: the mirror hideout and the sword maiden's trial (draft; 2 choice menus, 5 ruby, 3 chest and 11 empty lines pending)",
+  "scope": "Episode: the mirror hideout and the sword maiden's trial (draft; 6 menu/UI lines, 5 ruby, 3 chest and 11 empty lines pending)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Choice menus, ruby, chest placeholders and empty lines left untranslated.",
   "strings": {
