@@ -1,0 +1,19 @@
+{
+  "file": "t2100.bin",
+  "scope": "Star Door / episode: a walk through Ruan with Kloe and Lucy (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Empty lines and fullwidth menus left untranslated.",
+  "strings": {
+    "t2100.bin:2187": "#040F#6PLa ciudad de Ruan...\\x02\\x03Es la primera vez que la recorro\\x01así, ¿verdad?...\\x02",
+    "t2100.bin:2310": "#047F#15A#5P(............La vez anterior que vine...)\\x02\\x03#15A(...fue durante la Guerra de los Cien Días,\\x01  ...¿verdad?...)\\x02",
+    "t2100.bin:2611": "#044F#11PAh...\\x02",
+    "t2100.bin:2742": "#044F#12P(............Es cierto.\\x01  A esta hora no se puede pasar...)\\x02\\x03#047F(Para ir a la residencia del alcalde,\\x01  habrá que esperar un poco...)\\x02",
+    "t2100.bin:2946": "#045F#6PBueno, no importa.\\x02\\x03Tampoco parece un asunto urgente.\\x02",
+    "t2100.bin:3042": "#543F#6PRuan...\\x02\\x03No sabía que era una ciudad\\x01tan animada...\\x02",
+    "t2100.bin:3473": "#044F#2P¿Ese local es...?\\x01...¡¿Un casino bar?!\\x02",
+    "t2100.bin:3584": "#047FLechter...\\x02\\x03#042F...¡¿No me diga...?!\\x02",
+    "t2100.bin:4286": "#042F#5PLechter...\\x01¿se estará portando bien...?\\x02",
+    "t2100.bin:4812": "#047F#6P............Estoy agotada.\\x02\\x03Que Lechter también se meta\\x01en el casino...\\x02",
+    "t2100.bin:4940": "#049F#20A#3PDios, ¿cómo podré\\x01hacer que se corrija...?\\x02"
+  }
+}

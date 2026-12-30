@@ -1,0 +1,24 @@
+{
+  "file": "u4121.bin",
+  "scope": "Phantasma: the orbal communicator fails (draft; 3 empty lines and 2 fullwidth menu lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Empty lines and fullwidth menus left untranslated.",
+  "strings": {
+    "u4121.bin:852": "#1067F#5P……………………………\\x02",
+    "u4121.bin:889": "#1445F#5P...No hay nadie.\\x02",
+    "u4121.bin:924": "#175F#5PTenía la esperanza\\x01de que quizá...\\x02\\x03#176FEn un momento así, cuánto\\x01nos ayudaría la cooperación de los bracers...\\x02",
+    "u4121.bin:1047": "#062F#5PA-ah, yo...\\x01¡voy a revisar el comunicador!\\x02\\x03¡Quizá pueda comunicarme\\x01con otras sedes!\\x02",
+    "u4121.bin:1190": "#1060F#11PSí, por favor.\\x02",
+    "u4121.bin:1496": "#561F#12PN-no funciona...\\x02\\x03#063FEl comunicador funciona,\\x01pero no conecta con ningún lado...\\x02",
+    "u4121.bin:1585": "#178F#6P¿Y el cuartel general\\x01de la fortaleza Leiston?\\x02",
+    "u4121.bin:1640": "#064F#12PS-sí...\\x01…………………………………\\x02",
+    "u4121.bin:1725": "#562F#12PNo funciona...\\x01No hay respuesta.\\x02",
+    "u4121.bin:1779": "#176F#6PYa veo...\\x02",
+    "u4121.bin:1815": "#1446F#5P...Aunque probemos otros sitios,\\x01el resultado será el mismo.\\x02",
+    "u4121.bin:1883": "#1067F#6PSí...\\x02",
+    "u4121.bin:1918": "#1063F#6PLo siento, pero parece que\\x01tendremos que arreglárnoslas solos.\\x02",
+    "u4121.bin:2761": "\\x07\\x05#40WTú, la espléndida bailarina de cabello plateado,\\x01  tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
+    "u4121.bin:3536": "\\x07\\x05#40WTú, la muchacha que adora pescar,\\x01  tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
+    "u4121.bin:4121": "\\x07\\x05Parece que la comunicación orbal no funciona.\\x02"
+  }
+}

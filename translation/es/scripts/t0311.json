@@ -1,0 +1,26 @@
+{
+  "file": "t0311.bin",
+  "scope": "Prologue memory: the first week (draft; 3 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Empty lines and fullwidth menus left untranslated.",
+  "strings": {
+    "t0311.bin:417": "\\x18\\x07\\x00#35A#40W#-1Y ――#1YLa primera semana.\\x05\\x02",
+    "t0311.bin:557": "Voz",
+    "t0311.bin:561": "\\x07\\x05#40WHola.\\x02",
+    "t0311.bin:591": "Voz",
+    "t0311.bin:595": "\\x07\\x05#40W...No hace falta que te alertes tanto.\\x01Soy un mago.\\x02",
+    "t0311.bin:656": "Voz",
+    "t0311.bin:660": "\\x07\\x05#40WVoy a curar tu corazón.\\x02",
+    "t0311.bin:696": "Voz",
+    "t0311.bin:700": "\\x07\\x05#40Wpero............#500W \\x01#40WTendrás que pagar el precio, ¿eh?\\x02",
+    "t0311.bin:995": "#303F#12P#40WUuh... ugh...\\x02\\x03...U-,#3S#20W¡Uaaaaaa...!\\x02",
+    "t0311.bin:1098": "#292F#6P...¡J-Joshua!\\x02\\x03#293F¡Otra vez le subió la fiebre!\\x02",
+    "t0311.bin:1192": "#292F#6P¡Oye, no te agites!\\x02\\x03#295FToalla, toalla...\\x02",
+    "t0311.bin:1261": "#294F#6PEspera un momento.\\x01¡Voy a buscar hielo!\\x02",
+    "t0311.bin:1501": "#307F#12P#40W#20AHermana, yo...\\x02\\x03#60W#25A...yo, ya............\\x02",
+    "t0311.bin:1616": "\\x18\\x07\\x0c#40WEn aquel momento, mi cabeza, como un fonógrafo roto,\\x01no dejaba de repetir las mismas palabras.\\x02",
+    "t0311.bin:1694": "\\x18\\x07\\x0c#40WPero yo no «conozco» esa voz.\\x02",
+    "t0311.bin:1743": "\\x18\\x07\\x0c#40WLo único que conozco es............\\x02",
+    "t0311.bin:2075": "#1676F#12P...De verdad, todas las noches...\\x02\\x03#1675FEs demasiado entrometida...\\x02"
+  }
+}
