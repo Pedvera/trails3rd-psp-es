@@ -1,0 +1,13 @@
+{
+  "file": "m5414.bin",
+  "scope": "Phantasma: the final stage (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5414.bin:1719": "#1020F#12P¿Este lugar...?\\x02",
+    "m5414.bin:1764": "#1443F#12P¿Este lugar es...?\\x02",
+    "m5414.bin:1790": "#1067F#6P...Parece que prepararon a propósito\\x01el escenario del combate final.\\x02",
+    "m5414.bin:1861": "#1079F#6P¿Este lugar...?\\x02\\x03#1067F...Parece que prepararon a propósito\\x01el escenario del combate final.\\x02",
+    "m5414.bin:1947": "#1505F#6PSí... probablemente.\\x02\\x03#1502FDesde lo alto de la escalera\\x01se siente una presencia aguda.\\x02\\x03Vamos.\\x02"
+  }
+}

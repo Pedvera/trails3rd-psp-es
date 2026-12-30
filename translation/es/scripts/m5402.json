@@ -1,0 +1,13 @@
+{
+  "file": "m5402.bin",
+  "scope": "Phantasma: the shrine of the seven orbs (draft; 2 menu/UI, 24 chest, 23 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5402.bin:1348": "\\x07\\x025000 miras\\x07\\x00 obtenidas.\\x02",
+    "m5402.bin:2476": "\\x07\\x02#56Isepith de tierra × 200\\x01\\x07\\x02#57Isepith de agua × 200\\x01\\x07\\x02#58Isepith de fuego × 200\\x01\\x07\\x02#59Isepith de viento × 200\\x01\\x07\\x02#62Isepith de tiempo × 200\\x01\\x07\\x02#60Isepith de espacio × 200\\x01\\x07\\x02#61Isepith de espejismo × 200\\x01\\x07\\x00 obtenidos.\\x02",
+    "m5402.bin:4083": "\\x07\\x02#56Isepith de tierra × 200\\x01\\x07\\x02#57Isepith de agua × 200\\x01\\x07\\x02#58Isepith de fuego × 200\\x01\\x07\\x02#59Isepith de viento × 200\\x01\\x07\\x02#62Isepith de tiempo × 200\\x01\\x07\\x02#60Isepith de espacio × 200\\x01\\x07\\x02#61Isepith de espejismo × 200\\x01\\x07\\x00 obtenidos.\\x02",
+    "m5402.bin:4722": "\\x07\\x05#40W     El camino ya se ha abierto...\\x01#500W \\x01#40WAtraviesa la «Puerta».\\x07\\x00\\x02",
+    "m5402.bin:4804": "\\x07\\x05#40W Lo que ilumina la oscuridad es el brillo de los Siete Astros...\\x01  Cuando uno se pierde, esa luz\\x01  se vuelve un faro que muestra el camino recto.\\x01#500W \\x01#40W  Orbes misteriosas que albergan la luz de los Siete Astros,\\x01    muestren todas ante mí.\\x01  Y la «Puerta» se abrirá...\\x07\\x00\\x02"
+  }
+}

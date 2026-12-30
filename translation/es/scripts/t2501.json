@@ -1,0 +1,14 @@
+{
+  "file": "t2501.bin",
+  "scope": "Star Door / episode: looking for Lechter (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "t2501.bin:442": "Ese Lechter...\\x01¿en el edificio antiguo...?\\x02",
+    "t2501.bin:483": "No, no, la llave de ahí\\x01la guardo yo...\\x02",
+    "t2501.bin:539": "Venía siguiendo a Lechter,\\x01pero...\\x02",
+    "t2501.bin:582": "lo perdí por esta zona...\\x02",
+    "t2501.bin:612": "De verdad,\\x01es un alumno imposible de controlar...!\\x02",
+    "t2501.bin:653": "#045F(Ja, ja...\\x01  lo siento mucho...)\\x02"
+  }
+}

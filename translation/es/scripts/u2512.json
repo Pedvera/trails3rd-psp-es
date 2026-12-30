@@ -1,0 +1,12 @@
+{
+  "file": "u2512.bin",
+  "scope": "Phantasma: the money shrine (draft; 4 menu/UI, 6 chest, 11 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u2512.bin:4195": "\\x07\\x05#40W     El camino ya se ha abierto...\\x01#500W \\x01#40WAtraviesa la «Puerta».\\x07\\x00\\x02",
+    "u2512.bin:4277": "\\x07\\x05#40W  Las miras dan vueltas por el mundo...\\x01  Aunque a veces se pierdan,\\x01  al dar vueltas se vuelven su sustento.\\x01#500W \\x01#40W  Ofrézcanme «50.000 miras».\\x01  Y la «Puerta» se abrirá...\\x07\\x00\\x02",
+    "u2512.bin:4643": "\\x07\\x05¡Pagó 50.000 miras!\\x18\\x02",
+    "u2512.bin:4688": "\\x07\\x05No hay suficientes miras.\\x02"
+  }
+}

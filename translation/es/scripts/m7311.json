@@ -1,0 +1,15 @@
+{
+  "file": "m7311.bin",
+  "scope": "Phantasma: treasure rewards and the master pot recipe (draft; 36 chest, 30 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m7311.bin:3772": "\\x07\\x025000 miras\\x07\\x00 obtenidas.\\x02",
+    "m7311.bin:5528": "\\x07\\x02#56Isepith de tierra × 500\\x01\\x07\\x02#57Isepith de agua × 500\\x01\\x07\\x02#58Isepith de fuego × 500\\x01\\x07\\x02#59Isepith de viento × 500\\x01\\x07\\x02#62Isepith de tiempo × 500\\x01\\x07\\x02#60Isepith de espacio × 500\\x01\\x07\\x02#61Isepith de espejismo × 500\\x01\\x07\\x00 obtenidos.\\x02",
+    "m7311.bin:6193": "\\x07\\x02#56Isepith de tierra × 500\\x01\\x07\\x02#57Isepith de agua × 500\\x01\\x07\\x02#58Isepith de fuego × 500\\x01\\x07\\x02#59Isepith de viento × 500\\x01\\x07\\x02#62Isepith de tiempo × 500\\x01\\x07\\x02#60Isepith de espacio × 500\\x01\\x07\\x02#61Isepith de espejismo × 500\\x01\\x07\\x00 obtenidos.\\x02",
+    "m7311.bin:6519": "\\x07\\x025000 miras\\x07\\x00 obtenidas.\\x02",
+    "m7311.bin:7017": "\\x07\\x02Olla de maestro «Suprema»\\x07\\x00: la receta estaba escrita en un papel.\\x02",
+    "m7311.bin:7080": "\\x06\\x07\\x02Olla de maestro «Suprema»\\x07\\x00: receta aprendida.\\x02",
+    "m7311.bin:7903": "\\x07\\x02#56Isepith de tierra × 1000\\x01\\x07\\x02#57Isepith de agua × 1000\\x01\\x07\\x02#58Isepith de fuego × 1000\\x01\\x07\\x02#59Isepith de viento × 1000\\x01\\x07\\x02#62Isepith de tiempo × 1000\\x01\\x07\\x02#60Isepith de espacio × 1000\\x01\\x07\\x02#61Isepith de espejismo × 1000\\x01\\x07\\x00 obtenidos.\\x02"
+  }
+}
