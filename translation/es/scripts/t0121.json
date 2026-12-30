@@ -1,0 +1,29 @@
+{
+  "file": "t0121.bin",
+  "scope": "Star Door / episode: Estelle and the sneaker shop (draft; 1 menu, 1 chest placeholder, 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth sign/menu, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "t0121.bin:575": "#291F#1P¡Rinon!\\x02",
+    "t0121.bin:844": "#6PHola, Estelle.\\x01¿Otra vez vienes a ver zapatillas?\\x02",
+    "t0121.bin:902": "#290F#12POye, oye...!\\x01¿Ya llegaron las nuevas?\\x02",
+    "t0121.bin:952": "#6PVaya, lo siento, todavía no.\\x02",
+    "t0121.bin:981": "#6PEh...\\x01la próxima entrega sería el día 16...\\x02",
+    "t0121.bin:1029": "#296F#12P............¡¿El 16?!\\x01¡Falta una semana!\\x02",
+    "t0121.bin:1091": "#292F#6PUna semana más, una semana más...\\x01............murmurando.\\x02",
+    "t0121.bin:1210": "#6PEstellita...?\\x02",
+    "t0121.bin:1267": "#293F#6PAh, es la tía Stella.\\x02",
+    "t0121.bin:1303": "#6PUfufu,\\x01¡por fin te encontré!\\x02",
+    "t0121.bin:1349": "#6PJusto estaba buscando ropa\\x01bonita para Estelle.\\x02",
+    "t0121.bin:1417": "#6P¡Hoy sí le voy a poner\\x01ropa de niña!\\x02",
+    "t0121.bin:1469": "#292F#6P¡Eeeh, n-no!\\x02\\x03#295FEs que ahora voy a cazar insectos.\\x01¡Se me va a ensuciar...!\\x02",
+    "t0121.bin:1581": "#293F#6P¡Ah...!\\x01¡Es cierto, íbamos a cazar insectos!\\x02\\x03#296FCasi se me olvida,\\x01qué peligro...\\x02",
+    "t0121.bin:1761": "#290F#6PEh, primero\\x01tenemos que reunir los materiales.\\x02",
+    "t0121.bin:1923": "#291F#6P¡Bien, primero vamos con Elissa!\\x02\\x03¡A correr, a correr!\\x02",
+    "t0121.bin:2266": "#6PÚltimamente está más\\x01animada que antes...\\x02",
+    "t0121.bin:2312": "#4P¿Le habrá pasado algo\\x01bueno...?\\x02",
+    "t0121.bin:2394": "#292F#6P¡Bien, corriendo hasta la granja!\\x02\\x03#291F¡Hay que darse prisa!\\x02",
+    "t0121.bin:2738": "#6PÚltimamente está más\\x01animada que antes...\\x02",
+    "t0121.bin:2784": "#4P¿Le habrá pasado algo\\x01bueno...?\\x02"
+  }
+}

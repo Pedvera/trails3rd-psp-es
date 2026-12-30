@@ -1,0 +1,28 @@
+{
+  "file": "t2131.bin",
+  "scope": "Star Door / episode: Lechter at the casino (draft; 1 fullwidth sign, 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth sign/menu, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "t2131.bin:1151": "#047F#12PLechter...\\x02\\x03#046F¡¿Qué está haciendo en un lugar así?!\\x02\\x03¡Los estudiantes de la academia tienen prohibido apostar!\\x02",
+    "t2131.bin:1255": "#1772F#3POh, claro que sí.\\x02\\x03#1778F¡Al fin y al cabo, soy el presidente del consejo estudiantil!\\x02",
+    "t2131.bin:1404": "#1771F#3P¡Oh! ¡Ya está aquí!\\x02",
+    "t2131.bin:1474": "#047F#12P……………………………\\x02\\x03#043F(...¿De verdad es el presidente del consejo?)\\x02\\x03(Tendré que confirmarlo\\x01  con el director la próxima vez...)\\x02",
+    "t2131.bin:1646": "#044F#12P(El sonido de esa campana...)\\x02\\x03#047F(El puente ha bajado.)\\x02",
+    "t2131.bin:1728": "#042F#12P...Lechter, voy a encargarme\\x01de un asunto primero.\\x02\\x03¡Quédese quieto aquí, por favor!\\x02",
+    "t2131.bin:1824": "#1773F#3POoh, ooh, ooh...\\x02\\x03#1776F...¿Oh? Oh...\\x02\\x03Ya casi está...\\x02",
+    "t2131.bin:1907": "#042F#12P...¿Qué es lo que está casi?\\x02\\x03#047F¡Ay, de verdad...!\\x02",
+    "t2131.bin:2382": "#042F#11P(Lechter... ¡¿En serio...?!)\\x02",
+    "t2131.bin:2558": "#045F#2PEh, disculpe.\\x02\\x03Es sobre el estudiante que estaba\\x01sentado aquí...\\x02\\x03¿Sabe adónde fue,\\x01si no es molestia?\\x02",
+    "t2131.bin:2686": "#1PSí, se refiere al señor Lechter.\\x02",
+    "t2131.bin:2727": "#044F#2P(...¿El señor Lechter?)\\x02",
+    "t2131.bin:2763": "#1PHace un momento vino\\x01una señorita a buscarlo...\\x02",
+    "t2131.bin:2813": "#1PSí, sí, y se llevó\\x01un buen golpe.\\x02",
+    "t2131.bin:2891": "#045F#2P(...Fue Lucy...)\\x02\\x03#043FDisculpe, el estudiante...\\x02\\x03...digo, el presidente del consejo...\\x01le habrá causado molestias...\\x02\\x03#047FDe verdad,\\x01lo sentimos mucho.\\x02",
+    "t2131.bin:3061": "#1PNo, no, el señor Lechter\\x01siempre nos ayuda.\\x02",
+    "t2131.bin:3129": "#1PAh, sí.\\x01Sobre la partida que interrumpió...\\x02",
+    "t2131.bin:3187": "#1PLas fichas quedarán guardadas\\x01como de costumbre.\\x02",
+    "t2131.bin:3247": "#1PDígale al señor Lechter\\x01que así lo haremos.\\x02",
+    "t2131.bin:3297": "#542F#2PS-sí...\\x02"
+  }
+}
