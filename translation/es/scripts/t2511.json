@@ -1,0 +1,28 @@
+{
+  "file": "t2511.bin",
+  "scope": "Star Door / episode: academy cafeteria scene (partial draft 20/282; continues at t2511.bin:3444; rest of dialogue, ruby and empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 20 dialogue lines through t2511.bin:3409; next untranslated line is t2511.bin:3444. Control codes preserved verbatim; page/line breaks preserved. Ruby, chest placeholders and empty lines left untranslated.",
+  "strings": {
+    "t2511.bin:2467": "Si ustedes están animados,\\x01yo también me alegro.\\x02",
+    "t2511.bin:2510": "Vamos, si aún no han almorzado,\\x01pónganse en la fila.\\x02",
+    "t2511.bin:2556": "Uf, por fin\\x01terminó la hora del almuerzo.\\x02",
+    "t2511.bin:2603": "De verdad, ustedes\\x01los estudiantes tienen mucha energía.\\x02",
+    "t2511.bin:2664": "Parece que te falta\\x01un poco de energía, ¿no?\\x02",
+    "t2511.bin:2707": "Aquí abrimos hasta tarde,\\x01así que si les da hambre, vengan a comer.\\x02",
+    "t2511.bin:2775": "Parece que hoy los chicos del consejo\\x01se quedaron hasta tarde.\\x02",
+    "t2511.bin:2830": "Aquí abrimos hasta tarde.\\x01Así que si les da hambre, vengan a comer.\\x02",
+    "t2511.bin:2915": "¡Vamos, vamos, pónganse en la fila!\\x02",
+    "t2511.bin:2950": "¡Ay, qué ajetreo, qué ajetreo!\\x02",
+    "t2511.bin:2974": "En cuanto terminaron los exámenes,\\x01mira cómo está esto.\\x02",
+    "t2511.bin:3017": "Bueno, viene a ser como el\\x01evento habitual de este comedor.\\x02",
+    "t2511.bin:3086": "Si buscas a Lechter, hoy no lo he visto.\\x02",
+    "t2511.bin:3124": "Quizá el señor Parks\\x01sepa algo.\\x02",
+    "t2511.bin:3184": "#640FDisculpe, Débora.\\x01¿No ha visto a nuestro presidente?\\x02",
+    "t2511.bin:3246": "Vaya, ¿otra vez lo están buscando?\\x02",
+    "t2511.bin:3280": "#734FJa, ja, siempre\\x01lo sentimos...\\x02",
+    "t2511.bin:3318": "Pues no, hoy no lo he visto.\\x02",
+    "t2511.bin:3354": "Cada vez que pasa por aquí,\\x01siempre me saluda...\\x02",
+    "t2511.bin:3409": "#044F¿D-de verdad...?\\x02"
+  }
+}
