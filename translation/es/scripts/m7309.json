@@ -1,0 +1,26 @@
+{
+  "file": "m7309.bin",
+  "scope": "Confrontation in Phantasma (partial draft 18/137; continues at m7309.bin:5717; 106 dialogue lines, 5 system/UI notes, 6 ruby and 2 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 18 eligible lines through m7309.bin:5685; next untranslated dialogue line is m7309.bin:6111. Control codes preserved verbatim; page/line breaks preserved. Ruby and empty lines left untranslated.",
+  "strings": {
+    "m7309.bin:2422": "#1934F#5P¡Ah...!\\x02",
+    "m7309.bin:2445": "#1069F#5P¡Llegamos...!\\x02",
+    "m7309.bin:3084": "#1065F#5PSe ve exactamente igual que la imagen\\x01descrita en las Escrituras...\\x02\\x03#1063FEl problema es\\x01cómo abrir esto...\\x02",
+    "m7309.bin:3227": "\\x07\\x02Fufu...\\x01Lo siento, pero eso no será posible.\\x07\\x00\\x02",
+    "m7309.bin:3362": "#1934F#5P¿Eh...!?\\x02",
+    "m7309.bin:3387": "#1063F#5P(...¿Esta voz es...?)\\x02",
+    "m7309.bin:3699": "Weissmann",
+    "m7309.bin:3711": "\\x07\\x02Cuánto tiempo.\\x01Kevin Graham...\\x02\\x03No imaginé que volveríamos a encontrarnos\\x01en un lugar como este...\\x07\\x00\\x02",
+    "m7309.bin:3834": "#1075F#1PHum, así que por fin apareciste.\\x02\\x03#1073FComo los tipos que eliminé andan por aquí,\\x01pensé que no sería raro que aparecieras...\\x02",
+    "m7309.bin:3950": "#1942F#1P¿Q-quién es?\\x02",
+    "m7309.bin:3981": "#1065F#1PAntiguo obispo de la Congregación del Sacramento\\x01y el peor monje renegado de la historia de la Iglesia...\\x02\\x03Apóstol de la 《Serpiente Devoradora》\\x01y demonio conocido como el 《Rostro Pálido》...\\x02\\x03#1072FGeorg Weissmann, a quien yo eliminé\\x01hace medio año.\\x02",
+    "m7309.bin:4155": "#1949F#1P#3S¡...!#2S\\x02\\x03¿E-este hombre...?\\x02",
+    "m7309.bin:4450": "\\x07\\x02#1154F#6PJe, je...\\x01Fue un descuido por mi parte.\\x02\\x03#1150F《Cazador de Proscritos》 Kevin Graham.\\x02\\x03No imaginé que fueras el sucesor\\x01del 《Quinto》, ausente durante tanto tiempo.\\x07\\x00\\x02",
+    "m7309.bin:4609": "#1075F#11PQue yo sea un 《Caballero Guardián》\\x01era una de mis 『cartas ocultas』.\\x02\\x03#1073FAunque, al eliminarte,\\x01esa carta quedó descartada.\\x02",
+    "m7309.bin:5166": "\\x07\\x02#1151F#6PJe, je, parece que te ha impresionado\\x01bastante.\\x02\\x03#1154FPero... supongo que es de esperar\\x01de un 《Caballero Guardián》.\\x02\\x03Yo también he investigado el 《Estigma》\\x01por mi cuenta...\\x02\\x03#1150FPero no imaginé\\x01que el original\\x01escondiera semejante potencial.\\x07\\x00\\x02",
+    "m7309.bin:5416": "#1072F#11P¿De qué hablas...?\\x02",
+    "m7309.bin:5450": "\\x07\\x02#1154F#6PFufu...\\x01Seguramente ya lo has intuido.\\x02\\x03Este 《Purgatorio》 fue creado\\x01a partir de tus deseos\\x01latentes...\\x02\\x03#1151FMás exactamente──\\x01todo se debe a tu 《Estigma》.\\x07\\x00\\x02",
+    "m7309.bin:5685": "#1847F#11P¿¡Qué has dicho...!?\\x02"
+  }
+}
