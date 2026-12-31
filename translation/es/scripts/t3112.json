@@ -1,0 +1,11 @@
+{
+  "file": "t3112.bin",
+  "scope": "Star Door / episode: Tita and the elevator (draft; 8 fullwidth floor-menu lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth floor-selection menus left untranslated.",
+  "strings": {
+    "t3112.bin:482": "#561F#40W#5P...Eso ya lo sé.\\x02\\x03Aunque mamá no me lo diga,\\x01eso ya lo sé...\\x02\\x03#069FPero... ¡pero...!\\x02\\x03¡Entonces, ¿qué soy yo?!\\x02\\x03#068F¡¿Que siga sin poder hacer nada...?!\\x02",
+    "t3112.bin:720": "#561F#40W#5P............Es cierto.\\x01Voy a consultarlo con papá.\\x02\\x03Quizá papá\\x01lo entienda...\\x02",
+    "t3112.bin:910": "\\x07\\x05Tita insertó la tarjeta de autenticación en la ranura.\\x02"
+  }
+}
