@@ -1,6 +1,6 @@
 {
   "file": "t4200.bin",
-  "scope": "Julia's day off in Grancel (partial draft 92/122; continues at t4200.bin:16364; 28 dialogue lines, 1 ruby and 1 empty line pending)",
+  "scope": "Julia's day off in Grancel (dialogue complete 120/122; 1 ruby and 1 empty line pending; last dialogue line t4200.bin:18237)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 42 eligible lines through t4200.bin:9986; next untranslated dialogue line is t4200.bin:11066. Control codes preserved verbatim; page/line breaks preserved. Ruby and empty lines left untranslated.",
   "strings": {
@@ -95,6 +95,34 @@
     "t4200.bin:15546": "#1650F#4PSi no funciona, yo le daré un golpe.\\x02\\x03#1651F...Con este bolso.\\x02",
     "t4200.bin:15619": "#1645F#2PE-eso debe de doler.\\x02",
     "t4200.bin:15805": "Voz",
-    "t4200.bin:15808": "#4PUstedes,\\x01¿qué están haciendo aquí?\\x02"
+    "t4200.bin:15808": "#4PUstedes,\\x01¿qué están haciendo aquí?\\x02",
+    "t4200.bin:16364": "#3P¡¿Q-qué ha pasado aquí?!\\x02",
+    "t4200.bin:16399": "#3P¡T-tú, el de ahí!\\x01¡Suelta el arma!\\x02",
+    "t4200.bin:16476": "#1642F#4P...Somos del gremio de bracers.\\x02",
+    "t4200.bin:16515": "#3P¡¿Qué!?\\x01¿Bracers... dices?\\x02",
+    "t4200.bin:16561": "\u0007\u0005Scherazard mostró su emblema de bracer en prácticas.\\x02",
+    "t4200.bin:16627": "#3PS-sí...\\x01............Es cierto.\\x02",
+    "t4200.bin:16665": "#3PPero, ¿qué hacen unos simples bracers\\x01en un lugar como este?\\x02",
+    "t4200.bin:16721": "#3PAunque Su Majestad los reconozca,\\x01armar este escándalo frente al castillo...\\x02",
+    "t4200.bin:16793": "#1646F#4PEs posible que estos sujetos hayan cometido\\x01varios delitos en la capital.\\x02\\x03Por la seguridad de la ciudad y los civiles,\\x01acabamos de dejarlos dormidos.\\x02\\x03#1642F...¿Podrían encargarse\\x01de detenerlos?\\x02",
+    "t4200.bin:16985": "#3PU-umm...\\x02",
+    "t4200.bin:17012": "#3P............No hay más remedio.\\x02",
+    "t4200.bin:17041": "#3PEn principio también deberíamos\\x01arrestarlos a ustedes, pero...\\x02",
+    "t4200.bin:17105": "¡Oye!\\x02",
+    "t4200.bin:17126": "Soldados",
+    "t4200.bin:17136": "\u0007\u0000#3S¡Sí...!\\x02",
+    "t4200.bin:17231": "Oye, bracer.\\x01Por esta vez los dejaremos pasar.\\x02",
+    "t4200.bin:17278": "Pero que te quede claro.\\x01Quienes protegen la capital somos la Guardia de la Capital.\\x02",
+    "t4200.bin:17343": "Si vuelven a entrometerse,\\x01¡no tendremos compasión aunque sean bracers!\\x02",
+    "t4200.bin:17402": "#1640F#4PAh, entonces...\\x02\\x03Todavía quedan rezagados por la ciudad,\\x01¿podrían encargarse también de eso?\\x02\\x03#1641FConociendo a mis compañeros,\\x01puede que ya hayan terminado.\\x02",
+    "t4200.bin:17557": "G-grr...\\x02",
+    "t4200.bin:17647": "#15A#1P...¡Ustedes dos, sigan!\\x02",
+    "t4200.bin:17683": "#2P¡S-sí!\\x02",
+    "t4200.bin:17703": "#1P¡S-sí!\\x02",
+    "t4200.bin:17858": "#1645F#3PUf...\\x01Los militares no son lo mío.\\x02",
+    "t4200.bin:17985": "#1643F#3P............¿Qué?\\x02",
+    "t4200.bin:18016": "#1650F#4P...El emblema de bracer\\x01tiene bastante poder...\\x02\\x03Es un poco imponente...\\x02",
+    "t4200.bin:18126": "#1646F#3PY-yo también\\x01es la primera vez que lo uso así.\\x02\\x03#1642FAdemás ya no tenemos tiempo.\\x01¡Aina, a correr!\\x02",
+    "t4200.bin:18237": "#1651F#4P¡Sí!\\x02"
   }
 }

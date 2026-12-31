@@ -1,0 +1,28 @@
+{
+  "file": "t3172.bin",
+  "scope": "Story episode: Orbal Gear development (partial draft 20/116; continues at t3172.bin:3024; 90 dialogue lines, 4 ruby and 2 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 20 eligible lines through t3172.bin:2717; next untranslated dialogue line is t3172.bin:3024. Control codes preserved verbatim; page/line breaks preserved. Ruby, chest placeholders and empty lines left untranslated.",
+  "strings": {
+    "t3172.bin:1047": "#063F#11PUuuh, ya veo...\\x02\\x03En la revisión final\\x01tendría que haberlo notado\\x01yo misma...\\x02",
+    "t3172.bin:1142": "#1457F#6P............Tita,\\x01todavía no está decidido\\x01que esto sea la causa.\\x02\\x03#1452FNo saques conclusiones precipitadas.\\x02\\x03Reflexionar y sentir responsabilidad,\\x01déjalo para cuando encontremos la causa.\\x02",
+    "t3172.bin:1322": "#063F#11PS-sí...\\x02\\x03Pero aun así...\\x02",
+    "t3172.bin:1391": "Voz de joven",
+    "t3172.bin:1400": "#1S#1P¡¿Guh...?!#2S\\x02",
+    "t3172.bin:1429": "Voz de joven",
+    "t3172.bin:1438": "#1S#1P¿Q-qué es este martillo...?#2S\\x02\\x03#1S...Q-qué peligro...#2S\\x02",
+    "t3172.bin:1555": "#064F#5P¿Eh? ¿No oyeron\\x01la voz de Agate ahora?\\x02",
+    "t3172.bin:1620": "#1451F#6PQuién sabe... ¿no será tu imaginación?\\x02",
+    "t3172.bin:1661": "#064F#5PMmm, pero...\\x02\\x03#067FYa casi es la hora acordada.\\x02\\x03...Tengo que volver a calentar\\x01la comida.\\x02",
+    "t3172.bin:2043": "Voz de joven",
+    "t3172.bin:2052": "#1S#1P¡¿Uoh...?!#2S\\x02",
+    "t3172.bin:2081": "Voz de joven",
+    "t3172.bin:2090": "#1S#1P¿P-por qué brota una lanza de la calle...?#2S\\x02",
+    "t3172.bin:2208": "#104F#12PAh, Erika...\\x02\\x03#100FCreo que las lanzas son\\x01demasiado...\\x02",
+    "t3172.bin:2281": "#1465F#12PS-sí.\\x01Al menos con un foso sería suficiente...\\x02",
+    "t3172.bin:2360": "Voz de joven",
+    "t3172.bin:2369": "#1S#1P¡¿Gugh...?!#2S\\x02",
+    "t3172.bin:2473": "#1461F#12P............Eh,\\x01¿cuánto crees que tardará\\x01en llegar Agate?\\x02\\x03Quiero hablar con él\\x01de forma más sincera\\x01un rato más...\\x02",
+    "t3172.bin:2717": "#1456F#6PJe, je, parece que\\x01está resistiendo bastante bien.\\x02\\x03#1458F...Pero.\\x01Pero escucha, Agate Crosner.\\x02"
+  }
+}
