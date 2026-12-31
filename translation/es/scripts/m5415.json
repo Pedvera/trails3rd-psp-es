@@ -1,8 +1,8 @@
 {
   "file": "m5415.bin",
-  "scope": "Confrontation with the Black Knight (partial draft 235/261; continues at m5415.bin:30236; 21 dialogue lines, 4 ruby and 1 empty line pending)",
+  "scope": "Confrontation with the Black Knight (dialogue complete 256/261; 4 ruby and 1 empty line pending)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 235 eligible lines through m5415.bin:30089; next untranslated dialogue line is m5415.bin:30236. Control codes preserved verbatim; page/line breaks preserved. Ruby and empty lines left untranslated.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through m5415.bin:33834. Control codes preserved verbatim; page/line breaks preserved. Ruby and empty lines left untranslated.",
   "strings": {
     "m5415.bin:885": "Voz de hombre",
     "m5415.bin:1871": "#1502F#5P¡...!\\x02",
@@ -238,6 +238,27 @@
     "m5415.bin:29746": "#1937F#4P#40WYo también...\\x02\\x03#1946FSi es posible, yo también quiero\\x01seguir el mismo camino que tú, hermana.\\x02",
     "m5415.bin:29818": "\\x07\\x0c#1475F#6P#30WFufu... no hay remedio.\\x02\\x03#1477F...Entonces...\\x02\\x03#1476FEntonces no digan que el lugar donde yo estaba\\x01es algo pequeño.\\x02\\x03Quiero que apunten a ese lugar\\x01con el que soñé y al que no pude llegar.\\x02\\x03#1475FPorque creo que ustedes...\\x01seguro podrán lograrlo.\\x07\\x00\\x02",
     "m5415.bin:30062": "#1952F#4P#40WHermana...\\x02",
-    "m5415.bin:30089": "#1068F#12P#40WHa, ha...\\x01Pides con toda naturalidad algo\\x01que suena dificilísimo...\\x02\\x03#1840FPero... entendido.\\x02\\x03Ya que lo dices así,\\x01me esforzaré hasta lograrlo.\\x02"
+    "m5415.bin:30089": "#1068F#12P#40WHa, ha...\\x01Pides con toda naturalidad algo\\x01que suena dificilísimo...\\x02\\x03#1840FPero... entendido.\\x02\\x03Ya que lo dices así,\\x01me esforzaré hasta lograrlo.\\x02",
+    "m5415.bin:30236": "#1937F#4P#40W...Sí, prometido.\\x02",
+    "m5415.bin:30271": "\\x07\\x0c#1471F#6P#30WFufu... pero háganlo siempre\\x01a su propio ritmo.\\x02\\x03#1475F──Y bien.\\x01si los hago esperar demasiado,\\x01sería descortés con los demás.\\x02\\x03#1470FKevin, Ries.\\x01...cuando quieran.\\x07\\x00\\x02",
+    "m5415.bin:30452": "#1844F#12P#40W...Sí...\\x02",
+    "m5415.bin:30488": "#1935F#4P#40W...Sí.\\x02",
+    "m5415.bin:30720": "#1950F#6P#40W...Snif...\\x02",
+    "m5415.bin:30755": "#1067F#12P#40WEstá bien...\\x01Estoy contigo...\\x02\\x03#1840FDespacio...\\x01Así... despacio.\\x02",
+    "m5415.bin:30897": "\\x07\\x0c#1475F#6P#40WFufu...\\x02\\x03Que la diosa guíe sus pasos\\x01a ustedes dos...\\x02",
+    "m5415.bin:31023": "\\x07\\x0c#1471F#6P#40WKevin...\\x01Cuida bien de Ries.\\x07\\x00\\x02",
+    "m5415.bin:31083": "#1840F#12P#40W...Sí, déjamela a mí.\\x02\\x03#1075FHasta ahora... muchas gracias de verdad.\\x02",
+    "m5415.bin:31163": "#1955F#6P#40WOye, hermana...\\x01Yo... yo...\\x02",
+    "m5415.bin:31215": "\\x07\\x0c#1476F#6P#40WFufu... Ries, cuida también\\x01de Kevin.\\x02\\x03#1475FUstedes dos...\\x01sean siempre felices y vivan en armonía.\\x07\\x00\\x02",
+    "m5415.bin:31328": "#1950F#6P#40W...Oye, hermana...\\x02\\x03#1952F...Sí...!\\x01Estoy bien... ¡así que...!\\x02",
+    "m5415.bin:31414": "#1848F#12P#40WAdiós...\\x01...hermana Rufina...\\x02",
+    "m5415.bin:32893": "#1949F#5P#40W#15A...Ah...\\x02",
+    "m5415.bin:33209": "#1956F#12P#60W...Uuuh...\\x02",
+    "m5415.bin:33322": "#1957F#12P#60W...Ahh...\\x02",
+    "m5415.bin:33380": "#1067F#6P#40W...Ries... Está bien.\\x02",
+    "m5415.bin:33471": "#1848F#6P#40WAlgún día...\\x01nosotros también podremos llegar.\\x02\\x03Al lugar con el que soñó nuestra hermana...\\x01y al que intentó llegar...\\x02",
+    "m5415.bin:33594": "#1075F#6P#40WQuizá... nuestra hermana solo se adelantó\\x01y se fue primero hacia allí...\\x02\\x03...Por eso, seguro...\\x02\\x03#1840FSeguro que nos volveremos... a encontrar.\\x02",
+    "m5415.bin:33727": "#1956F#12P#60WUuuh... Ahhh...\\x02",
+    "m5415.bin:33834": "#1957F#4S#25A#12P¡Waaaaaaah...!\\x05\\x02"
   }
 }
