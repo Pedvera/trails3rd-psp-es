@@ -1,6 +1,6 @@
 {
   "file": "t2300.bin",
-  "scope": "Polly's riddle and the village bazaar (partial draft 150/167; continues at t2300.bin:9808; 12 dialogue lines and 5 empty lines pending)",
+  "scope": "Polly's riddle and the village bazaar (dialogue complete 162/167; 5 empty lines pending; last line t2300.bin:11080)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 50 eligible lines through t2300.bin:3042. Control codes preserved verbatim; page/line breaks preserved. Ruby, chest placeholders and empty lines left untranslated.",
   "strings": {
@@ -153,6 +153,18 @@
     "t2300.bin:9500": "#1719F#4P(¿Y si de verdad hay una piedra\\x01  de la felicidad en la cordillera Cronne...?)\\x02\\x03#1711F(Entonces...\\x01  todo cuadra, ¿no...?)\\x02",
     "t2300.bin:9635": "#1733F#3P...Mary,\\x01otra vez no estás escuchando...\\x02",
     "t2300.bin:9691": "#1719F#4P........................\\x02\\x03V-vamos a ir a echar un vistazo,\\x01solo un poquito...\\x02",
-    "t2300.bin:9773": "#1718F#4PO-oye, Polly...\\x02"
+    "t2300.bin:9773": "#1718F#4PO-oye, Polly...\\x02",
+    "t2300.bin:9808": "#1731F#3P...Mary, hace un rato\\x01pasaron Cram\\x01y Daniel.\\x02",
+    "t2300.bin:9933": "#1714F#3S#4P...¿¡Eh!?#2S\\x02",
+    "t2300.bin:9983": "#1730F#3PDijeron que iban al camino de montaña Cronne,\\x01a comprar cosas...\\x02\\x03Dijeron que estaban listos para partir.\\x02",
+    "t2300.bin:10089": "#1714F#4P¿Eso es verdad?\\x01No me di cuenta en absoluto...\\x02",
+    "t2300.bin:10141": "#1731F#3PÚltimamente estás\\x01muy distraída, Mary.\\x02",
+    "t2300.bin:10195": "#1715F#4P¡C-Cram!\\x02\\x03¡Siempre nos dicen que no vayamos\\x01más allá de la aldea Manoria!\\x02",
+    "t2300.bin:10293": "#1733F#3PMary también estaba pensando\\x01en ir al camino Cronne.\\x02",
+    "t2300.bin:10357": "#1900F#4P¡G-gulp...!\\x02\\x03#1903FEs para buscar un regalo\\x01de cumpleaños para la profesora...\\x01¡Si es solo un ratito, está bien!\\x02\\x03A-además, tengo que ir a traer\\x01de vuelta a esos dos.\\x01Y de paso... ¿eh?\\x02",
+    "t2300.bin:10544": "#1731F#3P........................\\x02\\x03#1730F¿Es un secreto para la profesora?\\x02",
+    "t2300.bin:10609": "#1710F#4PSí, es un secreto absoluto.\\x01¡Es su cumpleaños!\\x02",
+    "t2300.bin:10699": "#1718F#12P...¡Vamos!\\x01¡Polly, no te separes de mí!\\x02",
+    "t2300.bin:11080": "\u0007\u0005　　　●¡Tercera feria de la aldea Manoria en marcha!●\\x01#10YTambién este año llegó la temporada de la feria de la aldea Manoria.\\x01Se celebra desde hoy durante tres días en el molino de viento.\\x01Aquellos objetos que ya no necesiten en casa y sigan siendo útiles,\\x01¡anímense a ponerlos a la venta!\\x01Quizá encuentren alguna ganga inesperada.\\x01¡Participen todos con entusiasmo!\\x01#-10Y\\x01　　　　　　　　　　Comité Organizador de la Feria de Manoria\\x02"
   }
 }
