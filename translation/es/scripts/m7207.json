@@ -1,0 +1,28 @@
+{
+  "file": "m7207.bin",
+  "scope": "Phantasma: ambush on the way to the next region (partial draft 20/118; continues at m7207.bin:2910; 94 dialogue lines, 1 chest placeholder, 2 ruby and 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 20 eligible lines through m7207.bin:2867; next untranslated dialogue line is m7207.bin:2910. Control codes preserved verbatim; page/line breaks preserved. Ruby, chest placeholders and empty lines left untranslated.",
+  "strings": {
+    "m7207.bin:777": "#1004F¡Ah...!\\x02",
+    "m7207.bin:1043": "#1006F#12PParece que aquello es\\x01la salida de esta capa estelar.\\x02\\x03Tampoco parece haber obstáculos,\\x01así que entremos un momento y...\\x02",
+    "m7207.bin:1147": "#1443F#6P...Espere.\\x02",
+    "m7207.bin:1222": "#1004F#12P¿Eh...?\\x01¿Qué pasa, Ries?\\x02",
+    "m7207.bin:1269": "#1445F#6PNo hay duda.\\x01Huele a inframundo...\\x02\\x03Está siendo cada vez más fuerte...\\x02",
+    "m7207.bin:1345": "#1020F#12P¡¿Q-qué...?!\\x02",
+    "m7207.bin:1511": "#1002F#12P...Si viene, ¿será\\x01del círculo mágico, después de todo?\\x02",
+    "m7207.bin:1566": "#1441F#6PNo, esto es...\\x02",
+    "m7207.bin:1625": "#1449F#6P——¡Arriba!\\x02",
+    "m7207.bin:2434": "#1020F#5P¡Q-qué...!\\x02",
+    "m7207.bin:2479": "#077F#5P¿Una araña...?\\x02",
+    "m7207.bin:2522": "#271F#5P¿Una araña...?\\x02",
+    "m7207.bin:2565": "#114F#5P¿Una araña...?\\x02",
+    "m7207.bin:2608": "#177F#5P¿Una araña...?\\x02",
+    "m7207.bin:2651": "#054F#5P¿Una araña...?\\x02",
+    "m7207.bin:2694": "#1524F#5P¡Una araña...!\\x02",
+    "m7207.bin:2736": "#1506F#5P¿Una araña...?\\x02",
+    "m7207.bin:2780": "#1550F#5P¿Una araña...?\\x02",
+    "m7207.bin:2824": "#065F#5P¡¿U-una araña...?!\\x02",
+    "m7207.bin:2867": "#216F#5P¡¿U-una araña...?!\\x02"
+  }
+}
