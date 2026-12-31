@@ -1,6 +1,6 @@
 {
   "file": "t2500.bin",
-  "scope": "Star Door / episode: daily life at the Royal Academy (partial draft 359/390; continues at t2500.bin:37329; 10 dialogue lines, 1 chest, 2 ruby, 18 empty lines pending)",
+  "scope": "Star Door / episode: daily life at the Royal Academy (dialogue complete; 1 chest, 2 ruby, 18 empty lines pending)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 45 dialogue lines through 5752; lines from 5784 onward NOT yet translated. Control codes preserved verbatim; page/line breaks preserved. Chest placeholder, ruby and empty lines left untranslated.",
   "strings": {
@@ -362,6 +362,16 @@
     "t2500.bin:36936": "#047F...Lechter se esconde a propósito\\x01para que lo encontremos,\\x01¿verdad?\\x02\\x03#042FSeguro que está escondido\\x01en la academia.\\x02",
     "t2500.bin:37048": "#047FLechter...\\x01no ha salido de la academia.\\x02\\x03#049FAunque a veces parece que va\\x01a Ruan a divertirse...\\x02",
     "t2500.bin:37188": "#047FUf, de verdad es muy caprichoso.\\x02",
-    "t2500.bin:37247": "#040FCreo que no salió de la academia.\\x02\\x03Sigamos buscando dentro.\\x02"
+    "t2500.bin:37247": "#040FCreo que no salió de la academia.\\x02\\x03Sigamos buscando dentro.\\x02",
+    "t2500.bin:37329": "#047FCreo que no ha salido\\x01de la academia.\\x02\\x03#040FEn ese caso, seguro que Sieg\\x01ya lo habría encontrado.\\x02",
+    "t2500.bin:37435": "#733FEs impresionante.\\x01La vista de un halcón...\\x02",
+    "t2500.bin:37489": "#640FPara salir de la academia,\\x01nosotras también necesitamos permiso.\\x02\\x03Por ahora busquemos dentro.\\x02",
+    "t2500.bin:37597": "#047F...No tengo asuntos fuera.\\x02",
+    "t2500.bin:37637": "#047FParece que ningún estudiante\\x01ha salido de la academia.\\x02\\x03#040FNo hace falta salir.\\x02",
+    "t2500.bin:37772": "\\x07\\x05Todavía está bastante caliente............\\x02",
+    "t2500.bin:37837": "\\x07\\x05Todavía está bastante caliente............\\x02",
+    "t2500.bin:37889": "#647FTodavía debe de estar cerca.\\x02\\x03#649FJe, lo tenemos acorralado...\\x02",
+    "t2500.bin:37955": "#735FYa llegó la hora de pagar las cuentas.\\x02\\x03#732FPrepárate.\\x01...¡Lechter!\\x02",
+    "t2500.bin:38032": "#045FA-ja, ja...\\x02"
   }
 }

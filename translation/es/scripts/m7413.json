@@ -1,0 +1,10 @@
+{
+  "file": "m7413.bin",
+  "scope": "Phantasma: rest door and mysterious force (draft; 1 menu, 9 chest, 8 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m7413.bin:2222": "\\x07\\x05La puerta ya está cerrada.\\x02",
+    "m7413.bin:2315": "\\x07\\x05Una fuerza misteriosa mana de su interior.\\x02"
+  }
+}

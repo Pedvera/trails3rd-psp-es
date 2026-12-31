@@ -1,0 +1,10 @@
+{
+  "file": "m7499.bin",
+  "scope": "Phantasma: the color of the Stigma (draft; complete script, no pending lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m7499.bin:2116": "#1079F#5PAh...\\x02",
+    "m7499.bin:2137": "#1952F#5PEl color del «Estigma»...\\x02"
+  }
+}

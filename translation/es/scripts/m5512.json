@@ -1,0 +1,10 @@
+{
+  "file": "m5512.bin",
+  "scope": "Phantasma: the Sainte-Croix forest panel (draft; 12 chest, 13 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5512.bin:1941": "\\x07\\x05【Bosque de Sainte-Croix】\\x02",
+    "m5512.bin:1969": "\\x07\\x05Recomendado para entrenamiento de rangers\\x01y supervivencia, entre otros.\\x02"
+  }
+}

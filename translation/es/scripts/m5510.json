@@ -1,0 +1,10 @@
+{
+  "file": "m5510.bin",
+  "scope": "Phantasma: the card slot and the open gate (draft; 9 chest, 9 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5510.bin:3900": "\\x07\\x05Hay una ranura para tarjeta.\\x01Parece que hace falta una tarjeta de autenticación.\\x02",
+    "m5510.bin:4009": "\\x07\\x05La compuerta ya está abierta.\\x02"
+  }
+}

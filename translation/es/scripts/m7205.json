@@ -1,0 +1,10 @@
+{
+  "file": "m7205.bin",
+  "scope": "Phantasma: money and sepith rewards (draft; 11 chest, 9 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m7205.bin:1907": "\\x07\\x023000 miras\\x07\\x00 obtenidas.\\x02",
+    "m7205.bin:2093": "\\x07\\x02#56Isepith de tierra × 200\\x01\\x07\\x02#57Isepith de agua × 200\\x01\\x07\\x02#58Isepith de fuego × 200\\x01\\x07\\x02#59Isepith de viento × 200\\x01\\x07\\x02#62Isepith de tiempo × 200\\x01\\x07\\x02#60Isepith de espacio × 200\\x01\\x07\\x02#61Isepith de espejismo × 200\\x01\\x07\\x00 obtenidos.\\x02"
+  }
+}

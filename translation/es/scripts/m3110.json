@@ -1,0 +1,9 @@
+{
+  "file": "m3110.bin",
+  "scope": "Phantasma: the shrine of the repentant swordsman (draft; 2 menu/UI, 12 chest, 14 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m3110.bin:2649": "\\x07\\x05#40WTú, espadachín patriota arrepentido,\\x01  tráelo ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá.\\x07\\x00\\x02"
+  }
+}
