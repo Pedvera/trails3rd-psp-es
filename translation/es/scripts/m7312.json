@@ -1,0 +1,11 @@
+{
+  "file": "m7312.bin",
+  "scope": "Phantasma: monster, spring and rewards (draft; 2 menu/UI, 3 chest, 6 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m7312.bin:757": "\\x07\\x05Ronda un monstruo peligroso.\\x02",
+    "m7312.bin:1237": "\\x07\\x05¡Monstruo derrotado!\\x02",
+    "m7312.bin:1560": "\\x07\\x05Brota una fuente misteriosa.\\x02"
+  }
+}

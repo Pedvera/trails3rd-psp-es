@@ -1,0 +1,11 @@
+{
+  "file": "u4132.bin",
+  "scope": "Phantasma: money rewards (draft; 6 chest, 3 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u4132.bin:821": "\\x07\\x02500 miras\\x07\\x00 obtenidas.\\x02",
+    "u4132.bin:980": "\\x07\\x02500 miras\\x07\\x00 obtenidas.\\x02",
+    "u4132.bin:1139": "\\x07\\x02500 miras\\x07\\x00 obtenidas.\\x02"
+  }
+}

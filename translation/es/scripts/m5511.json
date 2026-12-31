@@ -1,0 +1,12 @@
+{
+  "file": "m5511.bin",
+  "scope": "Phantasma: gates and orbal power (draft; 9 chest, 9 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5511.bin:2593": "\\x07\\x05La energía orbment ya está conectada.\\x02",
+    "m5511.bin:2658": "\\x07\\x05No se abre porque la energía orbment no está conectada.\\x02",
+    "m5511.bin:2937": "\\x07\\x05La energía orbment ya está conectada.\\x02",
+    "m5511.bin:3002": "\\x07\\x05No se abre porque la energía orbment no está conectada.\\x02"
+  }
+}

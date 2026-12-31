@@ -1,0 +1,9 @@
+{
+  "file": "u2511.bin",
+  "scope": "Phantasma: money reward (draft; 4 chest, 3 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u2511.bin:1290": "\\x07\\x021000 miras\\x07\\x00 obtenidas.\\x02"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "file": "u4169.bin",
+  "scope": "Phantasma: the fishing-girl shrine (draft; 2 menu/UI, 2 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u4169.bin:617": "\\x07\\x05#40WTú, la muchacha que adora pescar,\\x01  tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02"
+  }
+}

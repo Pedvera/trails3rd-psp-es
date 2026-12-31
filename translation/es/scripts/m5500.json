@@ -1,0 +1,11 @@
+{
+  "file": "m5500.bin",
+  "scope": "Phantasma: levers (draft; 4 menu/UI, 6 chest, 9 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5500.bin:1309": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02",
+    "m5500.bin:1605": "\\x07\\x05No ocurrió nada.\\x02",
+    "m5500.bin:1981": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02"
+  }
+}

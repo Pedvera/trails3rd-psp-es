@@ -247,7 +247,30 @@ Actualizado: 2026-12-30
   - `u4151.json`: 2/3 (1 vacía).
   - `u4152.json`: 1/1 (completo).
   - `u4156.json`: 2/3 (1 vacía).
-  - Total: **8761 cadenas** traducidas JP→ES neutro (218 scripts).
+  - `m3200.json`: 1/16 (9 chest, 6 empty lines).
+  - `m3202.json`: 1/45 (1 menu, 21 chest, 22 empty lines).
+  - `m5403.json`: 2/76 (38 chest, 36 empty lines).
+  - `m5500.json`: 3/22 (4 menu/UI, 6 chest, 9 empty lines).
+  - `m5511.json`: 4/22 (9 chest, 9 empty lines).
+  - `m7003.json`: 1/8 (4 chest, 3 empty lines).
+  - `m7004.json`: 1/8 (4 chest, 3 empty lines).
+  - `m7201.json`: 1/18 (4 menu/UI, 7 chest, 6 empty lines).
+  - `m7203.json`: 2/41 (5 menu/UI, 16 chest, 17 empty lines).
+  - `m7312.json`: 3/14 (2 menu/UI, 3 chest, 6 empty lines).
+  - `m7313.json`: 3/14 (2 menu/UI, 2 chest, 6 empty lines).
+  - `m7422.json`: 2/12 (1 menu, 4 chest, 5 empty lines).
+  - `u2511.json`: 1/8 (4 chest, 3 empty lines).
+  - `u4111.json`: 2/4 (2 chest lines).
+  - `u4130.json`: 4/30 (12 chest, 14 empty lines).
+  - `u4131.json`: 2/24 (2 menu/UI, 9 chest, 11 empty lines).
+  - `u4132.json`: 3/12 (6 chest, 3 empty lines).
+  - `u4133.json`: 3/12 (6 chest, 3 empty lines).
+  - `u4134.json`: 2/24 (2 menu/UI, 9 chest, 11 empty lines).
+  - `u4137.json`: 4/18 (6 chest, 8 empty lines).
+  - `u4142.json`: 4/18 (6 chest, 8 empty lines).
+  - `u4161.json`: 2/4 (2 chest lines).
+  - `u4169.json`: 1/5 (2 menu/UI, 2 empty lines).
+  - Total: **8813 cadenas** traducidas JP→ES neutro (240 scripts).
   - **Sesión silenciosa 2026-12-27/28**: archivos nuevos `e0110`, `e0710`, `e0810`, `e0900`, `m3201` y ampliación de `e0710`; continuación 2026-12-28: `m3101` (58 cadenas), `m3112` (47), `m3100` (23), `m3102` (33), `m4110` (55), `m4112` (71), `m5505` (67), `m7005` (56), `m7107` (72), `m7100` (83), `m7200` (62), `m7400` (57), `m7407` (49), `m5615` (43), `m5503` (50), `t1101` (65), `p7012` (58), `m7202` (43), `t2402` (52), `t4404` (72), `t4145` (54), `t4152` (73), `t4221` (46), `t4122` (59), `t4130` (58), `t4131` (57), `t4104` (47), `t4110` (46), `t4143` (46), `t4135` (53), `t4111` (38), `t1500` (43), `t3201` (48), `t3200` (49), `t3100` (57), `t3119` (59), `t3133` (56), `t2600` (58), `t2800` (41), `t2400` (40), `t2330` (40), `t4132` (25), `t4120` (34), `t4138` (21), `t4151` (17), `t2812` (78), `t4105` (85), `t4142` (77), `t3130` (42), `u2610` (61), `t3116` (37), `t3115` (36), `t3111` (35), `m7106` (37), `m7105` (38), `u7002` (50), `c1600` (57), `c1400` (50), `c3101` (79), `u7003` (57), `u4204` (48), `u2501` (76), `c4203` (45), `c4201` (50), `c3110` (34), `m7300` (39), `c1602` (38), `r2201` (40), `r2202` (35), `c0302` (40), `m7002` (40) y `m5513` (36). Todos los borradores quedan pendientes de revisión humana.
   - **Sesión silenciosa 2026-12-29 (extendida hasta 06:00 -03) — cierre final (05:43 -03)**: 84 scripts y 4.843 cadenas en borrador JP→ES neutro, todos validados con `tools/check_es_batch.py` (0 problemas de códigos de control). Pendientes para revisión humana: ruby, cofres, cadenas vacías y elementos de UI/gráficos fuera de alcance.
   - **Sesión silenciosa 2026-12-29 (continuación hasta 00:00 -03) — tanda 18:20 -03**: nuevo `c1601.json` (39 cadenas; 21 cofres y 21 vacías pendientes); total 85 scripts y 4.882 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
@@ -319,6 +342,7 @@ Actualizado: 2026-12-30
   - **Sesión silenciosa 2026-12-30 — tanda 22:55 -03**: ampliado `t2500.json` (+45 cadenas, 359/390; continuar desde `t2500.bin:37329`); total 185 scripts y 8.688 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
   - **Sesión silenciosa 2026-12-30 — tanda 23:05 -03**: completado el diálogo de `t2500.json` (+10 cadenas; 369/390) y nuevos `m3110`, `m3205`, `m3206`, `m5510`, `m5512`, `m7205`, `m7409`, `m7413`, `m7418`, `m7499`, `p0311`, `u2600` y `u4280` (24 cadenas en total; `m7499` completo); total 198 scripts y 8.722 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
   - **Sesión silenciosa 2026-12-30 — tanda 23:15 -03**: nuevos 20 scripts breves (`m3103`, `m5613`, `m7204`, `m7308`, `m7401`, `m7403`, `m7405`, `p9001`, `p9002`, `t0310`, `t2601`, `t2810`, `t4106`, `u4101`, `u4102`, `u4106`, `u4123`, `u4151`, `u4152`, `u4156`) con 39 cadenas en total; varios quedaron completos y el resto mantiene pendientes de menús/UI, vacías o carteles; total 218 scripts y 8.761 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
+  - **Sesión silenciosa 2026-12-30 — tanda 23:25 -03**: nuevos 22 scripts breves (`m3200`, `m3202`, `m5403`, `m5500`, `m5511`, `m7003`, `m7004`, `m7201`, `m7203`, `m7312`, `m7313`, `m7422`, `u2511`, `u4111`, `u4130`, `u4131`, `u4132`, `u4133`, `u4134`, `u4137`, `u4142`, `u4161` y `u4169`) con 52 cadenas en total; total 240 scripts y 8.813 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
   - **ISO de prueba generada (2026-12-29 05:43 -03)**: `python work\build_revision_iso.py` reconstruyó `work\prueba_revision.iso` con los 84 JSON de `translation/es/scripts`, la fuente española inyectada en `start.dat`/`sfont.itp` y verificación de lectura (`verified start.dat in ISO; sfont len 10170`). Tamaño: **1.666.207.744 bytes** (~1,66 GB, >1 GB). Se amplió el mapa de plegado local de `work\build_revision_iso.py` para símbolos decorativos (`♪`, `■`, `【】`, `○`, etc.) usados en los diálogos. La ISO es local y **no se commitea** (`work/` está ignorado por Git); no se tocó la ISO original.
 - **Fuente y atlas (verificado en PPSSPP)**:
   - `data_3rd/start.dat` es un paquete precargado con 144 entradas; el juego carga desde ahí `sfont.itp` (crudo) y `pspfont.dat` (comprimido con FALCOM3; descomprime idéntico a `system/pspfont.dat`). Editar solo `system/sfont.itp` no surte efecto.

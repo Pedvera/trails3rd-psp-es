@@ -1,0 +1,12 @@
+{
+  "file": "u4130.bin",
+  "scope": "Phantasma: cafeteria «Baral» menu signs (draft; 12 chest, 14 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u4130.bin:1794": "\\x07\\x05¡El plato estrella de la cafetería «Baral»!\\x01«Curry de arroz maduro»  900 miras\\x02",
+    "u4130.bin:1869": "\\x07\\x05Pruebe nuestro curry picante\\x01preparado con especias secretas.\\x02",
+    "u4130.bin:1977": "\\x07\\x05～  Menú  ～\\x01Pastel casero de mentira  400 miras\\x01Sándwich triple de tomate  1400 miras\\x02",
+    "u4130.bin:2059": "\\x07\\x05～  Recomendación de la casa  ～\\x01Sopa marina caliente  1200 miras\\x02"
+  }
+}
