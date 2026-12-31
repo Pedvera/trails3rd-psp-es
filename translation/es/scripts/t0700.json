@@ -1,6 +1,6 @@
 {
   "file": "t0700.bin",
-  "scope": "Farewell at the Rolent bracer guild (partial draft 138/164; continues at t0700.bin:20766; 23 dialogue lines, 1 chest placeholder and 2 empty lines pending)",
+  "scope": "Farewell at the Rolent bracer guild (dialogue complete 161/164; 1 chest placeholder and 2 empty lines pending; last line t0700.bin:23217)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 38 eligible lines through t0700.bin:7205; next untranslated dialogue line is t0700.bin:7224. Control codes preserved verbatim; page/line breaks preserved. Ruby, chest placeholders and empty lines left untranslated.",
   "strings": {
@@ -141,6 +141,29 @@
     "t0700.bin:20587": "#1040F#2P¿Eh...?\\x02",
     "t0700.bin:20610": "#1000F#2PJe, je...\\x01Gracias por el consejo.\\x02",
     "t0700.bin:20652": "#600F#6PBueno, ustedes dos.\\x02",
-    "t0700.bin:20686": "#6PNunca se pierdan\\x01a sí mismos, pase lo que pase.\\x02"
+    "t0700.bin:20686": "#6PNunca se pierdan\\x01a sí mismos, pase lo que pase.\\x02",
+    "t0700.bin:20766": "#1040F#5PAlcalde, pastor...\\x02\\x03Gracias a ambos\\x01por todo hasta ahora.\\x02",
+    "t0700.bin:20850": "#1000F#2PSí...\\x01Cuídense mucho siempre.\\x02",
+    "t0700.bin:20918": "Voz de mujer",
+    "t0700.bin:20928": "\u0007\u0005La aeronave regular con destino a Bose,\\x01el 《Cecilia》, despegará en breve.\\x02\u0003Los pasajeros, dense prisa.\\x07\\x00\\x02",
+    "t0700.bin:21031": "#1000F#2PAh...\\x02",
+    "t0700.bin:21064": "#80F#5PMmm, ya casi es la hora.\\x02",
+    "t0700.bin:21142": "#1040F#6PEntonces, papá...\\x02",
+    "t0700.bin:21175": "#80F#5PSí, vayan.\\x02",
+    "t0700.bin:21212": "#1000F#4P...Sí, entonces...\\x02",
+    "t0700.bin:22557": "#1000F#5P¡Bueno, hasta luego, todos!\\x02",
+    "t0700.bin:22594": "#740FSí, vayan y esfuércense.\\x02",
+    "t0700.bin:22631": "#020FCuídense mucho.\\x02",
+    "t0700.bin:22656": "#1040F#5PSí, lo haremos.\\x02",
+    "t0700.bin:22691": "#1000F#5PTú también, Schera...\\x02\\x03No bebas demasiado, ¿eh?\\x02",
+    "t0700.bin:22750": "#020FFufu, si te preocupa,\\x01la próxima acompáñame.\\x02",
+    "t0700.bin:22800": "¡Mucha suerte, ustedes dos!\\x01¡Los apoyo!\\x02",
+    "t0700.bin:22847": "¡Estelle!\\x02\\x03La próxima vez que nos veamos,\\x01¡yo también seré bracer!\\x02",
+    "t0700.bin:22912": "#5PSi sales en el 《Periódico Imperial》,\\x01avísame sin falta, ¿eh?\\x02\\x03Porque Cruse\\x01le echará un vistazo㈱\\x02",
+    "t0700.bin:23003": "#1040F#5PJa, ja, entendido.\\x02",
+    "t0700.bin:23036": "#1000F#5P¡Y ustedes cuídense mucho!\\x02",
+    "t0700.bin:23069": "#80FEstelle, Joshua...\\x02\\x03...Vuelvan sin falta.\\x02\\x03Porque este es\\x01su hogar.\\x02",
+    "t0700.bin:23166": "#1040F#5PSí, papá...\\x02\\x03Volveremos sin falta.\\x02",
+    "t0700.bin:23217": "#1000F#5PJe, je...\\x02\\x03Sí, los dos juntos.\\x02"
   }
 }
