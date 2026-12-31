@@ -1,0 +1,22 @@
+{
+  "file": "c1500.bin",
+  "scope": "Searching for Polly (partial draft 14/123; continues at c1500.bin:3492; 99 dialogue lines, 5 system/UI notes and 5 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 14 eligible lines through c1500.bin:3371; next untranslated dialogue line is c1500.bin:3492. Control codes preserved verbatim; page/line breaks preserved. Empty lines left untranslated.",
+  "strings": {
+    "c1500.bin:1668": "Brrr,\\x01¡den prisa, por favor...!\\x02",
+    "c1500.bin:1719": "P-por favor, dense prisa...\\x02",
+    "c1500.bin:1967": "#1717F#3S#15A#6P¡Polly...!#2S\\x02",
+    "c1500.bin:2027": "#1717F#3S#15A#6P¡Polly, te digo!#2S\\x02",
+    "c1500.bin:2098": "#1716F#6PDe verdad,\\x01¿adónde se habrá metido...?\\x02",
+    "c1500.bin:2291": "#1714F#6P¿Dónde estoy...?\\x02\\x03#1713F(N-nunca había llegado\\x01  tan lejos...)\\x02",
+    "c1500.bin:2410": "#1713F#6P...¿Será que yo también\\x01me he perdido...?\\x02\\x03........................\\x02\\x03#1901FTengo que recomponerme.\\x01No puedo seguir así.\\x02\\x03¡Tengo que cuidar\\x01de todos...!\\x02",
+    "c1500.bin:2591": "#1713F#6P...Tengo que buscar a Polly.\\x02",
+    "c1500.bin:2754": "#1713F#6PCreí esa historia de la piedra de la felicidad,\\x01y llevé a Polly\\x01muy lejos...\\x02",
+    "c1500.bin:2849": "#1713F#6P...Todo es culpa mía.\\x02",
+    "c1500.bin:2897": "#1901F#6P...¡Todo es culpa mía...!\\x02",
+    "c1500.bin:2996": "#1901F#60W#6P...Ugh...\\x02",
+    "c1500.bin:3216": "#1716F#6PUf...\\x02",
+    "c1500.bin:3371": "#1713F#6P...Tengo que buscar a Polly.\\x02\\x03#1712F¿Y si un monstruo\\x01la ataca...?\\x02"
+  }
+}
