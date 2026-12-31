@@ -1,8 +1,8 @@
 {
   "file": "m4303.bin",
-  "scope": "Phantasma: encounter with the King of Shadows (partial draft 113/136; continues at m4303.bin:20782; 14 dialogue lines, 1 fullwidth menu choice at 16675, 1 chest placeholder, 5 ruby and 2 empty lines pending)",
+  "scope": "Phantasma: encounter with the King of Shadows (dialogue complete 127/136; 1 fullwidth menu choice at m4303.bin:16675, 1 chest placeholder, 5 ruby and 2 empty lines pending)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 14 eligible lines through m4303.bin:3184; next untranslated dialogue line is m4303.bin:3343. Control codes preserved verbatim; page/line breaks preserved. Ruby, chest placeholders and empty lines left untranslated.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through m4303.bin:21720. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, ruby, chest placeholders and empty lines left untranslated.",
   "strings": {
     "m4303.bin:1133": "#1443F#6P...Kevin...\\x02",
     "m4303.bin:1164": "#1063F#6PAh...\\x01Otra vez ese olor...\\x02",
@@ -116,6 +116,20 @@
     "m4303.bin:20290": "#1065F#6P——Sobre ese asunto,\\x01la Iglesia sigue investigando.\\x02\\x03#1060FPero en lo que respecta a este caso,\\x01creo que Weissmann no tiene relación.\\x02\\x03Si estuviera involucrado,\\x01seguro que nos provocaría abiertamente.\\x02",
     "m4303.bin:20495": "#1065F#6P——Sobre ese asunto,\\x01la Iglesia sigue investigando.\\x02\\x03#1060FPero en lo que respecta a este caso,\\x01creo que Weissmann no tiene relación.\\x02\\x03Si estuviera involucrado,\\x01seguro que nos provocaría abiertamente.\\x02",
     "m4303.bin:20689": "#1500F#12P...Es cierto.\\x02",
-    "m4303.bin:20734": "#060F#12PT-tienes razón...\\x02"
+    "m4303.bin:20734": "#060F#12PT-tienes razón...\\x02",
+    "m4303.bin:20782": "#210F#12PMmm, es cierto.\\x02",
+    "m4303.bin:20830": "#1160F#12PCierto...\\x02",
+    "m4303.bin:20873": "#170F#12PHmm... es cierto.\\x02",
+    "m4303.bin:20918": "#277F#12PNo tendría sentido aparecer\\x01con una máscara a propósito.\\x02",
+    "m4303.bin:20993": "#170F#12PNo tendría sentido aparecer　\\x01con una máscara a propósito...\\x02",
+    "m4303.bin:21072": "#1382F#12PNo parece que tenga sentido\\x01aparecer con una máscara.\\x02",
+    "m4303.bin:21154": "#210F#12PNo creo que apareciera\\x01con una máscara a propósito.\\x02",
+    "m4303.bin:21231": "#560F#12PNo aparecería con una máscara\\x01a propósito, ¿verdad?\\x02",
+    "m4303.bin:21303": "#1443F#12P........................\\x02",
+    "m4303.bin:21379": "#1075F#6PBueno, incluyendo eso,\\x01todavía parecen quedar muchos misterios.\\x02\\x03#1060FYo que ustedes, si van a avanzar,\\x01tendría cuidado también con cómo actúen los enemigos.\\x02",
+    "m4303.bin:21524": "#1078F#6P¿Q-qué, Ries?\\x02",
+    "m4303.bin:21554": "#1075F#6PBueno, incluyendo eso,\\x01parece que aún quedan muchos misterios.\\x02\\x03#1060FYo que ustedes, si van a avanzar,\\x01tendría cuidado también con cómo actúen los enemigos.\\x02",
+    "m4303.bin:21693": "#1078F#6P¿Q-qué, Ries?\\x02",
+    "m4303.bin:21720": "#1446F#12P...Sí, es cierto.\\x02"
   }
 }
