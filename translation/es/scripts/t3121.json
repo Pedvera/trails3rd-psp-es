@@ -1,0 +1,23 @@
+{
+  "file": "t3121.bin",
+  "scope": "Story episode: Orbal Gear incident and family reunion (partial draft 15/332; continues at t3121.bin:6288; 301 dialogue lines, 1 chest placeholder, 10 ruby and 5 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 15 eligible lines through t3121.bin:6227; next untranslated dialogue line is t3121.bin:6288. Control codes preserved verbatim; page/line breaks preserved. Ruby, chest placeholders and empty lines left untranslated.",
+  "strings": {
+    "t3121.bin:2592": "#054FTita, ¿estás bien?\\x02\\x03¡Detuve el movimiento!\\x01¡Baja de ahí ahora mismo!\\x02",
+    "t3121.bin:2679": "Tita",
+    "t3121.bin:2688": "#065F#6PE-eh...\\x02\\x03El cinturón se quedó enganchado...\\x02",
+    "t3121.bin:2744": "#550FCh...\\x02",
+    "t3121.bin:3499": "#1833F#11PTita, qué alivio...\\x02",
+    "t3121.bin:4201": "#068F#40W........................!\\x02\\x03#064FAh, ¿eh...?\\x02",
+    "t3121.bin:4425": "#8A#5P#3S¡Tita...!#2S\\x02",
+    "t3121.bin:4739": "#8A#3S#5P¡Hah...!#2S\\x05\\x02",
+    "t3121.bin:5090": "#10A#3S#1P¡Hah...!#2S\\x05\\x02",
+    "t3121.bin:5509": "#1464FFiu, llegamos a tiempo...\\x02",
+    "t3121.bin:5754": "#1462F#11P¿Están todos bien?\\x02",
+    "t3121.bin:5792": "#1453F#5PSí, Tita y yo...\\x02\\x03Pero...\\x02",
+    "t3121.bin:5922": "#065F#11PAh...\\x02",
+    "t3121.bin:6024": "#566F#3S¡Agate!#2S\\x02",
+    "t3121.bin:6227": "#567F#6P...¡Señor Agate!\\x01#3S...¡¡Señor Agate!!#2S\\x02"
+  }
+}
