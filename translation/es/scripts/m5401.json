@@ -1,6 +1,6 @@
 {
   "file": "m5401.bin",
-  "scope": "Phantasma reunion and confrontation (partial draft 100/118; continues at m5401.bin:13282; 11 dialogue lines, 5 ruby and 2 empty lines pending)",
+  "scope": "Phantasma reunion and confrontation (dialogue complete 111/118; 5 ruby and 2 empty lines pending; last line m5401.bin:18719)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 50 eligible lines through m5401.bin:9352; next untranslated dialogue line is m5401.bin:9397. Control codes preserved verbatim; page/line breaks preserved. Ruby, chest placeholders and empty lines left untranslated.",
   "strings": {
@@ -103,6 +103,17 @@
     "m5401.bin:13074": "#212F#5PUn círculo mágico de teletransporte, ¿eh?\\x02",
     "m5401.bin:13127": "#1542F#5PUn círculo mágico de teletransporte...\\x02",
     "m5401.bin:13179": "#072F#5PUn círculo mágico de teletransporte...\\x02",
-    "m5401.bin:13230": "#1522F#5PUn círculo mágico de teletransporte...\\x02"
+    "m5401.bin:13230": "#1522F#5PUn círculo mágico de teletransporte...\\x02",
+    "m5401.bin:13282": "#1002F#5PUn círculo mágico de teletransporte...\\x02",
+    "m5401.bin:13610": "#1065F#6PBien...\\x01Por fin, la última batalla en este dominio.\\x02\\x03#1067FJoshua...\\x01¿Podemos seguir adelante así?\\x02",
+    "m5401.bin:13717": "#1505F#12P...No hay problema.\\x02\\x03#1500FPreparemos todo bien\\x01antes de entrar en el círculo mágico.\\x02",
+    "m5401.bin:16157": "#1079F#11P¿Q-qué es...?\\x02",
+    "m5401.bin:16187": "#1504F#11P¿¡El círculo mágico de teletransporte...?!\\x02",
+    "m5401.bin:16547": "#1502F#5PE-esto es...\\x02",
+    "m5401.bin:16576": "#1065F#5P...Aparece en un momento\\x01de lo más sugerente.\\x02\\x03#1067FNo, quizá...\\x02\\x03#1063FQuizá esta puerta ya estaba aquí\\x01desde el principio.\\x02",
+    "m5401.bin:16729": "#1505F#5PYa veo...\\x01Puede ser posible.\\x02",
+    "m5401.bin:18368": "\u0006\u0007\u0005¿Abrir la “Puerta”?\\x18\\x02",
+    "m5401.bin:18426": "【Sí】\\x01【No】\\x01",
+    "m5401.bin:18719": "\u0007\u0005#40W　　 Todo es uno, uno es todo...\\x01　　　Todo nace del uno,\\x01 y de nuevo retorna al uno...\\x01#500W \\x01#40WCuando liberes todas las 《Puertas》,\\x01　mi 《Puerta》 se abrirá...\\x07\\x00\\x02"
   }
 }
