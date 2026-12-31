@@ -1,0 +1,28 @@
+{
+  "file": "t1121.bin",
+  "scope": "Story episode: Anelace and the letter from her grandfather (partial draft 20/135; continues at t1121.bin:2823; 95 dialogue lines, 2 chest placeholders, 1 ruby and 17 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 20 eligible lines through t1121.bin:2679; next untranslated dialogue line is t1121.bin:2823. Control codes preserved verbatim; page/line breaks preserved. Ruby, chest placeholders and empty lines left untranslated.",
+  "strings": {
+    "t1121.bin:578": "\u0007\u0005Anelace Elfead, bracer de la filial de Bose,\\x01——\\x02\u0003Tras destacar en el incidente del 《Anillo Radiante》\\x01y ascender a rango D, ella se ha convertido\\x01en la esperanza de los jóvenes bracers.\\x02\u0003Pero un día, en medio de esa vida tan apacible,\\x01le llegó de pronto una carta...\\x02\u0003En una melancólica tarde del gremio,\\x01Anelace estaba sola, mirando fijamente\\x01aquel trozo de papel blanco.\\x02",
+    "t1121.bin:892": "#810F#5PMmm...\\x02\\x03Mmmmm...\\x02",
+    "t1121.bin:978": "#630F¿Qué pasa, Anelace?\\x01Estás haciendo ruidos raros.\\x02\\x03¿Otra vez te sentó mal el helado\\x01por comer demasiado?\\x02",
+    "t1121.bin:1107": "\u0007\u0000◆Anelace mira a Lugran. (Sacude la cabeza.)\\x02",
+    "t1121.bin:1174": "#810F¡¿W-wow!?\\x01¡Eso es un secreto!\\x02\\x03Es que mi abuelo\\x01me envió una carta...\\x02",
+    "t1121.bin:1322": "#630F#5POh...\\x02\\x03Si no recuerdo mal, tu abuelo\\x01era...\\x02",
+    "t1121.bin:1383": "#810FSí, es un maestro de esgrima\\x01muy famoso.\\x02\\x03Aunque ya está muy mayor,\\x01si nos enfrentamos,\\x01me trata como a una niña.\\x02",
+    "t1121.bin:1503": "#630F#5PTratar a una bracer en activo como a una niña,\\x01pues debe de ser todo un maestro.\\x02\\x03...Y bien, ¿qué dice tu abuelo?\\x02",
+    "t1121.bin:1596": "#810FE-eh, pues eso también\\x01me sorprendió...\\x02\\x03Dice:『Ve a ver a Cassius』,\\x01eso es lo que pone.\\x02",
+    "t1121.bin:1711": "#630F#5PCassius...?\\x02\\x03¿Te refieres al general Cassius?\\x02",
+    "t1121.bin:1769": "#810FS-sí...\\x02\\x03Parece que mi abuelo\\x01fue maestro de Cassius,\\x01o algo así...\\x02\\x03Dicen que hace diez años,\\x01cuando Cassius abandonó la espada,\\x01fue a saludarlo.\\x02",
+    "t1121.bin:1932": "#630F#5PHace diez años,\\x01justo la 《Guerra de los Cien Días》...\\x02\\x03Es cuando Cassius se retiró\\x01y se hizo bracer.\\x02",
+    "t1121.bin:2034": "#810FParece que le dio mucha pena\\x01que Cassius dejara la espada...\\x02\\x03Y aprovechando que volvió al ejército,\\x01quiere confirmar sus sentimientos\\x01una vez más.\\x02",
+    "t1121.bin:2180": "#630F#5PMmm, ya veo.\\x02\\x03En verdad, las conexiones inesperadas\\x01aparecen en los lugares más insospechados.\\x02",
+    "t1121.bin:2269": "#810FS-sí, es increíble...\\x02\\x03Eh, pues por eso,\\x01señor Lugran.\\x02\\x03Quería pedirle\\x01un favor...\\x02",
+    "t1121.bin:2376": "#630F#5PMmm, quieres vacaciones, ¿verdad?\\x02\\x03Si es por eso,\\x01puedes tomarlas cuando quieras.\\x02",
+    "t1121.bin:2475": "#810F¡Wao, ¿de verdad?!\\x02",
+    "t1121.bin:2508": "#630F#5PSiempre y cuando...\\x02\\x03te encargues de todos los monstruos\\x01buscados que hay en el tablón.\\x02",
+    "t1121.bin:2613": "#810F¡P-pero eso...!?\\x02\\x03¡Si todavía\\x01quedan cinco!\\x02",
+    "t1121.bin:2679": "#630F#5P¿Y qué dice la que hace tres días\\x01faltó por dolor de estómago?\\x02\\x03Y encima, todo por atiborrarse de helado\\x01para conseguir un regalo\\x01promocional...\\x02"
+  }
+}
