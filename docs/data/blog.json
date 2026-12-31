@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-12-31-avance",
+    "title": "8.861 cadenas: el proyecto cierra el día en 37,5%",
+    "date": "2026-12-31",
+    "date_display": "31 de diciembre de 2026",
+    "tag": "Hito",
+    "image": "",
+    "image_alt": "",
+    "excerpt": "La jornada sumó 1.722 cadenas y llevó la traducción a 243 scripts y 8.861 cadenas, un 37,5% del corpus total.",
+    "html": "<p>La traducción cerró el 30 de diciembre con <strong>243 scripts y 8.861 cadenas</strong> en borrador, lo que representa un <strong>37,5%</strong> del corpus de 23.628 spans. Respecto a la entrada anterior, la jornada sumó <strong>1.722 cadenas</strong> y amplió la cobertura a 127 scripts más, entre lotes completos y avances parciales de scripts grandes.</p>\n<p>El trabajo recorrió capítulos de la historia principal, las <strong>Puertas de la Luna, Estrella y Sol</strong> y escenas de <strong>Phantasma</strong>, además de la vida diaria en la <strong>Academia Real Jenis</strong>, con personajes como <strong>Kevin</strong>, <strong>Ries</strong>, <strong>Estelle</strong>, <strong>Joshua</strong>, <strong>Kloe</strong>, <strong>Renne</strong>, <strong>Agate</strong>, <strong>Tita</strong> y <strong>Julia</strong>, entre otros. También se cerraron muchos scripts breves de escenas, descripciones y objetos; varios textos largos quedaron como borradores parciales para seguir ampliándolos.</p>\n<p>Todo continúa como <strong>borrador pendiente de revisión humana</strong> y cada tanda se valida con el comprobador de códigos de control. El tablero y el visor ya muestran los números actualizados; no hubo capturas nuevas, así que la bitácora mantiene las imágenes verificadas del prólogo.</p>"
+  },
+  {
     "slug": "2026-12-30-avance",
     "title": "7.139 cadenas: la traducción cierra el día en 30,2%",
     "date": "2026-12-30",
