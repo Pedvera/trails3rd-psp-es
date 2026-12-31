@@ -1,0 +1,11 @@
+{
+  "file": "t2601.bin",
+  "scope": "Star Door / episode: a chase (draft; complete script)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "t2601.bin:727": "Estoy huyendo.\\x02",
+    "t2601.bin:751": "¡No me encuentres!\\x02",
+    "t2601.bin:807": "\\x07\\x05La puerta está cerrada con llave.\\x02"
+  }
+}

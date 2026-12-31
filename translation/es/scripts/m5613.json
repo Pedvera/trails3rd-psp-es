@@ -1,0 +1,12 @@
+{
+  "file": "m5613.bin",
+  "scope": "Phantasma: checking the top floor and rooftop (draft; 4 menu/UI lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m5613.bin:715": "#1079F#6P¿Mmm...?\\x02",
+    "m5613.bin:846": "#1063F#1PQué raro...\\x02\\x03Si alguien nos esperaba,\\x01pensé que sería en esta sala.\\x02",
+    "m5613.bin:1015": "#1317F#12PU-um...\\x02\\x03Este edificio termina\\x01en esta planta, ¿verdad?\\x02",
+    "m5613.bin:1096": "#1065F#6PNo...\\x01en la azotea hay una plataforma para aeronaves.\\x02\\x03#1063FPor si acaso, revisemos también allí.\\x02"
+  }
+}

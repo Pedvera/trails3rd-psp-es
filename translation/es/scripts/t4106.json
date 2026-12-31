@@ -1,0 +1,11 @@
+{
+  "file": "t4106.bin",
+  "scope": "Phantasma: airport signs and control tower (draft; 2 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "t4106.bin:2512": "\\x07\\x05Terminal de aeronaves regulares\\x01⇒  Con destino a Rolent\\x01⇒  Con destino a Zeiss\\x01⇒  Con destino a la República de Calvard\\x02",
+    "t4106.bin:2597": "\\x07\\x05※Prohibido introducir materiales inflamables o peligrosos\\x01    «Compañía de Aeronaves de Liberl»\\x02",
+    "t4106.bin:2709": "\\x07\\x05   Torre de control de la terminal   \\x01 ※Prohibido el paso a personas no autorizadas \\x01 «Compañía de Aeronaves de Liberl» \\x02"
+  }
+}

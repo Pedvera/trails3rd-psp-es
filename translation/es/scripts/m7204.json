@@ -1,0 +1,9 @@
+{
+  "file": "m7204.bin",
+  "scope": "Phantasma: the shrine of the rogue and his ally (draft; 1 menu/UI, 2 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m7204.bin:3343": "\\x07\\x05#40WTú, el bribón llamado «disoluto»,\\x01junto al aliado que juró derrotar a los monstruos,\\x01  tráelos ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02"
+  }
+}

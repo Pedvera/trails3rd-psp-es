@@ -1,0 +1,11 @@
+{
+  "file": "p9001.bin",
+  "scope": "Phantasma: trial blessing (draft; complete script)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "p9001.bin:1827": "\\x07\\x05\\x18#2S#40WAquí concedo fragmentos de memoria y bendiciones...\\x02",
+    "p9001.bin:1937": "\\x07\\x05#2S#40W    Has superado la prueba.  \\x01#500W \\x01#40WAquí concedo fragmentos de memoria y bendiciones...\\x07\\x00\\x02",
+    "p9001.bin:2094": "\\x07\\x05#40W  Supera mi prueba...\\x01#500W \\x01#40W    Y entonces te daré  \\x01 fragmentos de memoria y bendiciones.\\x07\\x00\\x02"
+  }
+}

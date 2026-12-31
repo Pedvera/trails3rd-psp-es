@@ -1,0 +1,12 @@
+{
+  "file": "p9002.bin",
+  "scope": "Phantasma: blessing and airship minigame title (draft; 1 menu/UI, 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "p9002.bin:1335": "\\x07\\x05#2S#40WAquí concedo fragmentos de memoria y bendiciones...\\x02",
+    "p9002.bin:1444": "\\x07\\x05#2S#40W    Has superado la prueba.  \\x01#500W \\x01#40WAquí concedo fragmentos de memoria y bendiciones...\\x07\\x00\\x02",
+    "p9002.bin:1601": "\\x07\\x05#40W  Supera mi prueba...\\x01#500W \\x01#40W    Y entonces te daré  \\x01 fragmentos de memoria y bendiciones.\\x07\\x00\\x02",
+    "p9002.bin:1896": "\\x18\\x07\\x05Servicio exprés de los Capua «Lince»\\x02"
+  }
+}

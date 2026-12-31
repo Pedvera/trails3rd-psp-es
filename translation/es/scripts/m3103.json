@@ -1,0 +1,9 @@
+{
+  "file": "m3103.bin",
+  "scope": "Phantasma: a smoked-glass window (draft; complete script)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m3103.bin:444": "\\x07\\x05Un cristal ahumado impide ver el interior.\\x02"
+  }
+}

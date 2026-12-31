@@ -1,0 +1,10 @@
+{
+  "file": "u4156.bin",
+  "scope": "Phantasma: airport signs (draft; 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u4156.bin:430": "\\x07\\x05Terminal de aeronaves regulares\\x01⇒  Con destino a Rolent\\x01⇒  Con destino a Zeiss\\x01⇒  Con destino a la República de Calvard\\x02",
+    "u4156.bin:515": "\\x07\\x05※Prohibido introducir materiales inflamables o peligrosos\\x01    «Compañía de Aeronaves de Liberl»\\x02"
+  }
+}

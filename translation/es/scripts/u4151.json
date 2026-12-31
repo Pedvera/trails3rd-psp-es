@@ -1,0 +1,10 @@
+{
+  "file": "u4151.bin",
+  "scope": "Phantasma: locked door and orbal clock plaque (draft; 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u4151.bin:1052": "\\x07\\x05La puerta está cerrada con llave.\\x02",
+    "u4151.bin:1127": "\\x07\\x05«Reloj orbal n.º 2»\\x01  Año 1163 del Calendario Septiano · Fabricado en el Taller Técnico de Zeiss\\x02"
+  }
+}

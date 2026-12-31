@@ -1,0 +1,9 @@
+{
+  "file": "m7403.bin",
+  "scope": "Phantasma: a mysterious force (draft; 1 menu/UI, 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "m7403.bin:233": "\\x07\\x05Una fuerza misteriosa mana de su interior.\\x02"
+  }
+}

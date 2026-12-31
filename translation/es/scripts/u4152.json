@@ -1,0 +1,9 @@
+{
+  "file": "u4152.bin",
+  "scope": "Phantasma: locked door (draft; complete script)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "u4152.bin:826": "\\x07\\x05La puerta está cerrada con llave.\\x02"
+  }
+}

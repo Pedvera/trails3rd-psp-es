@@ -1,0 +1,11 @@
+{
+  "file": "t2810.bin",
+  "scope": "Star Door / episode: after class (draft; 1 fullwidth sign, 1 empty line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
+  "strings": {
+    "t2810.bin:461": "#047F…………………………\\x02",
+    "t2810.bin:495": "#047F…………………………\\x02\\x03No tengo asuntos pendientes.\\x02",
+    "t2810.bin:581": "\\x07\\x05Está cerrado con llave.\\x02"
+  }
+}
