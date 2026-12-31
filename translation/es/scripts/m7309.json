@@ -1,8 +1,8 @@
 {
   "file": "m7309.bin",
-  "scope": "Confrontation in Phantasma (partial draft 118/137; continues at m7309.bin:21201; 6 dialogue lines, 5 system/UI notes, 6 ruby and 2 empty lines pending)",
+  "scope": "Confrontation in Phantasma (dialogue complete 124/137; 5 system/UI notes, 6 ruby and 2 empty lines pending)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 118 eligible lines through m7309.bin:20998; next untranslated dialogue line is m7309.bin:21201. Control codes preserved verbatim; page/line breaks preserved. System/UI notes, ruby and empty lines left untranslated.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through m7309.bin:21491. Control codes preserved verbatim; page/line breaks preserved. System/UI notes, ruby and empty lines left untranslated.",
   "strings": {
     "m7309.bin:2422": "#1934F#5P¡Ah...!\\x02",
     "m7309.bin:2445": "#1069F#5P¡Llegamos...!\\x02",
@@ -121,6 +121,12 @@
     "m7309.bin:20847": "#076F#3P...¡Las explicaciones después!\\x02\\x03¡Ahora entraremos y romperemos\\x01su cerco!\\x02",
     "m7309.bin:20914": "#112F#3PUstedes aprovechen el hueco\\x01¡y salten dentro de la puerta!\\x02",
     "m7309.bin:20969": "#1062F#5P...¡Gracias!\\x02",
-    "m7309.bin:20998": "#1932F#5P¡Les agradecemos su ayuda...!\\x02"
+    "m7309.bin:20998": "#1932F#5P¡Les agradecemos su ayuda...!\\x02",
+    "m7309.bin:21201": "#1545F#11PFuf...\\x01Entonces, comencemos.\\x02\\x03#1550FDentro de las llamas abrasadoras,\\x01¡un baile con los demonios!\\x02",
+    "m7309.bin:21299": "#272F#11PErradicar el mal y ensalzar la justicia...\\x02",
+    "m7309.bin:21331": "#271F#11P#3S¡Ante la espada de los Vander,\\x01hechos añicos todos a la vez!\\x02",
+    "m7309.bin:21418": "#1005F#5P#4S¡Todos... vamos!\\x02",
+    "m7309.bin:21485": "Todos",
+    "m7309.bin:21491": "\\x07\\x00#5S¡Ohhh!\\x02"
   }
 }
