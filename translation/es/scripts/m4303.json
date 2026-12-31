@@ -1,0 +1,22 @@
+{
+  "file": "m4303.bin",
+  "scope": "Phantasma: encounter with the King of Shadows (partial draft 14/136; continues at m4303.bin:3343; 114 dialogue lines, 1 chest placeholder, 5 ruby and 2 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 14 eligible lines through m4303.bin:3184; next untranslated dialogue line is m4303.bin:3343. Control codes preserved verbatim; page/line breaks preserved. Ruby, chest placeholders and empty lines left untranslated.",
+  "strings": {
+    "m4303.bin:1133": "#1443F#6P...Kevin...\\x02",
+    "m4303.bin:1164": "#1063F#6PAh...\\x01Otra vez ese olor...\\x02",
+    "m4303.bin:1208": "#178F#5P¿El olor que aparece cuando surge\\x01un demonio con forma de ataúd...?\\x02",
+    "m4303.bin:1275": "#1503F#6P(...¿Dónde está...?)\\x02",
+    "m4303.bin:1329": "#065F#6PH-hawawa...\\x02",
+    "m4303.bin:1376": "#215F#6PYa oí la historia,\\x01pero la verdad es que no me da escalofríos...\\x02",
+    "m4303.bin:1448": "#277F#6P...Interesante.\\x02",
+    "m4303.bin:1507": "Voz ronca",
+    "m4303.bin:2030": "#1069F#6P¿Quién...?\\x02",
+    "m4303.bin:2284": "#1079F#5P#4S¡¡¡\\x02",
+    "m4303.bin:2964": "#1441F#11P¿Quién eres...?\\x02",
+    "m4303.bin:2992": "#1075F#5P...Por fin apareces.\\x02\\x03#1060FTú eres el 《Rey》\\x01del que hablaba el Caballero Negro, ¿no?\\x02",
+    "m4303.bin:3172": "Persona enmascarada",
+    "m4303.bin:3184": "\u0007\u0002Fufu, así es.\\x02\u0003En el sentido de que gobierno\\x01este 《País de las Sombras》,\\x01podría decirse que es exactamente así.\\x02\u0003Pueden llamarme\\x01《Rey de las Sombras》.\\x07\\x00\\x02"
+  }
+}
