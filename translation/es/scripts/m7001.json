@@ -135,6 +135,10 @@
     "m7001.bin:18610": "【Sí】\\x01【No】\\x01",
     "m7001.bin:18718": "\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
     "m7001.bin:18773": "【Abrir la puerta y ver la primera parte】\\x01【Abrir la puerta y ver la segunda parte】\\x01【      Cancelar     】\\x01",
-    "m7001.bin:22111": "\\x07\\x02300 mira\\x07\\x00 obtenidos.\\x02"
+    "m7001.bin:22111": "\\x07\\x02300 mira\\x07\\x00 obtenidos.\\x02",
+    "m7001.bin:7224": "Se obtuvo: \\x1fR\\x03\\x07\\x00.\\x02",
+    "m7001.bin:21676": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7001.bin:21990": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7001.bin:22156": "\\x07\\x05El cofre está vacío.\\x02"
   }
 }

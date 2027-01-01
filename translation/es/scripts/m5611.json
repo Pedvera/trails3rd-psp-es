@@ -37,6 +37,14 @@
     "m5611.bin:11286": "\\x07\\x05La puerta está cerrada con llave.\\x02",
     "m5611.bin:11556": "【Usar la tarjeta roja】\\x01【No hacer nada】\\x01",
     "m5611.bin:11658": "【Usar la tarjeta roja】\\x01【Usar la tarjeta verde】\\x01【No hacer nada】\\x01",
-    "m5611.bin:11806": "【Usar la tarjeta roja】\\x01【Usar la tarjeta verde】\\x01【Usar la tarjeta azul】\\x01【No hacer nada】\\x01"
+    "m5611.bin:11806": "【Usar la tarjeta roja】\\x01【Usar la tarjeta verde】\\x01【Usar la tarjeta azul】\\x01【No hacer nada】\\x01",
+    "m5611.bin:1829": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5611.bin:2143": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5611.bin:2457": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5611.bin:2589": "Se obtuvo: \\x1f\\x04\\x02\\x07\\x00.\\x02",
+    "m5611.bin:2650": "El cofre contiene \\x1f\\x04\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x04\\x02\\x07\\x00.\\x02",
+    "m5611.bin:2771": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5611.bin:3085": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5611.bin:9456": "Se obtuvo: \\x1f0\\x03\\x07\\x00.\\x02"
   }
 }

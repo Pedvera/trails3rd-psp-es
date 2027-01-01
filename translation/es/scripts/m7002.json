@@ -43,6 +43,20 @@
     "m7002.bin:9181": "\\x07\\x05Selecciona una opción\\x18\\x02",
     "m7002.bin:16004": "\\x06\\x07\\x05¿Abrir la «puerta»?\\x18\\x02",
     "m7002.bin:16062": "【  Sí  】\\x01【  No  】\\x01",
-    "m7002.bin:16355": "\\x07\\x05#40W Tú, la única mujer del grupo que surca los cielos,\\x01  condúcela ante mí.\\x01#500W \\x01#40W Entonces la «puerta» se abrirá...\\x07\\x00\\x02"
+    "m7002.bin:16355": "\\x07\\x05#40W Tú, la única mujer del grupo que surca los cielos,\\x01  condúcela ante mí.\\x01#500W \\x01#40W Entonces la «puerta» se abrirá...\\x07\\x00\\x02",
+    "m7002.bin:17139": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7002.bin:17453": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7002.bin:17585": "Se obtuvo: \\x1f\\x00\\x02\\x07\\x00.\\x02",
+    "m7002.bin:17646": "El cofre contiene \\x1f\\x00\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x00\\x02\\x07\\x00.\\x02",
+    "m7002.bin:17767": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7002.bin:17899": "Se obtuvo: \\x1fd\\x01\\x07\\x00.\\x02",
+    "m7002.bin:17960": "El cofre contiene \\x1fd\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fd\\x01\\x07\\x00.\\x02",
+    "m7002.bin:18081": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7002.bin:18213": "Se obtuvo: \\x1ff\\x01\\x07\\x00.\\x02",
+    "m7002.bin:18274": "El cofre contiene \\x1ff\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1ff\\x01\\x07\\x00.\\x02",
+    "m7002.bin:18395": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7002.bin:18527": "Se obtuvo: \\x1ff\\x00\\x07\\x00.\\x02",
+    "m7002.bin:18588": "El cofre contiene \\x1ff\\x00\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1ff\\x00\\x07\\x00.\\x02",
+    "m7002.bin:18709": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

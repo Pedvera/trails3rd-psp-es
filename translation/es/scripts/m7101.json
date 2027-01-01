@@ -23,6 +23,18 @@
     "m7101.bin:4762": "#413F#6PUf...parece que no nos dejarán\\x01avanzar fácilmente.\\x02",
     "m7101.bin:6483": "\\x07\\x05#40WTú, la muchacha que oculta un resplandor purísimo,\\x01  porta la «Prueba» de aprendiz\\x01  y tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
     "m7101.bin:6132": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
-    "m7101.bin:6190": "【Sí】\\x01【No】\\x01"
+    "m7101.bin:6190": "【Sí】\\x01【No】\\x01",
+    "m7101.bin:7124": "Se obtuvo: \\x1f\\x02\\x02\\x07\\x00.\\x02",
+    "m7101.bin:7185": "El cofre contiene \\x1f\\x02\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x02\\x02\\x07\\x00.\\x02",
+    "m7101.bin:7306": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7101.bin:7438": "Se obtuvo: \\x1fZ\\x02\\x07\\x00.\\x02",
+    "m7101.bin:7499": "El cofre contiene \\x1fZ\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fZ\\x02\\x07\\x00.\\x02",
+    "m7101.bin:7620": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7101.bin:7760": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7101.bin:8067": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7101.bin:8207": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7101.bin:8514": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7101.bin:8828": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7101.bin:8960": "Se obtuvo: \\x1fi\\x00\\x07\\x00.\\x02"
   }
 }
