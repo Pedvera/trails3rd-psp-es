@@ -1,0 +1,11 @@
+{
+  "file": "m5506.bin",
+  "scope": "Chest/item templates",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes and placeholders preserved verbatim.",
+  "strings": {
+    "m5506.bin:761": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5506.bin:1075": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5506.bin:1343": "\\x07\\x05El cofre está vacío.\\x02"
+  }
+}

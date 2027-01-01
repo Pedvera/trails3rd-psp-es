@@ -89,6 +89,17 @@
     "m5610.bin:20042": "【Usar la tarjeta roja】\\x01【Usar la tarjeta verde】\\x01【No hacer nada】\\x01",
     "m5610.bin:20190": "【Usar la tarjeta roja】\\x01【Usar la tarjeta verde】\\x01【Usar la tarjeta azul】\\x01【No hacer nada】\\x01",
     "m5610.bin:20412": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
-    "m5610.bin:20470": "【Sí】\\x01【No】\\x01"
+    "m5610.bin:20470": "【Sí】\\x01【No】\\x01",
+    "m5610.bin:3063": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5610.bin:3377": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5610.bin:3691": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5610.bin:3823": "Se obtuvo: \\x1f*\\x05\\x07\\x00.\\x02",
+    "m5610.bin:3884": "El cofre contiene \\x1f*\\x05\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f*\\x05\\x07\\x00.\\x02",
+    "m5610.bin:4005": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5610.bin:4319": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5610.bin:4633": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5610.bin:4765": "Se obtuvo: \\x1f\\x17\\x06\\x07\\x00.\\x02",
+    "m5610.bin:4826": "El cofre contiene \\x1f\\x17\\x06\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x17\\x06\\x07\\x00.\\x02",
+    "m5610.bin:4947": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

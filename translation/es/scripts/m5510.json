@@ -5,6 +5,15 @@
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
   "strings": {
     "m5510.bin:3900": "\\x07\\x05Hay una ranura para tarjeta.\\x01Parece que hace falta una tarjeta de autenticación.\\x02",
-    "m5510.bin:4009": "\\x07\\x05La compuerta ya está abierta.\\x02"
+    "m5510.bin:4009": "\\x07\\x05La compuerta ya está abierta.\\x02",
+    "m5510.bin:1960": "Se obtuvo: \\x1f'\\x03\\x07\\x00.\\x02",
+    "m5510.bin:2021": "El cofre contiene \\x1f'\\x03\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f'\\x03\\x07\\x00.\\x02",
+    "m5510.bin:2142": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5510.bin:2274": "Se obtuvo: \\x1fW\\x05\\x07\\x00.\\x02",
+    "m5510.bin:2335": "El cofre contiene \\x1fW\\x05\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fW\\x05\\x07\\x00.\\x02",
+    "m5510.bin:2456": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5510.bin:2588": "Se obtuvo: \\x1f\\x05\\x02\\x07\\x00.\\x02",
+    "m5510.bin:2649": "El cofre contiene \\x1f\\x05\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x05\\x02\\x07\\x00.\\x02",
+    "m5510.bin:2770": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

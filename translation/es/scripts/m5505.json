@@ -70,6 +70,12 @@
     "m5505.bin:11887": "#1066F#6PJa, ja, para entonces al menos\\x01le daremos una bienvenida tibia.\\x02",
     "m5505.bin:12071": "\\x06\\x07\\x05¿Abrir la «Puerta»?\\x18\\x02",
     "m5505.bin:12129": "【Sí】\\x01【No】\\x01",
-    "m5505.bin:12422": "\\x07\\x05#40W    Tú, la joven que posee el resplandor del sol,\\x01junto con el muchacho que sostiene ese resplandor a tu lado,\\x01    ven ante mí.\\x01#500W \\x01#40W  y entonces la «Puerta» se abrirá...\\x07\\x00\\x02"
+    "m5505.bin:12422": "\\x07\\x05#40W    Tú, la joven que posee el resplandor del sol,\\x01junto con el muchacho que sostiene ese resplandor a tu lado,\\x01    ven ante mí.\\x01#500W \\x01#40W  y entonces la «Puerta» se abrirá...\\x07\\x00\\x02",
+    "m5505.bin:1030": "Se obtuvo: \\x1f\\x02\\x02\\x07\\x00.\\x02",
+    "m5505.bin:1091": "El cofre contiene \\x1f\\x02\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x02\\x02\\x07\\x00.\\x02",
+    "m5505.bin:1212": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5505.bin:1526": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5505.bin:1840": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5505.bin:2111": "\\x07\\x05El cofre está vacío.\\x02"
   }
 }

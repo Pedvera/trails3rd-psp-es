@@ -7,6 +7,13 @@
     "m5511.bin:2593": "\\x07\\x05La energía orbment ya está conectada.\\x02",
     "m5511.bin:2658": "\\x07\\x05No se abre porque la energía orbment no está conectada.\\x02",
     "m5511.bin:2937": "\\x07\\x05La energía orbment ya está conectada.\\x02",
-    "m5511.bin:3002": "\\x07\\x05No se abre porque la energía orbment no está conectada.\\x02"
+    "m5511.bin:3002": "\\x07\\x05No se abre porque la energía orbment no está conectada.\\x02",
+    "m5511.bin:1399": "Se obtuvo: \\x1fP\\x01\\x07\\x00.\\x02",
+    "m5511.bin:1460": "El cofre contiene \\x1fP\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fP\\x01\\x07\\x00.\\x02",
+    "m5511.bin:1581": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5511.bin:1895": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5511.bin:2027": "Se obtuvo: \\x1fz\\x01\\x07\\x00.\\x02",
+    "m5511.bin:2088": "El cofre contiene \\x1fz\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fz\\x01\\x07\\x00.\\x02",
+    "m5511.bin:2209": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

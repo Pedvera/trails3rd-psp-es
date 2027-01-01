@@ -26,6 +26,13 @@
     "m5509.bin:4479": "#1525F#6PEn resumen, la disposición de pasillos\\x01y habitaciones es totalmente distinta.\\x02\\x03#1527FAunque quizá hicieron reformas\\x01después de que lo usé.\\x02",
     "m5509.bin:4626": "#1065F#6P...La estructura del sector sellado\\x01también cambió bastante.\\x02\\x03#1063FEn cualquier caso,\\x01puede ser una trampa del enemigo.\\x02",
     "m5509.bin:4746": "#1065F#6P...La estructura del sector sellado\\x01también cambió bastante.\\x02\\x03#1063FEn cualquier caso,\\x01puede ser una trampa del enemigo.\\x02",
-    "m5509.bin:4859": "#1502F#6PSí...\\x01parece que tendremos que avanzar con cautela.\\x02"
+    "m5509.bin:4859": "#1502F#6PSí...\\x01parece que tendremos que avanzar con cautela.\\x02",
+    "m5509.bin:1018": "Se obtuvo: \\x1f%\\x03\\x07\\x00.\\x02",
+    "m5509.bin:1079": "El cofre contiene \\x1f%\\x03\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f%\\x03\\x07\\x00.\\x02",
+    "m5509.bin:1200": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5509.bin:1514": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5509.bin:1646": "Se obtuvo: \\x1f\\x02\\x02\\x07\\x00.\\x02",
+    "m5509.bin:1707": "El cofre contiene \\x1f\\x02\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x02\\x02\\x07\\x00.\\x02",
+    "m5509.bin:1828": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }
