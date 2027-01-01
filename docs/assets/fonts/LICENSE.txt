@@ -1,0 +1,8 @@
+Tipografías autoalojadas (subconjuntos latin y latin-ext en WOFF2):
+
+- Newsreader — Copyright 2020 The Newsreader Project Authors (https://github.com/productiontype/Newsreader).
+  Licencia: SIL Open Font License 1.1 (https://openfontlicense.org).
+- IBM Plex Mono — Copyright 2017 IBM Corp. (https://github.com/IBM/plex).
+  Licencia: SIL Open Font License 1.1 (https://openfontlicense.org).
+
+Descargadas desde Google Fonts (fonts.googleapis.com) para el sitio de Trails 3rd ES.
