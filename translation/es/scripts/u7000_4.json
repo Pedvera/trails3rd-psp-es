@@ -1,0 +1,18 @@
+{
+  "file": "u7000_4.bin",
+  "scope": "Flashback at Emerose chapel (partial draft 10/325; continues at u7000_4.bin:1167; 305 dialogue lines, 6 ruby and 4 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 10 eligible lines through u7000_4.bin:1021; next untranslated dialogue line is u7000_4.bin:1167. Control codes preserved verbatim; page/line breaks preserved. Ruby and empty lines left untranslated.",
+  "strings": {
+    "u7000_4.bin:508": "Escudero Kevin",
+    "u7000_4.bin:522": "\\x07\\x0c#30WSí, Iglesia Septiana,\\x01capilla de la ciudad de Emerose──\\x02",
+    "u7000_4.bin:588": "Voz de mujer",
+    "u7000_4.bin:598": "\\x07\\x0c#30WOh......\\x01Kevin, eras tú.\\x02\\x03Como pensé que aún no habías llegado,\\x01iba a pedirle al párroco\\x01que te diera el mensaje......\\x02",
+    "u7000_4.bin:734": "Escudero Kevin",
+    "u7000_4.bin:748": "\\x07\\x0c#30WAh, eres tú, Rufina.\\x02\\x03Yo llegué aquí\\x01antes del mediodía.\\x02\\x03¿Y tú cómo vas?\\x02",
+    "u7000_4.bin:866": "Voz de Rufina",
+    "u7000_4.bin:880": "\\x07\\x0c#30WParece que hubo un accidente\\x01y el tren va retrasado.\\x02\\x03Creo que llegaré allí\\x01sobre el atardecer.\\x02",
+    "u7000_4.bin:1007": "Escudero Kevin",
+    "u7000_4.bin:1021": "\\x07\\x0c#30WYa veo, entonces esperaré\\x01aquí hasta entonces.\\x02\\x03Si me volviera solo antes,\\x01Ries y los pequeños\\x01se decepcionarían.\\x02"
+  }
+}
