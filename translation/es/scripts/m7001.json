@@ -123,6 +123,18 @@
     "m7001.bin:16469": "\\x07\\x05Tita explicó a grandes rasgos lo ocurrido dentro de la puerta.\\x02",
     "m7001.bin:18202": "\u0007\u0005#40W　Tú, la muchacha de gran talento\u0001　　　　para la tecnología orbal, tráela ante mí\u0001　　 junto con la llama feroz.\u0001#500W \u0001#40W　Entonces la 《Puerta》 se abrirá......\u0007\u0000\u0002",
     "m7001.bin:18332": "\u0007\u0005#40W　Tú, la muchacha de gran talento\u0001　　 para la tecnología orbal, tráela ante mí.\u0001#500W \u0001#40W　Entonces la 《Puerta》 se abrirá......\u0007\u0000\u0002",
-    "m7001.bin:18953": "\\x07\\x05#40WCuando cumplas las condiciones necesarias,\\x01   ven ante mí.\\x01#500W \\x01#40WEntonces la 《Puerta》 se abrirá......\\x07\\x00\\x02"
+    "m7001.bin:18953": "\\x07\\x05#40WCuando cumplas las condiciones necesarias,\\x01   ven ante mí.\\x01#500W \\x01#40WEntonces la 《Puerta》 se abrirá......\\x07\\x00\\x02",
+    "m7001.bin:6048": "\\x07\\x05※La información sobre los enemigos contra los que luchaste\\x01  se registra automáticamente en el Cuaderno de monstruos.\\x02\\x03※Además, el contenido que se registra\\x01  varía según si ganas el combate\\x01  o huyes.\\x02\\x03※Cómo abrir el Cuaderno de monstruos: en la pantalla de campamento,\\x01　usa 『Cuaderno de monstruos』 desde la categoría [Libros]\\x01　de la pestaña [Items], o pulsa #4C『△ + dirección derecha』#5C para verlo.\\x02",
+    "m7001.bin:8501": "\\x07\\x05La función de teletransporte de la 《Piedra Direccional》\\x01ya está disponible.\\x02",
+    "m7001.bin:8573": "\\x07\\x05Pulsa #4C『△ + dirección abajo』#5C,\\x01abre el menú de la Piedra Direccional\\x01y elige el lugar al que quieres teletransportarte.\\x02",
+    "m7001.bin:10599": "\\x07\\x05Para teletransportarse se usa la 《Piedra Direccional》.\\x02",
+    "m7001.bin:10654": "\\x07\\x05Pulsa #4C『△ + dirección abajo』#5C,\\x01abre el menú de la Piedra Direccional\\x01y elige el lugar al que quieres teletransportarte.\\x02",
+    "m7001.bin:17153": "\\x07\\x05Acerca de la 《Puerta de los Recuerdos》\\x02",
+    "m7001.bin:17186": "\\x07\\x05Las 《Puertas de los Recuerdos》 repartidas por diversas regiones,\\x01donde se pueden ver episodios,\\x01se dividen en los tres tipos siguientes.\\x02\\x03【Puerta de la Luna】　　Episodio largo\\x01【Puerta de las Estrellas】　　Episodio corto\\x01【Puerta del Sol】　Relacionado con minijuegos\\x02\\x03Para abrir estas puertas,\\x01es necesario cumplir las condiciones\\x01que presenta cada una.\\x02\\x03Además, según la puerta, puede restringir\\x01quiénes entran y haber un combate en su interior.\\x02\\x03Al ver un episodio,\\x01la primera vez se obtienen mira,\\x01y según las elecciones y acciones pueden obtenerse\\x01bonificaciones como objetos.\\x02\\x03Además, la información relacionada se registra\\x01en el 『Cuaderno de la Copa Estelar』 para cada puerta,\\x01y se puede consultar el estado actual.\\x02\\x03Asimismo, una puerta ya descubierta\\x01puede seleccionarse también como destino de\\x01teletransporte mediante la 《Piedra Direccional》.\\x02",
+    "m7001.bin:18552": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "m7001.bin:18610": "【Sí】\\x01【No】\\x01",
+    "m7001.bin:18718": "\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "m7001.bin:18773": "【Abrir la puerta y ver la primera parte】\\x01【Abrir la puerta y ver la segunda parte】\\x01【      Cancelar     】\\x01",
+    "m7001.bin:22111": "\\x07\\x02300 mira\\x07\\x00 obtenidos.\\x02"
   }
 }

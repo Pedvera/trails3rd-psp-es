@@ -78,6 +78,17 @@
     "m5610.bin:19498": "\\x07\\x05La puerta está bloqueada.\\x02",
     "m5610.bin:19664": "\\x07\\x05La puerta está bloqueada.\\x02",
     "m5610.bin:20773": "\\x07\\x05#40W     El camino ya está abierto......\\x01#500W \\x01#40WAtraviesa la 《Puerta》.\\x07\\x00\\x02",
-    "m5610.bin:20855": "\u0007\u0005#40W Tú que deseas atravesar la 《Puerta》......\u0001　Más allá te espera una prueba.\u0001#500W \u0001#40W　　 Si estás dispuesto a afrontarla,\u0001atraviesa la 《Puerta》.\u0007\u0000\u0002"
+    "m5610.bin:20855": "\u0007\u0005#40W Tú que deseas atravesar la 《Puerta》......\u0001　Más allá te espera una prueba.\u0001#500W \u0001#40W　　 Si estás dispuesto a afrontarla,\u0001atraviesa la 《Puerta》.\u0007\u0000\u0002",
+    "m5610.bin:18084": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5610.bin:18145": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m5610.bin:18398": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5610.bin:18444": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5610.bin:18570": "【Mover la palanca】\\x01【No hacer nada】\\x01",
+    "m5610.bin:18746": "【Mover la palanca】\\x01【No hacer nada】\\x01",
+    "m5610.bin:19940": "【Usar la tarjeta roja】\\x01【No hacer nada】\\x01",
+    "m5610.bin:20042": "【Usar la tarjeta roja】\\x01【Usar la tarjeta verde】\\x01【No hacer nada】\\x01",
+    "m5610.bin:20190": "【Usar la tarjeta roja】\\x01【Usar la tarjeta verde】\\x01【Usar la tarjeta azul】\\x01【No hacer nada】\\x01",
+    "m5610.bin:20412": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "m5610.bin:20470": "【Sí】\\x01【No】\\x01"
   }
 }

@@ -21,6 +21,8 @@
     "m7101.bin:4591": "#176F#6P...Parece que no nos dejarán\\x01avanzar fácilmente.\\x02",
     "m7101.bin:4676": "#1505F#6P...Parece que no nos dejarán\\x01avanzar fácilmente.\\x02",
     "m7101.bin:4762": "#413F#6PUf...parece que no nos dejarán\\x01avanzar fácilmente.\\x02",
-    "m7101.bin:6483": "\\x07\\x05#40WTú, la muchacha que oculta un resplandor purísimo,\\x01  porta la «Prueba» de aprendiz\\x01  y tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02"
+    "m7101.bin:6483": "\\x07\\x05#40WTú, la muchacha que oculta un resplandor purísimo,\\x01  porta la «Prueba» de aprendiz\\x01  y tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
+    "m7101.bin:6132": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "m7101.bin:6190": "【Sí】\\x01【No】\\x01"
   }
 }

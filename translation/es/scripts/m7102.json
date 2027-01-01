@@ -20,6 +20,8 @@
     "m7102.bin:7414": "\\x07\\x05#40WTú, que hablas de ti mismo con el puño,\\x01  tráelo ante mí.\\x01#500W \\x01#40W  Si lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
     "m7102.bin:9057": "\\x07\\x02#56Isepith de tierra × 100\\x01\\x07\\x02#57Isepith de agua × 100\\x01\\x07\\x02#58Isepith de fuego × 100\\x01\\x07\\x02#59Isepith de viento × 100\\x01\\x07\\x02#62Isepith de tiempo × 100\\x01\\x07\\x02#60Isepith de espacio × 100\\x01\\x07\\x02#61Isepith de espejismo × 100\\x01\\x07\\x00 obtenidos.\\x02",
     "m7102.bin:9383": "\\x07\\x021000 miras\\x07\\x00 obtenidas.\\x02",
-    "m7102.bin:9569": "\\x07\\x02#56Isepith de tierra × 100\\x01\\x07\\x02#57Isepith de agua × 100\\x01\\x07\\x02#58Isepith de fuego × 100\\x01\\x07\\x02#59Isepith de viento × 100\\x01\\x07\\x02#62Isepith de tiempo × 100\\x01\\x07\\x02#60Isepith de espacio × 100\\x01\\x07\\x02#61Isepith de espejismo × 100\\x01\\x07\\x00 obtenidos.\\x02"
+    "m7102.bin:9569": "\\x07\\x02#56Isepith de tierra × 100\\x01\\x07\\x02#57Isepith de agua × 100\\x01\\x07\\x02#58Isepith de fuego × 100\\x01\\x07\\x02#59Isepith de viento × 100\\x01\\x07\\x02#62Isepith de tiempo × 100\\x01\\x07\\x02#60Isepith de espacio × 100\\x01\\x07\\x02#61Isepith de espejismo × 100\\x01\\x07\\x00 obtenidos.\\x02",
+    "m7102.bin:7063": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "m7102.bin:7121": "【Sí】\\x01【No】\\x01"
   }
 }

@@ -86,6 +86,8 @@
     "m7100.bin:15517": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "m7100.bin:15609": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "m7100.bin:15923": "\\x07\\x05Selecciona una opción.\\x18\\x02",
-    "m7100.bin:15969": "\\x07\\x05Selecciona una opción.\\x18\\x02"
+    "m7100.bin:15969": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7100.bin:14869": "Comenzar el avance de la Tercera Capa Estelar\\x01Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m7100.bin:15670": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
   }
 }

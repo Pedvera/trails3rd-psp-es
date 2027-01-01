@@ -20,6 +20,10 @@
     "m5508.bin:2245": "\\x07\\x05¿Ir al Alojamiento del campo de entrenamiento?\\x02",
     "m5508.bin:2297": "【Sí】\\x01【No】\\x01",
     "m5508.bin:2383": "\\x07\\x05¿Ir al Canal de Balstar?\\x02",
-    "m5508.bin:2441": "【Sí】\\x01【No】\\x01"
+    "m5508.bin:2441": "【Sí】\\x01【No】\\x01",
+    "m5508.bin:2527": "\\x07\\x05¿Ir al Bosque de Saint-Croix?\\x02",
+    "m5508.bin:2585": "【Sí】\\x01【No】\\x01",
+    "m5508.bin:2671": "\\x07\\x05¿Ir a la Pequeña Fortaleza de Grimsel?\\x02",
+    "m5508.bin:2729": "【Sí】\\x01【No】\\x01"
   }
 }

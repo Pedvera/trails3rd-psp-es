@@ -7,6 +7,10 @@
     "m5613.bin:715": "#1079F#6P¿Mmm...?\\x02",
     "m5613.bin:846": "#1063F#1PQué raro...\\x02\\x03Si alguien nos esperaba,\\x01pensé que sería en esta sala.\\x02",
     "m5613.bin:1015": "#1317F#12PU-um...\\x02\\x03Este edificio termina\\x01en esta planta, ¿verdad?\\x02",
-    "m5613.bin:1096": "#1065F#6PNo...\\x01en la azotea hay una plataforma para aeronaves.\\x02\\x03#1063FPor si acaso, revisemos también allí.\\x02"
+    "m5613.bin:1096": "#1065F#6PNo...\\x01en la azotea hay una plataforma para aeronaves.\\x02\\x03#1063FPor si acaso, revisemos también allí.\\x02",
+    "m5613.bin:1430": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5613.bin:1491": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m5613.bin:1744": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5613.bin:1790": "\\x07\\x05Selecciona una opción.\\x18\\x02"
   }
 }

@@ -11,6 +11,10 @@
     "m7103.bin:1580": "#1164F#5PEh...\\x01¿le ocurre algo?\\x02",
     "m7103.bin:1671": "#173F#5P¿Ries...?\\x01¿te pasa algo?\\x02",
     "m7103.bin:1734": "#1446F#4P...Me pareció haberlo visto\\x01en algún lugar,\\x01pero debí de imaginármelo.\\x02\\x03#1448FEs un arma bastante buena...\\x01Ya que estamos, la probaré.\\x02",
-    "m7103.bin:3759": "\\x07\\x02#56Isepith de tierra × 50\\x01\\x07\\x02#57Isepith de agua × 50\\x01\\x07\\x02#58Isepith de fuego × 50\\x01\\x07\\x02#59Isepith de viento × 50\\x01\\x07\\x02#62Isepith de tiempo × 100\\x01\\x07\\x02#60Isepith de espacio × 100\\x01\\x07\\x02#61Isepith de espejismo × 100\\x01\\x07\\x00 obtenidos.\\x02"
+    "m7103.bin:3759": "\\x07\\x02#56Isepith de tierra × 50\\x01\\x07\\x02#57Isepith de agua × 50\\x01\\x07\\x02#58Isepith de fuego × 50\\x01\\x07\\x02#59Isepith de viento × 50\\x01\\x07\\x02#62Isepith de tiempo × 100\\x01\\x07\\x02#60Isepith de espacio × 100\\x01\\x07\\x02#61Isepith de espejismo × 100\\x01\\x07\\x00 obtenidos.\\x02",
+    "m7103.bin:2456": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7103.bin:2517": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m7103.bin:2770": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7103.bin:2816": "\\x07\\x05Selecciona una opción.\\x18\\x02"
   }
 }
