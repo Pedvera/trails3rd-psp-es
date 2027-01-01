@@ -1,8 +1,8 @@
 {
   "file": "u7001.bin",
-  "scope": "Post-game library scene and flashback (partial draft 155/197; continues at u7001.bin:24261; 20 dialogue lines, 2 fullwidth menus at u7001.bin:22612,23059, 1 chest, 17 ruby and 2 empty lines pending)",
+  "scope": "Post-game library scene and flashback (dialogue complete 170/197; 7 fullwidth menus at u7001.bin:22612,23059,24908,25535,26250,26352,26833, 1 chest, 17 ruby and 2 empty lines pending)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 155 eligible lines through u7001.bin:24199; next untranslated dialogue line is u7001.bin:24261. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menus, chest, ruby and empty lines left untranslated.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through u7001.bin:27301. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menus, chest, ruby and empty lines left untranslated.",
   "strings": {
     "u7001.bin:3301": "#1079F#11P¿Qué...!?\\x02\\x03#1069F¿Q-qué título es ese?\\x02",
     "u7001.bin:3371": "#1440F#5P『Crónica gastronómica del reino』\\x01───Ediciones de la Agencia de Liberl.\\x02",
@@ -158,6 +158,21 @@
     "u7001.bin:24053": "#065FPobrecito............\\x02",
     "u7001.bin:24080": "#055FUgh..................\\x02\\x03#551FDebió de hacer un entrenamiento\\x01bastante duro......\\x02",
     "u7001.bin:24153": "#1527FHmm, así que hace esto......\\x02",
-    "u7001.bin:24199": "#1542F...Mmmmm............\\x02"
+    "u7001.bin:24199": "#1542F...Mmmmm............\\x02",
+    "u7001.bin:24261": "#1547F...¡Ohhh!\\x02",
+    "u7001.bin:24287": "#216F¡¿Wawa............!?\\x02\\x03#215F……………………………………\\x02\\x03#413FMe siento algo mal......\\x02",
+    "u7001.bin:24390": "#1317FUgh..................!\\x02\\x03#817FHaré como si no hubiera visto eso......\\x02",
+    "u7001.bin:24457": "#074F......Uf..................\\x02\\x03#075FCon esto no creo que se venda......\\x02",
+    "u7001.bin:24555": "#176F(Lo devolveré al fondo......)\\x02",
+    "u7001.bin:24596": "#272F...Es un hombre perdido............\\x02",
+    "u7001.bin:24633": "#115F..............Ya veo......\\x02",
+    "u7001.bin:24668": "#264FHmm............\\x02\\x03#261FUfufu, parece que\\x01se esforzó bastante.\\x02",
+    "u7001.bin:24776": "\\x07\\x05Encontró 『Carnelia』 en el estante.\\x02",
+    "u7001.bin:24846": "\\x07\\x05Hay 『Carnelia』 en el estante.\\x02",
+    "u7001.bin:25395": "\\x07\\x05Encontró 『Jack el Apostador』 en el estante.\\x02",
+    "u7001.bin:25469": "\\x07\\x05Hay 『Jack el Apostador』 en el estante.\\x02",
+    "u7001.bin:26127": "\\x07\\x05Encontró 『El caballero de la muñeca』 en el estante.\\x02",
+    "u7001.bin:26197": "\\x07\\x05Hay 『El caballero de la muñeca』 en el estante.\\x02",
+    "u7001.bin:27301": "\\x07\\x05『Libro de rituales de la ignorancia』, 『La prole de Vegarna』,\\x01『Cosmo Graphica』, 『Fragmentos azules』,\\x01『Crónica gastronómica de Liberl』............\\x02"
   }
 }
