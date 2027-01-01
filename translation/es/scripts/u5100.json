@@ -1,8 +1,8 @@
 {
   "file": "u5100.bin",
-  "scope": "Arrival at a recreation of Le Locle training ground (partial draft 84/120; continues at u5100.bin:14385; 28 dialogue lines, 1 chest placeholder and 7 empty lines pending)",
+  "scope": "Arrival at a recreation of Le Locle training ground (dialogue complete 100/120; 12 fast-travel menu/UI notes, 1 chest placeholder and 7 empty lines pending)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 84 eligible lines through u5100.bin:14259; next untranslated dialogue line is u5100.bin:14385. Control codes preserved verbatim; page/line breaks preserved. Chest placeholders and empty lines left untranslated.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through u5100.bin:15510. Control codes preserved verbatim; page/line breaks preserved. Fast-travel menus, chest placeholders and empty lines left untranslated.",
   "strings": {
     "u5100.bin:1559": "#1504F#6P¿Este lugar...?\\x02",
     "u5100.bin:1586": "#1067F#6PHmm...\\x01no recuerdo haber visto este lugar.\\x02",
@@ -87,6 +87,22 @@
     "u5100.bin:14046": "Kevin",
     "u5100.bin:14054": "\\x07\\x00#1063F...Hmm, lo que está arriba a la derecha\\x01parece ser donde estamos ahora.\\x02\\x03Justo a la izquierda está\\x01el 『Acueducto de Barstall』...\\x02\\x03Quizá este sea el 『campo de entrenamiento』\\x01del que hablaba “ella”.\\x02",
     "u5100.bin:14253": "Zin",
-    "u5100.bin:14259": "\\x07\\x00#074FPero “ella” dijo que había\\x01tres campos de entrenamiento.\\x02\\x03#072F¿Dónde están los otros dos?\\x02"
+    "u5100.bin:14259": "\\x07\\x00#074FPero “ella” dijo que había\\x01tres campos de entrenamiento.\\x02\\x03#072F¿Dónde están los otros dos?\\x02",
+    "u5100.bin:14385": "Olivier",
+    "u5100.bin:14395": "\\x07\\x00#1545FHmm, pero “ella” dijo que había\\x01tres campos de entrenamiento.\\x02\\x03#1540F¿Dónde estarán los otros dos?\\x02",
+    "u5100.bin:14537": "Kloe",
+    "u5100.bin:14547": "\\x07\\x00#1163F...Pero “ella” dijo que había\\x01tres campos de entrenamiento.\\x02\\x03¿Dónde estarán los otros dos?\\x02",
+    "u5100.bin:14675": "Müller",
+    "u5100.bin:14685": "\\x07\\x00#272FPero “ella” debía de haber dicho\\x01que había tres campos de entrenamiento...\\x02\\x03#270F¿Dónde están los otros dos?\\x02",
+    "u5100.bin:14811": "Julia",
+    "u5100.bin:14819": "\\x07\\x00#176FPero “ella” debía de haber dicho\\x01que había tres campos de entrenamiento...\\x02\\x03#178F¿Dónde estarán los otros dos...?\\x02",
+    "u5100.bin:14945": "Tita",
+    "u5100.bin:14955": "\\x07\\x00#063FP-pero esa señorita...\\x01dijo que había tres campos de entrenamiento.\\x02\\x03¿Dónde estarán los otros dos?\\x02",
+    "u5100.bin:15081": "Joshua",
+    "u5100.bin:15091": "\\x07\\x00#1505FQuizá...\\x01estén más allá de los caminos\\x01que se cortan de forma antinatural.\\x02\\x03#1502FPero parece que esto también\\x01sigue las 《Reglas》.\\x02\\x03Puede que si vamos allí ahora mismo\\x01no haya “nada”.\\x02",
+    "u5100.bin:15291": "Joshua",
+    "u5100.bin:15301": "\\x07\\x00#1505FQuizá...\\x01estén más allá de los caminos\\x01que se cortan de forma antinatural.\\x02\\x03#1502FPero parece que esto también\\x01sigue las 《Reglas》.\\x02\\x03Puede que si vamos allí ahora mismo\\x01no haya “nada”.\\x02",
+    "u5100.bin:15502": "Kevin",
+    "u5100.bin:15510": "\\x07\\x00#1067Fsi pueden reorganizar el espacio,\\x01puede que sea posible...\\x02\\x03#1060F...No hay más remedio. Primero vayamos\\x01al 『Acueducto de Barstall』.\\x02"
   }
 }
