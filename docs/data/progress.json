@@ -1,22 +1,22 @@
 {
-  "updated_at": "2027-01-01T12:50:49-03:00",
-  "updated_display": "01/01/2027 12:50 (-03:00)",
-  "translated_strings": 19661,
+  "updated_at": "2027-01-01T19:08:59-03:00",
+  "updated_display": "01/01/2027 19:08 (-03:00)",
+  "translated_strings": 19716,
   "translated_scripts": 307,
   "total_spans": 23628,
   "total_files": 352,
-  "remaining_spans": 3967,
-  "pct_spans": 83.2,
+  "remaining_spans": 3912,
+  "pct_spans": 83.4,
   "pct_scripts": 87.2,
   "by_prefix": [
     {
       "prefix": "m",
       "label": "Historia principal",
-      "strings": 3788,
+      "strings": 3813,
       "scripts": 92,
       "corpus_spans": 5774,
       "corpus_files": 115,
-      "pct": 65.6
+      "pct": 66.0
     },
     {
       "prefix": "t",
@@ -39,20 +39,20 @@
     {
       "prefix": "c",
       "label": "Misiones y escenas",
-      "strings": 907,
+      "strings": 913,
       "scripts": 23,
       "corpus_spans": 1135,
       "corpus_files": 23,
-      "pct": 79.9
+      "pct": 80.4
     },
     {
       "prefix": "e",
       "label": "Prólogo y epílogo",
-      "strings": 1768,
+      "strings": 1792,
       "scripts": 13,
       "corpus_spans": 1961,
       "corpus_files": 13,
-      "pct": 90.2
+      "pct": 91.4
     },
     {
       "prefix": "p",

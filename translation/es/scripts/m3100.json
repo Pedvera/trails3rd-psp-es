@@ -26,6 +26,7 @@
     "m3100.bin:3928": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "m3100.bin:4242": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "m3100.bin:4288": "\\x07\\x05Selecciona una opción.\\x18\\x02",
-    "m3100.bin:5509": "\\x07\\x05    ¡ADVERTENCIA!    \\x01Prohibido tomar fotografías en zona militar.\\x02"
+    "m3100.bin:5509": "\\x07\\x05    ¡ADVERTENCIA!    \\x01Prohibido tomar fotografías en zona militar.\\x02",
+    "m3100.bin:3989": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
   }
 }

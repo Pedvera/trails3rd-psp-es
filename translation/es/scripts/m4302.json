@@ -11,6 +11,10 @@
     "m4302.bin:957": "#1502F#6PParece mejor que preparemos\\x01todo con cuidado.\\x02",
     "m4302.bin:1028": "#062F#6PS-será mejor que nos preparemos\\x01bien.\\x02",
     "m4302.bin:1106": "#212F#6PNo entiendo bien, pero...\\x01será mejor ir con cuidado.\\x02",
-    "m4302.bin:1186": "#272F#6PHmm...\\x01parece que hará falta estar preparados.\\x02"
+    "m4302.bin:1186": "#272F#6PHmm...\\x01parece que hará falta estar preparados.\\x02",
+    "m4302.bin:1554": "\\x07\\x05Selecciona una opción\\x18\\x02",
+    "m4302.bin:1615": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m4302.bin:1868": "\\x07\\x05Selecciona una opción\\x18\\x02",
+    "m4302.bin:1914": "\\x07\\x05Selecciona una opción\\x18\\x02"
   }
 }

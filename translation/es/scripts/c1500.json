@@ -116,6 +116,11 @@
     "c1500.bin:20013": "#1714FVaya, también hay aquí...\\x02",
     "c1500.bin:20145": "#1710FSí, ¿con esto bastará?\\x02",
     "c1500.bin:20204": "#1711F¡Ahí está, ahí está!\\x02",
-    "c1500.bin:20324": "#1710FSí, ¿con esto bastará?\\x02"
+    "c1500.bin:20324": "#1710FSí, ¿con esto bastará?\\x02",
+    "c1500.bin:19522": "\\x07\\x05Recogiste leña.\\x02",
+    "c1500.bin:19675": "\\x07\\x05Recogiste leña.\\x02",
+    "c1500.bin:19884": "\\x07\\x05Recogiste leña.\\x02",
+    "c1500.bin:20075": "\\x07\\x05Recogiste leña.\\x02",
+    "c1500.bin:20254": "\\x07\\x05Recogiste leña.\\x02"
   }
 }

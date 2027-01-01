@@ -214,6 +214,14 @@
     "e1001.bin:34582": "#6PEl equipo retador, el equipo de Renne──\\x01acaba de conquistar\\x01la Batalla Difícil!\\x02",
     "e1001.bin:34668": "#6PEl equipo retador, el equipo de Renne──\\x01acaba de conquistar\\x01la Batalla Pesadilla!\\x02",
     "e1001.bin:34753": "\\x07\\x05#0W■■■■■■■■■■  Explicación de las reglas  ■■■■■■■■■■\\x01　Primera ronda, segunda ronda y ronda final――\\x01　Combatan y superen a los tres equipos de cada ronda.\\x01　Si son derrotados en combate, el torneo termina en ese momento.\\x01　\\x01　Al terminar cada combate,\\x01　el HP y el EP se recuperan por completo, así que luchen con todas sus fuerzas.\\x01　(※El CP se conserva.)\\x01■■■■■■■■■■■■■■■■■■■■■■■■■■■#20W\\x02",
-    "e1001.bin:35129": "\\x07\\x05#0W■■■■■■■■■■  Explicación de las reglas  ■■■■■■■■■■\\x01　Combatan contra cada equipo que se interponga\\x01　y superen todas las rondas sin contratiempos.\\x01　Si son derrotados en combate, el torneo termina en ese momento.\\x01　\\x01　Al terminar cada combate,\\x01　el HP y el EP se recuperan por completo, así que luchen con todas sus fuerzas.\\x01　(※El CP se conserva.)\\x01■■■■■■■■■■■■■■■■■■■■■■■■■■■#20W\\x02"
+    "e1001.bin:35129": "\\x07\\x05#0W■■■■■■■■■■  Explicación de las reglas  ■■■■■■■■■■\\x01　Combatan contra cada equipo que se interponga\\x01　y superen todas las rondas sin contratiempos.\\x01　Si son derrotados en combate, el torneo termina en ese momento.\\x01　\\x01　Al terminar cada combate,\\x01　el HP y el EP se recuperan por completo, así que luchen con todas sus fuerzas.\\x01　(※El CP se conserva.)\\x01■■■■■■■■■■■■■■■■■■■■■■■■■■■#20W\\x02",
+    "e1001.bin:3997": "【Participar】\\x01【Salir】\\x01",
+    "e1001.bin:4263": "★【Batalla Normal】\\x01★【Batalla Difícil】\\x01★【Batalla Pesadilla】\\x01",
+    "e1001.bin:4806": "★【Batalla Normal】\\x01★【Batalla Difícil】\\x01  【Batalla Pesadilla】\\x01",
+    "e1001.bin:5342": "★【Batalla Normal】\\x01★【Batalla Difícil】\\x01",
+    "e1001.bin:5731": "★【Batalla Normal】\\x01  【Batalla Difícil】\\x01",
+    "e1001.bin:6260": "【Iniciar】\u0001【　Ayuda　】\u0001【　Salir　】\u0001",
+    "e1001.bin:6480": "【Iniciar】\u0001【　Ayuda　】\u0001【　Salir　】\u0001",
+    "e1001.bin:6700": "【Iniciar】\u0001【　Ayuda　】\u0001【　Salir　】\u0001"
   }
 }

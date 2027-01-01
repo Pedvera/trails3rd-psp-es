@@ -95,6 +95,8 @@
     "m4111.bin:1506": "\\x07\\x05El dial de la estela brilla\\x01y hace aparecer un texto.\\x02",
     "m4111.bin:6926": "\\x07\\x05El dial de la estela brilla.\\x02",
     "m4111.bin:8101": "\\x07\\x05La estela de Piedra Ámbar no tiene nada grabado.\\x02",
-    "m4111.bin:15228": "\u0007\u0005Norte: Palacio de Elbe\u0001Oeste: puerta de Sentheim　 224 selge\u0001Este: puerta de Grüne　　 256 selge\u0002"
+    "m4111.bin:15228": "\u0007\u0005Norte: Palacio de Elbe\u0001Oeste: puerta de Sentheim　 224 selge\u0001Este: puerta de Grüne　　 256 selge\u0002",
+    "m4111.bin:5430": "Tocar el dial\\x01Dejarlo\\x01",
+    "m4111.bin:7009": "Tocar el dial\\x01Dejarlo\\x01"
   }
 }

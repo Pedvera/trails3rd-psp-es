@@ -17,6 +17,10 @@
     "m4113.bin:1976": "#1543F#6POh...\\x01parece el extremo del camino turístico de Elbe.\\x02",
     "m4113.bin:2047": "#065F#6P¿Esto es...?\\x01creo que cerca de la capital...\\x02",
     "m4113.bin:2113": "#1442F#6P...Un lugar hermoso...\\x02",
-    "m4113.bin:2146": "#1065F#6PEl camino turístico de Elbe...\\x01así que han recreado la zona\\x01cerca del palacio real de Liberl.\\x02\\x03#1063FYa que ellos lo prepararon,\\x01debe de haber algún truco.\\x02\\x03Primero exploremos todo\\x01el alcance al que podamos llegar.\\x02"
+    "m4113.bin:2146": "#1065F#6PEl camino turístico de Elbe...\\x01así que han recreado la zona\\x01cerca del palacio real de Liberl.\\x02\\x03#1063FYa que ellos lo prepararon,\\x01debe de haber algún truco.\\x02\\x03Primero exploremos todo\\x01el alcance al que podamos llegar.\\x02",
+    "m4113.bin:2617": "\\x07\\x05Selecciona una opción\\x18\\x02",
+    "m4113.bin:2678": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m4113.bin:2931": "\\x07\\x05Selecciona una opción\\x18\\x02",
+    "m4113.bin:2977": "\\x07\\x05Selecciona una opción\\x18\\x02"
   }
 }

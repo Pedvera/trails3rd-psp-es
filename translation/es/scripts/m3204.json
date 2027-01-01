@@ -138,6 +138,10 @@
     "m3204.bin:16485": "#067FJe, je...\\x01es cierto.\\x02",
     "m3204.bin:16536": "#1447FFufu... es cierto.\\x02",
     "m3204.bin:16581": "#263FEs cierto...\\x01puede que tengas razón.\\x02",
-    "m3204.bin:16629": "#1075F#6P...Volvamos a la ruta circular\\x01y comprobemos el último monumento.\\x02\\x03#1840FSeguramente estén grabadas las condiciones\\x01para entrar en la siguiente región.\\x02"
+    "m3204.bin:16629": "#1075F#6P...Volvamos a la ruta circular\\x01y comprobemos el último monumento.\\x02\\x03#1840FSeguramente estén grabadas las condiciones\\x01para entrar en la siguiente región.\\x02",
+    "m3204.bin:17272": "\\x07\\x05Selecciona una opción\\x18\\x02",
+    "m3204.bin:17333": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m3204.bin:17586": "\\x07\\x05Selecciona una opción\\x18\\x02",
+    "m3204.bin:17632": "\\x07\\x05Selecciona una opción\\x18\\x02"
   }
 }

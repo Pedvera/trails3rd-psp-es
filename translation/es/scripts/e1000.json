@@ -391,6 +391,22 @@
     "e1000.bin:62502": "\\x07\\x05Sujeto: código R3――\\x01Sigue con vida tras la prueba de conexión de fase 4.\\x02\\x01※No obstante, presenta flashbacks leves.\\x02",
     "e1000.bin:62617": "\\x07\\x05Sujeto: código R3――\\x01Logra comunicar su voluntad con 《Pater-Mater》.\\x02\\x03Se consulta con 《Sociedad》 la reanudación del desarrollo――\\x02\\x01El código R3 ya ha logrado pilotar la unidad real.\\x02\\x03Se consulta con 《Sociedad》 la reanudación del desarrollo――\\x02",
     "e1000.bin:62849": "\\x07\\x00#20YEpisode 『Informe del plan experimental de clase Gordias』　～Fin～\\x02",
-    "e1000.bin:62969": "\\x07\\x02Has obtenido 10000 mira\\x07\\x00.\\x02"
+    "e1000.bin:62969": "\\x07\\x02Has obtenido 10000 mira\\x07\\x00.\\x02",
+    "e1000.bin:1479": "【Intentar】\\x01【 Salir 】\\x01",
+    "e1000.bin:1572": "★【 Fácil 】\\x01★【Algo difícil】\\x01★【  Muy difícil  】\\x01★【Extremo】\\x01",
+    "e1000.bin:1789": "★【 Fácil 】\u0001★【Algo difícil】\u0001★【  Muy difícil  】\u0001　【Extremo】\u0001",
+    "e1000.bin:2006": "★【 Fácil 】\\x01★【Algo difícil】\\x01  【  Muy difícil  】\\x01",
+    "e1000.bin:2189": "★【 Fácil 】\\x01  【Algo difícil】\\x01",
+    "e1000.bin:2795": "【Iniciar】\u0001【　Ayuda　】\u0001【　Salir　】\u0001",
+    "e1000.bin:4305": "【Iniciar】\u0001【　Ayuda　】\u0001【　Salir　】\u0001",
+    "e1000.bin:5791": "【Iniciar】\u0001【　Ayuda　】\u0001【　Salir　】\u0001",
+    "e1000.bin:7315": "【Iniciar】\u0001【　Ayuda　】\u0001【　Salir　】\u0001",
+    "e1000.bin:14296": "【Iniciar】\u0001【　Ayuda　】\u0001【　Salir　】\u0001",
+    "e1000.bin:16074": "【Bajar dificultad e intentar】\\x01【Intentar sin cambiarla】\\x01【Salir】\\x01",
+    "e1000.bin:16390": "【Sí】\u0001【No】\u0001",
+    "e1000.bin:21955": "【Iniciar】\u0001【　Ayuda　】\u0001【　Salir　】\u0001",
+    "e1000.bin:25060": "【Bajar dificultad e intentar】\\x01【Intentar sin cambiarla】\\x01【Salir】\\x01",
+    "e1000.bin:25425": "【Sí】\\x01【No】\\x01",
+    "e1000.bin:57880": "\u0007\u0005Cargando#200W　＞　＞　＞　＞　＞　#20WListo\u0002"
   }
 }

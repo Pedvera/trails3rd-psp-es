@@ -95,6 +95,11 @@
     "m3203.bin:14841": "#1521FUfufu, yo también.\\x02\\x03#1536FQue vea mi crecimiento\\x01como primera discípula de bracer.\\x02",
     "m3203.bin:14951": "#1513F...Yo también.\\x02\\x03#1501FSeis años bajo su cuidado...\\x01quiero que vea cuánto\\x01he podido crecer.\\x02",
     "m3203.bin:15055": "#111F#6P...Gracias.\\x02\\x03#119FLo que se alza ante nosotros es supremo y máximo.\\x01Ningún truco dará resultado.\\x02\\x03#110FComo dijo el general,\\x01enfrentemos el destino\\x01¡con ánimo de jugárnoslo todo...!\\x02",
-    "m3203.bin:15222": "#1078F#6P¡Entendido!\\x02"
+    "m3203.bin:15222": "#1078F#6P¡Entendido!\\x02",
+    "m3203.bin:2259": "Usar la llave C-02\\x01No usar\\x01",
+    "m3203.bin:15690": "\\x07\\x05Selecciona una opción\\x18\\x02",
+    "m3203.bin:15751": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m3203.bin:16004": "\\x07\\x05Selecciona una opción\\x18\\x02",
+    "m3203.bin:16050": "\\x07\\x05Selecciona una opción\\x18\\x02"
   }
 }
