@@ -1,0 +1,25 @@
+{
+  "file": "r0201.bin",
+  "scope": "Peaceful weeks and visit to Parcel farm (eligible lines complete 17/25; 0 ruby, 0 chest and 8 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. All eligible dialogue/narration lines translated through r0201.bin:2320. Control codes preserved verbatim; page/line breaks preserved. Ruby, chest and empty lines left untranslated.",
+  "strings": {
+    "r0201.bin:508": "\u0018\u0007\u0000#35A#40W#-1Y　――#1YVarias semanas después.\u0005\u0002",
+    "r0201.bin:566": "\\x07\\x00Así pasaron unas semanas de paz......\\x02",
+    "r0201.bin:608": "\\x07\\x00Las heridas de Joshua sanaron, y se recuperó hasta poder caminar.\\x02",
+    "r0201.bin:660": "\\x07\\x00Estelle saltó de alegría\\x01y llevó a Joshua de aquí para allá para divertirse.\\x02",
+    "r0201.bin:739": "\\x07\\x00Pero poder moverse de nuevo significaba\\x01que debía dar una respuesta.\\x02",
+    "r0201.bin:828": "\\x07\\x00Se acercaba el momento de elegir......\\x02",
+    "r0201.bin:1219": "\\x07\\x05Granja de Parcel del Sur\\x02",
+    "r0201.bin:1263": "#1678F#12P¿Parcel............?\\x02\\x03#1676F¿La chica del pelo corto?\\x02",
+    "r0201.bin:1328": "#290F#6PSí, esta granja\\x01es la casa de Tio.\\x02\\x03Resulta que en casa de Tio hace poco......\\x02\\x03#291F¡nacieron\\x01bebés gemelos!\\x02",
+    "r0201.bin:1459": "#1677F#12P......Ya lo sabía.\\x01Tú no hacías más que alborotar por eso.\\x02\\x03#1671FYa fuiste a verlos un montón de veces.\\x01¿Todavía te parece novedad?\\x02",
+    "r0201.bin:1571": "#291F#6PNo, no es eso.\\x01¡Hoy vamos a ayudar en la granja todo el día!\\x02",
+    "r0201.bin:1662": "#290F#6PParece que ahora es justo la temporada de cosecha.\\x02\\x03Pero la tía Hanna no puede moverse,\\x01así que será más duro que de costumbre, ¿no?\\x02\\x03#291FHablamos con Elissa\\x01y decidimos ir a ayudar.\\x02",
+    "r0201.bin:1829": "#1677F#12P......Me parece una actitud\\x01muy loable, pero......\\x02\\x03#1675F¿Y por qué tengo que ir yo también......?\\x02",
+    "r0201.bin:1918": "#292F#6P¡No pongas pegas!\\x02\\x03¡Vamos, en marcha!\\x02",
+    "r0201.bin:2070": "#294F#6P#15AEsto también es “rehabilitación”,\\x01¡“rehabilitación”!\\x02",
+    "r0201.bin:2129": "#1677F#4P#15ASi vamos a hablar con precisión, se dice rehabilitación......\\x02",
+    "r0201.bin:2320": "\\x07\\x05Granja de Parcel del Sur\\x02"
+  }
+}
