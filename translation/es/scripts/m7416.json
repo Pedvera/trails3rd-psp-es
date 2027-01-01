@@ -1,0 +1,13 @@
+{
+  "file": "m7416.bin",
+  "scope": "Chest/item templates",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes and placeholders preserved verbatim.",
+  "strings": {
+    "m7416.bin:807": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7416.bin:1114": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7416.bin:1246": "Se obtuvo: \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m7416.bin:1307": "El cofre contiene \\x1f\\x01\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m7416.bin:1428": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+  }
+}

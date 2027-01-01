@@ -6,6 +6,13 @@
   "strings": {
     "m7413.bin:2222": "\\x07\\x05La puerta ya está cerrada.\\x02",
     "m7413.bin:2315": "\\x07\\x05Una fuerza misteriosa mana de su interior.\\x02",
-    "m7413.bin:2377": "Descansar aquí\\x01Salir\\x01"
+    "m7413.bin:2377": "Descansar aquí\\x01Salir\\x01",
+    "m7413.bin:915": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7413.bin:1048": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7413.bin:1181": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7413.bin:1488": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7413.bin:1620": "Se obtuvo: \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m7413.bin:1681": "El cofre contiene \\x1f\\x01\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m7413.bin:1802": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }
