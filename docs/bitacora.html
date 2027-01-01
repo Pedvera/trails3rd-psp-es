@@ -5,34 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bitácora — Trails 3rd ES</title>
   <meta name="description" content="Traducción fan al español de The Legend of Heroes: Trails in the Sky the 3rd (PSP). Avance, bitácora y guion abierto para revisión.">
-  <meta name="theme-color" content="#f3ecdd">
+  <meta name="theme-color" content="#000000">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/newsreader-normal-300_800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-tight-300_700-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
-<header class="site-header">
+<header class="site-header" data-od-id="topnav">
   <div class="wrap masthead">
     <a class="brand" href="index.html" aria-label="Trails 3rd ES, inicio">
       <span class="brand-mark" aria-hidden="true">T3</span>
       <span class="brand-text"><strong>Trails 3rd ES</strong><span>Traducción fan · PSP</span></span>
     </a>
     <nav class="nav-links" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="bitacora.html" aria-current="page">Bitácora</a><a href="guion.html">Guion</a><a href="colaborar.html">Colaborar</a></nav>
+    <a class="btn btn-primary btn-nav" href="colaborar.html">Reportar errata</a>
   </div>
 </header>
 <main id="contenido">
 
-<section class="page-head">
+<section class="page-hero" data-od-id="page-head">
   <div class="wrap">
     <p class="hero-kicker">Bitácora del proyecto</p>
     <h1>Avances, sin spoilers pesados.</h1>
     <p class="page-lead">Entradas breves sobre hitos de traducción, zonas del juego que se van cubriendo y capturas de cómo se ve el texto en pantalla. La bitácora se actualiza por día, no por cada tanda automática.</p>
-    <p class="notice"><strong>Nota:</strong> las capturas corresponden a pruebas locales con una ISO propia; el repositorio no incluye archivos del juego.</p>
+    <p class="dark-note"><strong>Nota:</strong> las capturas corresponden a pruebas locales con una ISO propia; el repositorio no incluye archivos del juego.</p>
   </div>
 </section>
-<section class="section section-tight">
+<section class="section section-ice" data-od-id="timeline">
   <div class="wrap-narrow timeline"><article class="blog-post" id="2027-01-01-avance">
   <header class="blog-head">
     <div class="post-meta"><span class="tag">Hito</span><time datetime="2027-01-01">1 de enero de 2027</time></div>
@@ -99,10 +100,11 @@
 </article></div>
 </section>
 </main>
-<footer class="site-footer">
+<footer class="site-footer" data-od-id="footer">
   <div class="wrap footer-grid">
     <div class="footer-colophon">
-      <p><strong>Trails 3rd ES</strong> · Traducción fan al español de <em>The Legend of Heroes: Trails in the Sky the 3rd</em> (PSP, ULJM05353 v1.01).</p>
+      <p class="footer-brand"><span class="brand-mark" aria-hidden="true">T3</span> Trails 3rd ES</p>
+      <p>Traducción fan al español de <em>The Legend of Heroes: Trails in the Sky the 3rd</em> (PSP, ULJM05353 v1.01).</p>
       <p>Proyecto abierto y sin fines de lucro. No se distribuye el juego: solo herramientas, documentación y traducción propia. Textos en <strong>CC BY-SA 4.0</strong>; código del toolkit base bajo MIT.</p>
       <p>Obra original © Nihon Falcom / XSEED Games. Proyecto no oficial, sin afiliación ni respaldo.</p>
     </div>
@@ -110,7 +112,7 @@
       <p><a href="https://github.com/Pedvera/trails3rd-psp-es" target="_blank" rel="noopener noreferrer">Repositorio en GitHub ↗</a></p>
       <p><a href="https://github.com/Pedvera/trails3rd-psp-es/issues" target="_blank" rel="noopener noreferrer">Issues / erratas ↗</a></p>
       <p><a href="colaborar.html">Cómo colaborar</a></p>
-      <p class="footer-updated"><small>Actualizado: 01/01/2027 01:05</small></p>
+      <p class="footer-updated">Actualizado: 01/01/2027 01:10</p>
     </div>
   </div>
 </footer>
