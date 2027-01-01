@@ -1,27 +1,27 @@
 {
-  "updated_at": "2027-01-01T12:44:55-03:00",
-  "updated_display": "01/01/2027 12:44 (-03:00)",
-  "translated_strings": 19614,
-  "translated_scripts": 302,
+  "updated_at": "2027-01-01T12:50:49-03:00",
+  "updated_display": "01/01/2027 12:50 (-03:00)",
+  "translated_strings": 19661,
+  "translated_scripts": 307,
   "total_spans": 23628,
   "total_files": 352,
-  "remaining_spans": 4014,
-  "pct_spans": 83.0,
-  "pct_scripts": 85.8,
+  "remaining_spans": 3967,
+  "pct_spans": 83.2,
+  "pct_scripts": 87.2,
   "by_prefix": [
     {
       "prefix": "m",
       "label": "Historia principal",
-      "strings": 3769,
+      "strings": 3788,
       "scripts": 92,
       "corpus_spans": 5774,
       "corpus_files": 115,
-      "pct": 65.3
+      "pct": 65.6
     },
     {
       "prefix": "t",
       "label": "Puertas y episodios",
-      "strings": 7546,
+      "strings": 7547,
       "scripts": 96,
       "corpus_spans": 8016,
       "corpus_files": 96,
@@ -30,7 +30,7 @@
     {
       "prefix": "u",
       "label": "Escenas",
-      "strings": 4470,
+      "strings": 4471,
       "scripts": 59,
       "corpus_spans": 5401,
       "corpus_files": 80,
@@ -39,11 +39,11 @@
     {
       "prefix": "c",
       "label": "Misiones y escenas",
-      "strings": 901,
-      "scripts": 21,
+      "strings": 907,
+      "scripts": 23,
       "corpus_spans": 1135,
       "corpus_files": 23,
-      "pct": 79.4
+      "pct": 79.9
     },
     {
       "prefix": "e",
@@ -57,29 +57,29 @@
     {
       "prefix": "p",
       "label": "Escenas",
-      "strings": 760,
+      "strings": 772,
       "scripts": 13,
       "corpus_spans": 818,
       "corpus_files": 13,
-      "pct": 92.9
+      "pct": 94.4
     },
     {
       "prefix": "r",
       "label": "Registros",
-      "strings": 400,
-      "scripts": 8,
+      "strings": 405,
+      "scripts": 9,
       "corpus_spans": 467,
       "corpus_files": 9,
-      "pct": 85.7
+      "pct": 86.7
     },
     {
       "prefix": "otros",
       "label": "Otros",
-      "strings": 0,
-      "scripts": 0,
+      "strings": 3,
+      "scripts": 2,
       "corpus_spans": 56,
       "corpus_files": 3,
-      "pct": 0.0
+      "pct": 5.4
     }
   ]
 }

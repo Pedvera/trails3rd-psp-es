@@ -1,6 +1,6 @@
 {
   "file": "p7000.bin",
-  "scope": "Phantasma recreates the Casa Aster (dialogue complete 172/192; 10 system/menu/UI notes, 1 chest placeholder and 9 empty lines pending)",
+  "scope": "Phantasma recreates the Casa Aster (dialogue complete 180/192; 2 menu lines, 1 chest placeholder and 9 empty lines pending)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through p7000.bin:21044. Control codes preserved verbatim; page/line breaks preserved. System/menu/UI notes, chest placeholders and empty lines left untranslated.",
   "strings": {
@@ -175,6 +175,14 @@
     "p7000.bin:20719": "#074F#5PHmm...\\x02\\x03#070F¿Será mejor que esperemos\\x01nosotros fuera?\\x02",
     "p7000.bin:20800": "#115F#5P...Padre Kevin.\\x02\\x03#110F¿Será mejor que esperemos\\x01nosotros fuera?\\x02",
     "p7000.bin:20940": "#1075F#2PNo...\\x01si es posible, vengan conmigo.\\x02\\x03#1840FEn cierto sentido,\\x01también es un asunto que les concierne.\\x02",
-    "p7000.bin:21044": "#1075F#2PNo...\\x01si es posible, vengan conmigo.\\x02\\x03#1840FEn cierto sentido,\\x01también es un asunto que les concierne.\\x02"
+    "p7000.bin:21044": "#1075F#2PNo...\\x01si es posible, vengan conmigo.\\x02\\x03#1840FEn cierto sentido,\\x01también es un asunto que les concierne.\\x02",
+    "p7000.bin:10848": "\\x07\\x05La puerta está cerrada con llave.\\x02",
+    "p7000.bin:11141": "\\x07\\x05La puerta está cerrada con llave.\\x02",
+    "p7000.bin:11528": "\\x07\\x05La puerta no se abre.\\x01Parece que ni siquiera tiene cerradura.\\x02",
+    "p7000.bin:12423": "\\x07\\x05La puerta no se abre.\\x01Parece que ni siquiera tiene cerradura.\\x02",
+    "p7000.bin:12814": "\\x07\\x05Hay un pozo.\\x01Parece que aún no está seco.\\x02",
+    "p7000.bin:13226": "\\x07\\x05Hay un pozo.\\x01Parece que aún no está seco.\\x02",
+    "p7000.bin:15728": "\\x07\\x05Ries registró su hábito.\\x02\\x03Entonces, del bolsillo del pecho,\\x01salió una vieja llave de latón.\\x02",
+    "p7000.bin:18484": "\\x07\\x05La puerta está cerrada con llave.\\x02"
   }
 }

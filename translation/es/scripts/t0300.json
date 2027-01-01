@@ -1,6 +1,6 @@
 {
   "file": "t0300.bin",
-  "scope": "Prologue: Joshua's childhood (dialogue complete 186/190; 1 system narration, 1 ruby and 2 empty lines pending)",
+  "scope": "Prologue: Joshua's childhood (dialogue complete 187/190; 1 ruby and 2 empty lines pending)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through t0300.bin:23574. Control codes preserved verbatim; page/line breaks preserved. System narration at t0300.bin:4051, ruby and empty lines left untranslated.",
   "strings": {
@@ -189,6 +189,7 @@
     "t0300.bin:23087": "#5P¡Guaaaah...!?\\x02",
     "t0300.bin:23185": "#1678F#6P¿Esa voz es... Estelle...?\\x02\\x03#1670FNo... ¿Le habrá pasado algo?\\x02",
     "t0300.bin:23288": "#1677F#6P(No, es ella.\\x01  Puede que solo se haya caído...)\\x02\\x03#1675F(No, pero...)\\x02\\x03........................\\x02\\x03#1676F(En cualquier caso...\\x01  ...ya no debería ser asunto mío...)\\x02\\x03(Pase lo que pase con esa niña,\\x01  ya no es asunto mío...)\\x02",
-    "t0300.bin:23574": "#1672F#6P#4S¡Maldición...!\\x02"
+    "t0300.bin:23574": "#1672F#6P#4S¡Maldición...!\\x02",
+    "t0300.bin:4051": "\\x07\\x05Estelle tendió una 『cochinilla』.\\x02"
   }
 }

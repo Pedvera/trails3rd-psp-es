@@ -1,6 +1,6 @@
 {
   "file": "m4111.bin",
-  "scope": "Episode: the mirror hideout and the sword maiden's trial (draft; 6 menu/UI lines, 5 ruby, 3 chest and 11 empty lines pending)",
+  "scope": "Episode: the mirror hideout and the sword maiden's trial (dialogue/narration complete 92/113; 2 menu/UI lines, 5 ruby, 3 chest and 11 empty lines pending)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Choice menus, ruby, chest placeholders and empty lines left untranslated.",
   "strings": {
@@ -91,6 +91,10 @@
     "m4111.bin:13061": "#112FMmm...\\x01¿Se te ocurre algo?\\x02",
     "m4111.bin:13178": "#1075F#6PBueno, viene de la\\x01«convicción» de la que hablaba.\\x02\\x03#1840FProbemos, pues.\\x01Volvamos enseguida a la base\\x01a traer a Ries.\\x02",
     "m4111.bin:13319": "#1075F#6PBueno, viene de la\\x01«convicción» de la que hablaba.\\x02\\x03#1840FProbemos, pues.\\x01Volvamos enseguida a la base\\x01a traer a Ries.\\x02",
-    "m4111.bin:14054": "#1065FSegún mi «convicción»,\\x01probablemente para avanzar\\x01haga falta traer a Ries...\\x02\\x03#1063FVolvamos por ahora a la base.\\x02"
+    "m4111.bin:14054": "#1065FSegún mi «convicción»,\\x01probablemente para avanzar\\x01haga falta traer a Ries...\\x02\\x03#1063FVolvamos por ahora a la base.\\x02",
+    "m4111.bin:1506": "\\x07\\x05El dial de la estela brilla\\x01y hace aparecer un texto.\\x02",
+    "m4111.bin:6926": "\\x07\\x05El dial de la estela brilla.\\x02",
+    "m4111.bin:8101": "\\x07\\x05La estela de Piedra Ámbar no tiene nada grabado.\\x02",
+    "m4111.bin:15228": "\u0007\u0005Norte: Palacio de Elbe\u0001Oeste: puerta de Sentheim　 224 selge\u0001Este: puerta de Grüne　　 256 selge\u0002"
   }
 }

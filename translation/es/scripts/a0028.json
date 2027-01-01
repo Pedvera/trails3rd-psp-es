@@ -1,0 +1,10 @@
+{
+  "file": "a0028.bin",
+  "scope": "Complete translatable dialogue/text (2 translated; 0 other, 3 menu, 0 chest, 0 ruby, 3 empty pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Eligible dialogue/text included; pending items are menus/system prompts, ruby, chests or empty lines.",
+  "strings": {
+    "a0028.bin:766": "\u0007\u0005#0W■■■■■■■■■■  Explicación de las reglas  ■■■■■■■■■■\u0001　Con el cañón automático que maneja Josette,\u0001　derriba a los enemigos y misiles que se acerquen.\u0001　Flechas / palanca analógica: apuntar\u0001　Botón △ / □　　　: acelerar / ralentizar la cámara\u0001　Botón ○　　　　　　　　: disparar (mantener para fuego continuo)\u0001　Botón R　　　　　　　　: zoom\u0001　Botón START　　　　　　: ajustes de cámara\u0001■■■■■■■■■■■■■■■■■■■■■■■■■■■#20W\u0002",
+    "a0028.bin:1202": "\u0007\u0005#0W■■■■■■■■■■  Explicación de las reglas  ■■■■■■■■■■\u0001　La munición del cañón automático es ilimitada,\u0001　pero disparar sin parar reduce la eficiencia de fuego.\u0001　Esta se recupera de forma natural al dejar de disparar.\u0001　\u0001　Si el HP del Lince llega a 0,\u0001　será fin de la partida, así que ten cuidado.\u0001　\u0001■■■■■■■■■■■■■■■■■■■■■■■■■■■#20W\u0002"
+  }
+}

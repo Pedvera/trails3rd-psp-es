@@ -1,0 +1,9 @@
+{
+  "file": "c2209.bin",
+  "scope": "Complete translatable dialogue/text (1 translated; 0 other, 0 menu, 0 chest, 0 ruby, 1 empty pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Eligible dialogue/text included; pending items are menus/system prompts, ruby, chests or empty lines.",
+  "strings": {
+    "c2209.bin:317": "\u0007\u0005 　　　¡Peligro!　　　\u0001※Prohibido el paso salvo al personal.\u0002"
+  }
+}

@@ -131,8 +131,8 @@ Actualizado: 2026-12-30
   - `r2101.json`: 93/99 (1 cofre, 5 vacías).
   - `r2200.json`: 92/103 (2 cofres, 11 vacías).
   - `p7010.json`: 29/30 (1 ruby).
-  - `m5610.json`: 68/138 (18 menús/UI, 22 cofres, 30 vacías).
-  - `m4111.json`: 88/113 (6 menús/UI, 5 ruby, 3 cofres, 11 vacías).
+  - `m5610.json`: 75/138 (diálogo completo; 11 menús/UI, 22 cofres y 30 vacías).
+  - `m4111.json`: 92/113 (diálogo y narración completos; 2 menús/UI, 5 ruby, 3 cofres y 11 vacías).
   - `t2412.json`: 25/25 (completo, sin pendientes).
   - `t3131.json`: 21/21 (completo, sin pendientes).
   - `t3110.json`: 24/24 (completo, sin pendientes).
@@ -148,7 +148,7 @@ Actualizado: 2026-12-30
   - `p0800.json`: 17/18 (1 ruby).
   - `t2131.json`: 20/22 (1 cartel fullwidth, 1 vacía).
   - `t0121.json`: 21/24 (1 menú, 1 cofre, 1 vacía).
-  - `u4203.json`: 17/22 (2 vacías, 3 menús/UI/santuario).
+  - `u4203.json`: 18/22 (diálogo completo; quedan 2 menús/UI y 2 vacías).
   - `u4250.json`: 17/21 (4 menús/UI).
   - `m7306.json`: 15/24 (3 cofres, 6 vacías).
   - `m5504.json`: 16/28 (4 menús/UI, 4 cofres, 4 vacías).
@@ -291,15 +291,15 @@ Actualizado: 2026-12-30
   - `m3204.json`: 135/158 (diálogo completo; quedan 9 cofres, 1 ruby, 9 vacías y 4 líneas de menú/UI: 3 avisos «Seleccione» y una lista fullwidth).
   - `m4303.json`: 127/136 (diálogo completo; quedan 1 menú fullwidth, 1 cofre, 5 ruby y 2 vacías).
   - `m5415.json`: 256/261 (diálogo completo; quedan 4 ruby y 1 vacía).
-  - `m7001.json`: 112/159 (diálogo completo; quedan 20 notas de sistema/tutorial/UI, 9 cofres, 1 ruby y 17 vacías).
+  - `m7001.json`: 120/159 (diálogo completo; quedan 12 notas de sistema/tutorial/UI, 9 cofres, 1 ruby y 17 vacías).
   - `m7309.json`: 124/137 (diálogo completo; quedan 5 notas de sistema/UI, 6 ruby y 2 vacías).
   - `m7408.json`: 478/497 (diálogo completo; quedan 7 notas de sistema/menú/desarrollo, 5 ruby y 7 vacías).
   - `c1500.json`: 113/123 (diálogo completo; quedan 5 mensajes de sistema y 5 vacías).
-  - `t0300.json`: 186/190 (diálogo completo; quedan 1 narración de sistema, 1 ruby y 2 vacías).
+  - `t0300.json`: 187/190 (diálogo completo; quedan 1 ruby y 2 vacías).
   - `c5400.json`: 28/28 (completo).
   - `c2219.json`: 29/29 (completo).
-  - `p7000.json`: 172/192 (diálogo completo; quedan 10 notas de sistema/menú/UI, 1 cofre y 9 vacías).
-  - `p0310.json`: 134/143 (diálogo completo; quedan 4 notas de sistema/UI, 1 cofre, 3 ruby y 1 vacía).
+  - `p7000.json`: 180/192 (diálogo completo; quedan 2 menús, 1 cofre y 9 vacías).
+  - `p0310.json`: 138/143 (diálogo completo; quedan 1 cofre, 3 ruby y 1 vacía).
   - `p7013.json`: 186/187 (diálogo completo; queda 1 vacía).
   - `p7011.json`: 131/131 (completo).
   - `u5100.json`: 100/120 (diálogo completo; quedan 12 notas de menú/UI, 1 cofre y 7 vacías).
@@ -331,7 +331,12 @@ Actualizado: 2026-12-30
   - `c0301.json`: 6/6 (completo).
   - `c4200.json`: 9/12 (diálogo completo; 1 menú fullwidth y 2 vacías).
   - `c1401.json`: 5/12 (narración completa; 1 ruby y 6 vacías).
-  - Total: **19614 cadenas** traducidas JP→ES neutro (302 scripts).
+  - `c5401.json`: 5/10 (diálogo y narración completos; 2 ruby, 1 cofre y 2 vacías).
+  - `r0100.json`: 5/7 (diálogo y narración completos; 2 vacías).
+  - `sub000.json`: 1/42 (aviso traducido; 1 menú, 39 cofres y 1 vacía).
+  - `c2209.json`: 1/2 (cartel traducido; 1 vacía).
+  - `a0028.json`: 2/8 (pantallas de reglas traducidas; 3 menús/UI y 3 vacías).
+  - Total: **19661 cadenas** traducidas JP→ES neutro (307 scripts).
   - **Sesión silenciosa 2026-12-27/28**: archivos nuevos `e0110`, `e0710`, `e0810`, `e0900`, `m3201` y ampliación de `e0710`; continuación 2026-12-28: `m3101` (58 cadenas), `m3112` (47), `m3100` (23), `m3102` (33), `m4110` (55), `m4112` (71), `m5505` (67), `m7005` (56), `m7107` (72), `m7100` (83), `m7200` (62), `m7400` (57), `m7407` (49), `m5615` (43), `m5503` (50), `t1101` (65), `p7012` (58), `m7202` (43), `t2402` (52), `t4404` (72), `t4145` (54), `t4152` (73), `t4221` (46), `t4122` (59), `t4130` (58), `t4131` (57), `t4104` (47), `t4110` (46), `t4143` (46), `t4135` (53), `t4111` (38), `t1500` (43), `t3201` (48), `t3200` (49), `t3100` (57), `t3119` (59), `t3133` (56), `t2600` (58), `t2800` (41), `t2400` (40), `t2330` (40), `t4132` (25), `t4120` (34), `t4138` (21), `t4151` (17), `t2812` (78), `t4105` (85), `t4142` (77), `t3130` (42), `u2610` (61), `t3116` (37), `t3115` (36), `t3111` (35), `m7106` (37), `m7105` (38), `u7002` (50), `c1600` (57), `c1400` (50), `c3101` (79), `u7003` (57), `u4204` (48), `u2501` (76), `c4203` (45), `c4201` (50), `c3110` (34), `m7300` (39), `c1602` (38), `r2201` (40), `r2202` (35), `c0302` (40), `m7002` (40) y `m5513` (36). Todos los borradores quedan pendientes de revisión humana.
   - **Sesión silenciosa 2026-12-29 (extendida hasta 06:00 -03) — cierre final (05:43 -03)**: 84 scripts y 4.843 cadenas en borrador JP→ES neutro, todos validados con `tools/check_es_batch.py` (0 problemas de códigos de control). Pendientes para revisión humana: ruby, cofres, cadenas vacías y elementos de UI/gráficos fuera de alcance.
   - **Sesión silenciosa 2026-12-29 (continuación hasta 00:00 -03) — tanda 18:20 -03**: nuevo `c1601.json` (39 cadenas; 21 cofres y 21 vacías pendientes); total 85 scripts y 4.882 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
@@ -616,6 +621,7 @@ Actualizado: 2026-12-30
   - **Continuación automática 2027-01-01 — tanda 12:33 -03**: completado el diálogo de `r1204.json` (+52 cadenas, 107/129; quedan 9 ruby, 1 cofre y 12 vacías); total 294 scripts y 19.523 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
   - **Continuación automática 2027-01-01 — tanda 12:38 -03**: nuevos `c3100.json` completo (27/27) y `r0201.json` (17/25; 8 vacías), +44 cadenas; total 296 scripts y 19.567 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
   - **Continuación automática 2027-01-01 — tanda 12:43 -03**: nuevos `c5408.json`, `r2100.json`, `r3403.json`, `c0301.json`, `c4200.json` y `c1401.json` (+47 cadenas); total 302 scripts y 19.614 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
+  - **Continuación automática 2027-01-01 — tanda 12:48 -03**: nuevos `c5401.json`, `r0100.json`, `sub000.json`, `c2209.json` y `a0028.json`, y completados textos pendientes traducibles en `m4111`, `m5610`, `m7001`, `p0310`, `p7000`, `t0300` y `u4203` (+47 cadenas); total 307 scripts y 19.661 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
   - **ISO de prueba generada (2026-12-29 05:43 -03)**: `python work\build_revision_iso.py` reconstruyó `work\prueba_revision.iso` con los 84 JSON de `translation/es/scripts`, la fuente española inyectada en `start.dat`/`sfont.itp` y verificación de lectura (`verified start.dat in ISO; sfont len 10170`). Tamaño: **1.666.207.744 bytes** (~1,66 GB, >1 GB). Se amplió el mapa de plegado local de `work\build_revision_iso.py` para símbolos decorativos (`♪`, `■`, `【】`, `○`, etc.) usados en los diálogos. La ISO es local y **no se commitea** (`work/` está ignorado por Git); no se tocó la ISO original.
 - **Fuente y atlas (verificado en PPSSPP)**:
   - `data_3rd/start.dat` es un paquete precargado con 144 entradas; el juego carga desde ahí `sfont.itp` (crudo) y `pspfont.dat` (comprimido con FALCOM3; descomprime idéntico a `system/pspfont.dat`). Editar solo `system/sfont.itp` no surte efecto.

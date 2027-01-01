@@ -1,6 +1,6 @@
 {
   "file": "p0310.bin",
-  "scope": "Finding a sealed stone and preparing the Arseille (dialogue complete 134/143; 4 system/UI notes, 1 chest placeholder, 3 ruby and 1 empty line pending)",
+  "scope": "Finding a sealed stone and preparing the Arseille (dialogue complete 138/143; 1 chest placeholder, 3 ruby and 1 empty line pending)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through p0310.bin:22734. Control codes preserved verbatim; page/line breaks preserved. System/UI notes, ruby, chest placeholders and empty lines left untranslated.",
   "strings": {
@@ -137,6 +137,10 @@
     "p0310.bin:22447": "#176F#6P...Entendido.\\x02",
     "p0310.bin:22556": "#172F#11P──¡Arseille, iniciar desaceleración!\\x02\\x03¡Al llegar al punto objetivo,\\x01entren en órbita circular!\\x02",
     "p0310.bin:22718": "Tripulación temporal",
-    "p0310.bin:22734": "\\x07\\x00#4S¡Sí, señora!\\x02"
+    "p0310.bin:22734": "\\x07\\x00#4S¡Sí, señora!\\x02",
+    "p0310.bin:18238": "\\x07\\x05......¡Ya te dije que\\x01no hace falta eso!\\x02",
+    "p0310.bin:18804": "\\x07\\x05¡No importa, sigue adelante!\\x02\\x03De todos modos, aunque los acompañe,\\x01no serviré de mucha ayuda en combate.\\x02\\x03Así que aquí\\x01me dejaré ver todo lo que pueda.\\x02",
+    "p0310.bin:18985": "\\x07\\x05Quê va, aunque no los derribe,\\x01puedo seguir distrayéndolos.\\x02\\x03Cuando llegue el momento, me retiraré\\x01y los alcanzaré.\\x02",
+    "p0310.bin:19196": "\\x07\\x05Je, ¡tú también!\\x02"
   }
 }

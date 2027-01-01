@@ -1,6 +1,6 @@
 {
   "file": "m7001.bin",
-  "scope": "Exploring the first region of Phantasma (dialogue complete 112/159; 20 system/tutorial/UI notes, 9 chest placeholders, 1 ruby and 17 empty lines pending)",
+  "scope": "Exploring the first region of Phantasma (dialogue complete 120/159; 12 system/tutorial/UI notes, 9 chest placeholders, 1 ruby and 17 empty lines pending)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through m7001.bin:17088. Control codes preserved verbatim; page/line breaks preserved. System/tutorial/UI notes, ruby, chest placeholders and empty lines left untranslated.",
   "strings": {
@@ -115,6 +115,14 @@
     "m7001.bin:16564": "#1067F#11PYa veo.\\x01Es sin duda una 『Regla』.\\x02\\x03#1065FPara abrir la 『Puerta』\\x01hay alguna condición...\\x02\\x03Y al entrar,\\x01aguarda una batalla\\x01llamada 『Prueba』...\\x02\\x03Si ganas, puedes ver algo llamado\\x01『Fragmento de memoria』\\x01y obtienes mira...\\x02\\x03#1060F──Resumiendo, ¿es algo así?\\x02",
     "m7001.bin:16828": "#560F#5PSí...\\x01Creo que es algo así.\\x02\\x03Aunque el 『Fragmento de memoria』 que vi\\x01parecía tener todavía una continuación...\\x02",
     "m7001.bin:16940": "#1065F#11PHmm...\\x02\\x03Si es así, puede que haya\\x01varios patrones.\\x02\\x03#1060Fsi vuelve a aparecer una puerta similar,\\x01convendría anotarla en el cuaderno.\\x02",
-    "m7001.bin:17088": "#1448F#2P...Sería mejor hacerlo.\\x02"
+    "m7001.bin:17088": "#1448F#2P...Sería mejor hacerlo.\\x02",
+    "m7001.bin:13715": "\\x07\\x05#2S#40WBienvenida seas......\\x02",
+    "m7001.bin:13758": "\u0007\u0005#40W　Tú, la muchacha de gran talento\u0001　　 para la tecnología orbal, tráela ante mí.\u0001#500W \u0001#40W　Entonces la 《Puerta》 se abrirá......\u0007\u0000\u0002",
+    "m7001.bin:14485": "\\x07\\x05#2S#40W          Así es......\\x01Esa muchacha es precisamente quien busco.\\x02",
+    "m7001.bin:14583": "\\x07\\x05#40W   Solo esa muchacha puede entrar......\\x01#500W \\x01#40W   Si no temes mi prueba,\\x01  atraviesa la puerta.\\x07\\x00\\x02",
+    "m7001.bin:16469": "\\x07\\x05Tita explicó a grandes rasgos lo ocurrido dentro de la puerta.\\x02",
+    "m7001.bin:18202": "\u0007\u0005#40W　Tú, la muchacha de gran talento\u0001　　　　para la tecnología orbal, tráela ante mí\u0001　　 junto con la llama feroz.\u0001#500W \u0001#40W　Entonces la 《Puerta》 se abrirá......\u0007\u0000\u0002",
+    "m7001.bin:18332": "\u0007\u0005#40W　Tú, la muchacha de gran talento\u0001　　 para la tecnología orbal, tráela ante mí.\u0001#500W \u0001#40W　Entonces la 《Puerta》 se abrirá......\u0007\u0000\u0002",
+    "m7001.bin:18953": "\\x07\\x05#40WCuando cumplas las condiciones necesarias,\\x01   ven ante mí.\\x01#500W \\x01#40WEntonces la 《Puerta》 se abrirá......\\x07\\x00\\x02"
   }
 }

@@ -1,6 +1,6 @@
 {
   "file": "u4203.bin",
-  "scope": "Phantasma: before entering the castle (draft; 2 empty lines, 3 menu/UI/shrine lines pending)",
+  "scope": "Phantasma: before entering the castle (dialogue complete 18/22; 2 menu/UI lines and 2 empty lines pending)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth sign/menu, chest placeholder and empty lines left untranslated.",
   "strings": {
@@ -20,6 +20,7 @@
     "u4203.bin:2754": "#1065F#5P...No.\\x01Si es posible, sería mejor\\x01traer a Julia.\\x02\\x03#1063FEstaba muy preocupada\\x01por la gente del castillo,\\x01y parece conocer bien el interior.\\x02",
     "u4203.bin:2897": "#560F#11PA-ah, ya veo...\\x01Tiene sentido.\\x02",
     "u4203.bin:2947": "#1448F#5PSi vamos a traerla,\\x01volvamos primero a la «Base».\\x02",
-    "u4203.bin:3524": "#1063F#6P(...Antes de entrar al castillo,\\x01  traigamos a Julia.)\\x02\\x03(Estaba muy preocupada,\\x01  y parece conocer bien el interior.)\\x02"
+    "u4203.bin:3524": "#1063F#6P(...Antes de entrar al castillo,\\x01  traigamos a Julia.)\\x02\\x03(Estaba muy preocupada,\\x01  y parece conocer bien el interior.)\\x02",
+    "u4203.bin:4202": "\u0007\u0005#40W　　　Tú, espada guardiana del palacio real,\u0001　 junto con la espada firme que sirve a la casa real,\u0001　　 tráela ante mí.\u0001#500W \u0001#40W　Entonces la 《Puerta》 se abrirá......\u0007\u0000\u0002"
   }
 }

@@ -1,0 +1,13 @@
+{
+  "file": "c5401.bin",
+  "scope": "Complete translatable dialogue/text (5 translated; 0 other, 0 menu, 1 chest, 2 ruby, 2 empty pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Eligible dialogue/text included; pending items are menus/system prompts, ruby, chests or empty lines.",
+  "strings": {
+    "c5401.bin:750": "#850F#6PFufu, parece que el ruido de fuera\\x01no se oye hasta aquí dentro.\\x02\\x03#853FMejor así,\\x01si no, no cumpliría su función.\\x02",
+    "c5401.bin:2031": "#855F#6P......Por cierto.\\x02\\x03Tampoco es que yo pueda criticar\\x01a los demás, pero──\\x02",
+    "c5401.bin:2210": "#854F#6P──No sé quién serás,\\x01pero ¿no crees que ya basta de mirar a escondidas?\\x02",
+    "c5401.bin:2312": "\u0007\u0000#20YEpisode 『El Proyecto Llama Fantasma』　～Fin～\u0002",
+    "c5401.bin:2473": "\\x07\\x02Has obtenido 30000 mira\\x07\\x00.\\x02"
+  }
+}

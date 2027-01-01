@@ -1,6 +1,6 @@
 {
   "file": "m5610.bin",
-  "scope": "Episode: the inverted factory of the Society (draft; 18 menu/UI lines, 22 chest lines and 30 empty lines pending)",
+  "scope": "Episode: the inverted factory of the Society (dialogue complete 75/138; 11 menu/UI lines, 22 chest lines and 30 empty lines pending)",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Ruby none; fullwidth menu/UI lines, chest placeholders and empty lines left untranslated.",
   "strings": {
@@ -71,6 +71,13 @@
     "m5610.bin:17201": "#070F#11PJa, ja...\\x01qué ocurrencia tan rebuscada.\\x02",
     "m5610.bin:17262": "#1505F#11PQué detalle tan cuidado...\\x02",
     "m5610.bin:17315": "#1007F#11PDe verdad...\\x01qué minuciosidad tan innecesaria.\\x02",
-    "m5610.bin:17380": "#261F#11PUfufu, ese tipo de juego,\\x01a Renne no le disgusta.\\x02"
+    "m5610.bin:17380": "#261F#11PUfufu, ese tipo de juego,\\x01a Renne no le disgusta.\\x02",
+    "m5610.bin:19063": "\\x07\\x05La reja está firmemente cerrada.\\x02",
+    "m5610.bin:19166": "\\x07\\x05La puerta está bloqueada.\\x02",
+    "m5610.bin:19332": "\\x07\\x05La puerta está bloqueada.\\x02",
+    "m5610.bin:19498": "\\x07\\x05La puerta está bloqueada.\\x02",
+    "m5610.bin:19664": "\\x07\\x05La puerta está bloqueada.\\x02",
+    "m5610.bin:20773": "\\x07\\x05#40W     El camino ya está abierto......\\x01#500W \\x01#40WAtraviesa la 《Puerta》.\\x07\\x00\\x02",
+    "m5610.bin:20855": "\u0007\u0005#40W Tú que deseas atravesar la 《Puerta》......\u0001　Más allá te espera una prueba.\u0001#500W \u0001#40W　　 Si estás dispuesto a afrontarla,\u0001atraviesa la 《Puerta》.\u0007\u0000\u0002"
   }
 }
