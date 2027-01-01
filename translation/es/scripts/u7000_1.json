@@ -527,6 +527,10 @@
     "u7000_1.bin:62913": "#413F#5PUf......bueno, no queda otra.\\x02",
     "u7000_1.bin:62951": "#1078F#6P¡Bien!\\x01Cuento otra vez con ustedes.\\x02",
     "u7000_1.bin:63003": "#1448F#6P...Cuando estemos listos,\\x01volvamos a la capital.\\x02\\x03Puede que la liberación de Joshua\\x01haya provocado algún cambio.\\x02",
-    "u7000_1.bin:63128": "#1500F#12PEntendido.\\x02"
+    "u7000_1.bin:63128": "#1500F#12PEntendido.\\x02",
+    "u7000_1.bin:1426": "\\x07\\x00  The Garden of Recluse\\x01      (Jardín del Ermitaño)     \\x18\\x02",
+    "u7000_1.bin:9282": "\\x07\\x02#56Isepith de tierra ×50\\x01\\x07\\x02#57Isepith de agua ×50\\x01\\x07\\x02#58Isepith de fuego ×50\\x01\\x07\\x02#59Isepith de viento ×50\\x01\\x07\\x02#62Isepith de tiempo ×50\\x01\\x07\\x02#60Isepith de espacio ×50\\x01\\x07\\x02#61Isepith de ilusión ×50\\x01\\x07\\x00Los obtuve como\\x01fragmentos de cuarzo roto.\\x02",
+    "u7000_1.bin:13039": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "u7000_1.bin:16765": "\\x07\\x05※Ya puedes usar el 『Cuaderno de la Copa Estelar』.\\x01　En este cuaderno puedes consultar los sucesos de la historia\\x01　y explicaciones detalladas sobre el orbment.\\x02\\x03※Cómo abrir el Cuaderno de la Copa Estelar: en la pantalla de campamento,\\x01　usa 『Cuaderno de la Copa Estelar』 desde la categoría [Libros]\\x01　de la pestaña [Items], o pulsa #4C『△ + dirección izquierda』#5C para verlo.\\x02"
   }
 }

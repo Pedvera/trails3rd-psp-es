@@ -42,6 +42,23 @@
     "c1601.bin:6207": "#1742F#12P¿Y yo qué sé?\\x02",
     "c1601.bin:6257": "#1767F#6PEl siguiente...\\x01Al siguiente lo despacho en un santiamén.\\x02",
     "c1601.bin:6339": "#1743F#12P¡O-oye, Rocco!\\x02",
-    "c1601.bin:6373": "#1753F#12PUf, ya se le ha subido\\x01la sangre a la cabeza del todo.\\x02"
+    "c1601.bin:6373": "#1753F#12PUf, ya se le ha subido\\x01la sangre a la cabeza del todo.\\x02",
+    "c1601.bin:6759": "Se obtuvo: \\x1fa\\x01\\x07\\x00.\\x02",
+    "c1601.bin:6820": "El cofre contiene \\x1fa\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fa\\x01\\x07\\x00.\\x02",
+    "c1601.bin:6941": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "c1601.bin:7255": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "c1601.bin:7387": "Se obtuvo: \\x1fn\\x01\\x07\\x00.\\x02",
+    "c1601.bin:7448": "El cofre contiene \\x1fn\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fn\\x01\\x07\\x00.\\x02",
+    "c1601.bin:7569": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "c1601.bin:7701": "Se obtuvo: \\x1f\\x07\\x02\\x07\\x00.\\x02",
+    "c1601.bin:7762": "El cofre contiene \\x1f\\x07\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x07\\x02\\x07\\x00.\\x02",
+    "c1601.bin:7883": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "c1601.bin:8015": "Se obtuvo: \\x1f\\x07\\x02\\x07\\x00.\\x02",
+    "c1601.bin:8076": "El cofre contiene \\x1f\\x07\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x07\\x02\\x07\\x00.\\x02",
+    "c1601.bin:8197": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "c1601.bin:8329": "Se obtuvo: \\x1f\\x05\\x02\\x07\\x00.\\x02",
+    "c1601.bin:8390": "El cofre contiene \\x1f\\x05\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x05\\x02\\x07\\x00.\\x02",
+    "c1601.bin:8511": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "c1601.bin:8643": "Se obtuvo: \\x1f\\x07\\x02\\x07\\x00.\\x02"
   }
 }

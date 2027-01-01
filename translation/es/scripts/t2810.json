@@ -6,6 +6,7 @@
   "strings": {
     "t2810.bin:461": "#047F…………………………\\x02",
     "t2810.bin:495": "#047F…………………………\\x02\\x03No tengo asuntos pendientes.\\x02",
-    "t2810.bin:581": "\\x07\\x05Está cerrado con llave.\\x02"
+    "t2810.bin:581": "\\x07\\x05Está cerrado con llave.\\x02",
+    "t2810.bin:333": "\u0007\u0005　　¡Mantén\u0001　　el\u0001　　pasillo\u0001　　en\u0001　　silencio!\u0001　　Departamento\u0001　　de\u0001　　Orientación\u0001　　Estu-\u0001　　diantil\u0002"
   }
 }

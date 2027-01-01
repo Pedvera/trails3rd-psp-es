@@ -20,6 +20,9 @@
     "u5111.bin:4630": "#5P#40W...Eh... ¿qué será?\\x01............Me sale sudor de los ojos...\\x02",
     "u5111.bin:4703": "Voz de Gilbert",
     "u5111.bin:4718": "#5P#40WNo estoy llorando... no estoy llorando...\\x02\\x03Ugh... mastic...\\x01...hip, hip... ñam, ñam...\\x02",
-    "u5111.bin:3684": "\\x07\\x05Selecciona una opción.\\x18\\x02"
+    "u5111.bin:3684": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u5111.bin:3745": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "u5111.bin:3998": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u5111.bin:4044": "\\x07\\x05Selecciona una opción.\\x18\\x02"
   }
 }

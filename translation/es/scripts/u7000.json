@@ -1,0 +1,16 @@
+{
+  "file": "u7000.bin",
+  "scope": "Visible menu/system/UI prompts",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim.",
+  "strings": {
+    "u7000.bin:3352": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u7000.bin:3689": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u7000.bin:3740": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u7000.bin:3836": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u7000.bin:4362": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u7000.bin:4413": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u7000.bin:3413": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "u7000.bin:3897": "Liberar la piedra sellada\\x01Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
+  }
+}
