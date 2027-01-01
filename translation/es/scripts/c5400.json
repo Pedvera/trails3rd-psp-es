@@ -1,0 +1,23 @@
+{
+  "file": "c5400.bin",
+  "scope": "Gilbert and Campanella at the cathedral (partial draft 15/28; continues at c5400.bin:3675; 13 dialogue lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 15 eligible lines through c5400.bin:3644; next untranslated dialogue line is c5400.bin:3675. Control codes preserved verbatim; page/line breaks preserved.",
+  "strings": {
+    "c5400.bin:1484": "#1224F#6P¿Q-qué es eso...?\\x02\\x03¡¿Qué demonios es eso?!\\x02",
+    "c5400.bin:1667": "#1227F#6PP-pero...\\x01¡Íbamos a usar esa ciudad flotante\\x01para dominar Liberl!\\x02\\x03Es más, ¡hasta todo el continente...!\\x02\\x03#1225F¡E-esto no es\\x01lo que nos dijeron!\\x02",
+    "c5400.bin:1847": "#1224F#6P...N-no, espera.\\x02\\x03Si lo pienso bien...\\x01yo solo me lo imaginaba,\\x01nunca se dijo ni una palabra de eso...\\x02",
+    "c5400.bin:1985": "#1227F#3S#6P¡Waaaaah!#2S\\x02",
+    "c5400.bin:2261": "Gilbert",
+    "c5400.bin:2272": "#1228F#6P#30WY-ya no puedo más...\\x02\\x03Esos me escapan,\\x01la señorita Campanella me acosa...\\x02\\x03Y encima, esto...\\x01acaba en un resultado incomprensible...\\x02",
+    "c5400.bin:2432": "Gilbert",
+    "c5400.bin:2443": "#1224F#6P#15AY-yo...\\x05\\x02",
+    "c5400.bin:2506": "Gilbert",
+    "c5400.bin:2517": "#1227F#6P#25A#3S¿¡Qué hemos estado haciendo\\x01todo este tiempo...!?#2S\\x02",
+    "c5400.bin:3200": "#5P¡S-señorita Campanella!\\x02",
+    "c5400.bin:3229": "#5P¡¿E-está bien?!\\x02",
+    "c5400.bin:3370": "#853F#11PUfufu, buen trabajo.\\x02\\x03#850FPero trabajar hasta en un momento así,\\x01¿no es ser demasiado serios?\\x02\\x03#851FVaya, ¡afuera está increíble!\\x02\\x03No es una vista que se pueda ver\\x01ni pagando millones de mira.\\x02\\x03#854FCreo que aún están a tiempo,\\x01¿por qué no van a echar un vistazo?\\x02",
+    "c5400.bin:3613": "#5P¡D-de ninguna manera!\\x02",
+    "c5400.bin:3644": "#5PE-eso no es posible...\\x02"
+  }
+}
