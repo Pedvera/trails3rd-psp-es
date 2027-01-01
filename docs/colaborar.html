@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Colaborar — Trails 3rd ES</title>
   <meta name="description" content="Cómo revisar y reportar erratas de la traducción al español de Trails in the Sky the 3rd.">
-  <meta name="theme-color" content="#100d15">
-  <script>document.documentElement.classList.add("js");</script>
+  <meta name="theme-color" content="#f3ecdd">
+  <link rel="preload" href="assets/fonts/newsreader-normal-300_800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="read-progress" id="read-progress" aria-hidden="true"></div>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="site-header">
-  <div class="wrap nav">
+  <div class="wrap masthead">
     <a class="brand" href="index.html" aria-label="Trails 3rd ES, inicio">
       <span class="brand-mark" aria-hidden="true">T3</span>
       <span class="brand-text"><strong>Trails 3rd ES</strong><span>Traducción fan · PSP</span></span>
@@ -24,16 +24,16 @@
 <main id="contenido">
 
 <section class="page-head">
-  <div class="wrap reveal">
-    <span class="eyebrow">Revisión humana</span>
+  <div class="wrap">
+    <p class="hero-kicker">Revisión humana</p>
     <h1>Tu mirada también traduce.</h1>
-    <p>La traducción está en borrador y necesita hablantes nativos de español que lean, marquen dudas y propongan mejores formas de decir las cosas. No hace falta saber programar ni conocer el juego de memoria.</p>
-    <div class="notice"><span class="notice-dot" aria-hidden="true"></span><span>Estado actual: <strong>15.037 cadenas</strong> en 280 scripts, todas pendientes de revisión humana (63.6% del corpus).</span></div>
+    <p class="page-lead">La traducción está en borrador y necesita hablantes nativos de español que lean, marquen dudas y propongan mejores formas de decir las cosas. No hace falta saber programar ni conocer el juego de memoria.</p>
+    <p class="notice"><strong>Estado actual:</strong> 15.087 cadenas en 280 scripts, todas pendientes de revisión humana (63.9% del corpus).</p>
   </div>
 </section>
-<section class="section" style="padding-top:1rem">
-  <div class="wrap two-col prose">
-    <div>
+<section class="section section-tight">
+  <div class="wrap two-col">
+    <div class="prose">
       <h2>Cómo reportar una errata</h2>
       <p>La forma más rápida es abrir el <a href="guion.html">visor de guion</a>, buscar el archivo o la frase y usar <strong>“Reportar esta línea”</strong>. Eso abre un issue de GitHub con el archivo, la clave y el texto actual ya cargados.</p>
       <p>Si preferís escribirlo acá, completá el formulario de la derecha: se arma un issue nuevo con el formato de errata. Podés adjuntar una captura en el mismo issue si hace falta.</p>
@@ -51,21 +51,21 @@
         <li><strong>QA en emulador/PSP:</strong> reportar textos cortados, códigos visibles o errores de pantalla.</li>
         <li><strong>Herramientas:</strong> mejorar validadores, fuente o builder; ver <a href="https://github.com/Pedvera/trails3rd-psp-es/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.</li>
       </ul>
-      <div class="notice"><span class="notice-dot" aria-hidden="true"></span><span><strong>Regla del proyecto:</strong> no subas ISO, ROM, ejecutables, assets originales ni el corpus japonés completo. Solo documentación, herramientas y texto traducido propio.</span></div>
+      <p class="notice"><strong>Regla del proyecto:</strong> no subas ISO, ROM, ejecutables, assets originales ni el corpus japonés completo. Solo documentación, herramientas y texto traducido propio.</p>
     </div>
-    <div class="panel report-form">
-      <h2 style="margin:0 0 .2rem">Preparar reporte</h2>
+    <div class="report-sheet">
+      <h2>Preparar reporte</h2>
       <p class="form-note">Se abre GitHub con el título y el cuerpo del issue ya escritos. Vas a poder revisarlos antes de enviarlos.</p>
       <form id="report-form">
         <div class="field"><label for="report-file">Archivo</label><input id="report-file" name="report-file" type="text" placeholder="m5513.bin" autocomplete="off"></div>
         <div class="field"><label for="report-key">Clave / línea</label><input id="report-key" name="report-key" type="text" placeholder="m5513.bin:2913 (opcional)" autocomplete="off"></div>
         <div class="field"><label for="report-current">Texto actual</label><textarea id="report-current" name="report-current" placeholder="Pegá la línea que querés corregir"></textarea></div>
         <div class="field"><label for="report-proposal">Corrección propuesta</label><textarea id="report-proposal" name="report-proposal" placeholder="Escribí tu propuesta o describí el problema"></textarea></div>
-        <div style="display:flex;gap:.6rem;flex-wrap:wrap;align-items:center">
+        <div class="form-actions">
           <button class="btn btn-primary" type="submit">Abrir issue en GitHub ↗</button>
-          <a class="btn btn-ghost" href="https://github.com/Pedvera/trails3rd-psp-es/issues" target="_blank" rel="noopener noreferrer">Ver issues existentes ↗</a>
+          <a class="btn btn-text" href="https://github.com/Pedvera/trails3rd-psp-es/issues" target="_blank" rel="noopener noreferrer">Ver issues existentes ↗</a>
         </div>
-        <p class="form-note">¿Preferís GitHub directamente? <a href="https://github.com/Pedvera/trails3rd-psp-es/issues/new/choose" target="_blank" rel="noopener noreferrer">Crear issue en blanco ↗</a></p>
+        <p class="form-note form-note-end">¿Preferís GitHub directamente? <a href="https://github.com/Pedvera/trails3rd-psp-es/issues/new/choose" target="_blank" rel="noopener noreferrer">Crear issue en blanco ↗</a></p>
       </form>
     </div>
   </div>
@@ -73,16 +73,16 @@
 </main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
-    <div>
-      <p><strong style="color:var(--cream)">Trails 3rd ES</strong> · Traducción fan al español de <em>The Legend of Heroes: Trails in the Sky the 3rd</em> (PSP, ULJM05353 v1.01).</p>
+    <div class="footer-colophon">
+      <p><strong>Trails 3rd ES</strong> · Traducción fan al español de <em>The Legend of Heroes: Trails in the Sky the 3rd</em> (PSP, ULJM05353 v1.01).</p>
       <p>Proyecto abierto y sin fines de lucro. No se distribuye el juego: solo herramientas, documentación y traducción propia. Textos en <strong>CC BY-SA 4.0</strong>; código del toolkit base bajo MIT.</p>
       <p>Obra original © Nihon Falcom / XSEED Games. Proyecto no oficial, sin afiliación ni respaldo.</p>
     </div>
-    <div>
+    <div class="footer-links">
       <p><a href="https://github.com/Pedvera/trails3rd-psp-es" target="_blank" rel="noopener noreferrer">Repositorio en GitHub ↗</a></p>
       <p><a href="https://github.com/Pedvera/trails3rd-psp-es/issues" target="_blank" rel="noopener noreferrer">Issues / erratas ↗</a></p>
       <p><a href="colaborar.html">Cómo colaborar</a></p>
-      <p><small>Actualizado: 01/01/2027 00:40</small></p>
+      <p class="footer-updated"><small>Actualizado: 01/01/2027 00:45</small></p>
     </div>
   </div>
 </footer>

@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Trails 3rd ES — Traducción al español</title>
   <meta name="description" content="Traducción fan al español de The Legend of Heroes: Trails in the Sky the 3rd (PSP). Avance, bitácora y guion abierto para revisión.">
-  <meta name="theme-color" content="#100d15">
-  <script>document.documentElement.classList.add("js");</script>
+  <meta name="theme-color" content="#f3ecdd">
+  <link rel="preload" href="assets/fonts/newsreader-normal-300_800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="read-progress" id="read-progress" aria-hidden="true"></div>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="site-header">
-  <div class="wrap nav">
+  <div class="wrap masthead">
     <a class="brand" href="index.html" aria-label="Trails 3rd ES, inicio">
       <span class="brand-mark" aria-hidden="true">T3</span>
       <span class="brand-text"><strong>Trails 3rd ES</strong><span>Traducción fan · PSP</span></span>
@@ -24,177 +24,191 @@
 <main id="contenido">
 
 <section class="hero">
-  <div class="hero-bg" aria-hidden="true"><img src="assets/arte/taller-gemini.jpg" alt=""></div>
   <div class="wrap hero-grid">
-    <div class="hero-enter">
-      <span class="eyebrow">Fan translation · japonés → español</span>
-      <h1>Trails in the Sky the 3rd,<br>en español.</h1>
+    <div class="hero-copy">
+      <p class="hero-kicker">Fan translation · japonés → español</p>
+      <h1>Trails in the Sky the 3rd,<br><em>en español.</em></h1>
       <p class="hero-lead">Un proyecto abierto para traducir al español neutro el tercer capítulo de la trilogía de Liberl en PSP. Acá podés seguir el avance, leer la bitácora y revisar el borrador completo del guion.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="guion.html">Explorar el guion →</a>
-        <a class="btn" href="colaborar.html">Reportar una errata</a>
+        <a class="btn btn-text" href="colaborar.html">Reportar una errata →</a>
       </div>
-      <div class="notice"><span class="notice-dot" aria-hidden="true"></span><span><strong>Borrador abierto:</strong> todos los textos son borradores asistidos por IA y quedan pendientes de revisión humana. Tu ojo crítico es parte del proceso.</span></div>
+      <p class="notice"><strong>Borrador abierto:</strong> todos los textos son borradores asistidos por IA y quedan pendientes de revisión humana. Tu ojo crítico es parte del proceso.</p>
     </div>
-    <aside class="panel progress-card" aria-label="Progreso global">
-      <div class="ring" role="img" aria-label="Avance global: 63.6%">
-        <svg viewBox="0 0 240 240" aria-hidden="true">
-          <circle class="ring-track" cx="120" cy="120" r="104"></circle>
-          <circle class="ring-fill" cx="120" cy="120" r="104" stroke-dasharray="653.45" stroke-dashoffset="237.86" style="--ring-circ:653.45;--target-offset:237.86"></circle>
-        </svg>
-        <div class="ring-label"><span class="ring-pct">63.6%</span><span class="ring-sub">del corpus</span></div>
+    <figure class="hero-proof">
+      <div class="proof-frame">
+        <img src="assets/capturas/prologo-01.png" width="960" height="540" alt="Prueba local del prólogo: el Anfitrión dice «Hace diez años, un día como hoy, nuestra empresa Conrad…» en español.">
       </div>
-      <div class="progress-meta">
-        <div><strong>15.037</strong>cadenas traducidas</div>
-        <div><strong>280 / 352</strong>scripts iniciados</div>
-      </div>
-      <p class="muted" style="margin:0;font-size:.76rem">Actualizado: 01/01/2027 00:40 (-03:00)</p>
-    </aside>
+      <figcaption><span>Prueba de pantalla</span> Prólogo · diálogo del Anfitrión en una ISO de prueba</figcaption>
+    </figure>
   </div>
   <div class="wrap">
-    <div class="stat-grid reveal" aria-label="Resumen de avance">
-      <div class="panel stat"><span class="stat-value">15.037</span><span class="stat-label">Cadenas en borrador</span><span class="stat-note">100% pendiente de revisión humana</span></div>
-      <div class="panel stat"><span class="stat-value">280 <small style="font-size:.55em;color:var(--muted)">de 352</small></span><span class="stat-label">Scripts iniciados</span><span class="stat-note">79.5% del total de archivos</span></div>
-      <div class="panel stat"><span class="stat-value">8.591</span><span class="stat-label">Spans restantes</span><span class="stat-note">sobre 23.628 del corpus</span></div>
-      <div class="panel stat"><span class="stat-value">63.6%</span><span class="stat-label">Avance global</span><span class="stat-note">medido sobre spans del guion</span></div>
-    </div>
+    <dl class="ledger" aria-label="Resumen de avance">
+      <div class="ledger-item ledger-main">
+        <dt>Avance global</dt>
+        <dd><span class="numeral">63.9%</span><span class="ledger-note">del corpus, medido sobre spans del guion</span></dd>
+      </div>
+      <div class="ledger-item">
+        <dt>Cadenas traducidas</dt>
+        <dd><span class="numeral">15.087</span><span class="ledger-note">100% en borrador, pendientes de revisión humana</span></dd>
+      </div>
+      <div class="ledger-item">
+        <dt>Scripts iniciados</dt>
+        <dd><span class="numeral">280 <small>/ 352</small></span><span class="ledger-note">79.5% del total de archivos</span></dd>
+      </div>
+      <div class="ledger-item">
+        <dt>Spans restantes</dt>
+        <dd><span class="numeral">8.541</span><span class="ledger-note">sobre 23.628 spans del corpus</span></dd>
+      </div>
+    </dl>
   </div>
 </section>
 
-<section class="section" style="padding-top:2.4rem">
+<section class="section" id="taller">
   <div class="wrap">
-    <div class="atelier reveal">
-      <figure class="atelier-figure">
-        <img src="assets/arte/mapa-gemini.jpg" alt="Mapa antiguo dibujado a mano con brújula de latón, sello de lacre, pluma y tintero sobre terciopelo borgoña" loading="lazy">
-        <figcaption>El taller de traducción: mapa de trabajo generado con Gemini para el sitio; no es una captura del juego.</figcaption>
+    <div class="section-head">
+      <h2>Cómo se traduce</h2>
+      <p>Cada tanda elige un script, traduce sus cadenas, valida los códigos de control y deja el borrador listo para que alguien lo revise.</p>
+    </div>
+    <div class="workshop">
+      <figure class="workshop-shot">
+        <img src="assets/capturas/prologo-02.png" width="960" height="540" alt="Prueba local del prólogo: el Caballero Enmascarado dice «Desde luego, por su historial, es todo un personaje.» en español." loading="lazy">
+        <figcaption>Prueba local · Prólogo · diálogo del Caballero Enmascarado</figcaption>
       </figure>
-      <div class="atelier-side">
-        <blockquote class="pull-quote">«Cada tanda elige un script, traduce sus cadenas, valida los códigos de control y deja el borrador listo para que alguien lo revise.»<footer>El proceso detrás del contador</footer></blockquote>
-        <figure class="atelier-mini">
-          <img src="assets/arte/taller-gemini.jpg" alt="Escritorio nocturno con monitor CRT retro mostrando código, consola portátil, libros y una lámpara cálida" loading="lazy">
-          <figcaption>Del texto extraído al borrador revisable. Imagen generada con Gemini para el sitio.</figcaption>
-        </figure>
-        <div class="panel">
-          <h3>Un guion, tres capas</h3>
-          <p><strong>Extracción y corpus:</strong> los spans del guion japonés marcan el total. <strong>Traducción:</strong> las cadenas en español viven en archivos JSON versionados. <strong>Revisión:</strong> cada línea se puede abrir, leer y reportar desde el visor.</p>
-        </div>
-      </div>
+      <ol class="steps">
+        <li><span class="step-no">01</span><div><h3>Extraer</h3><p>Los spans del guion japonés marcan el total del corpus (23.628). Cada script se separa y se validan sus códigos de control.</p></div></li>
+        <li><span class="step-no">02</span><div><h3>Traducir</h3><p>Las cadenas en español viven en archivos JSON versionados dentro de <code>translation/es/scripts/</code>; nada de capturas de pantalla estáticas como única fuente.</p></div></li>
+        <li><span class="step-no">03</span><div><h3>Validar y probar</h3><p>Se revisan etiquetas, longitudes y glifos de la fuente PSP, y el parche se prueba en PPSSPP sobre una ISO propia sin tocar la original.</p></div></li>
+        <li><span class="step-no">04</span><div><h3>Revisar</h3><p>El <a href="guion.html">visor de guion</a> permite leer todos los borradores, buscar por texto o archivo y abrir un issue de GitHub desde una línea concreta.</p></div></li>
+      </ol>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="avance">
   <div class="wrap">
-    <div class="section-head reveal">
-      <div><p class="section-kicker">Panorama</p><h2>Avance por tipo de script</h2></div>
+    <div class="section-head">
+      <h2>Avance por tipo de script</h2>
       <p>El contador global suma todas las cadenas traducidas y las compara con los 23.628 spans extraídos del guion japonés. Las barras muestran cuánto se avanzó en cada prefijo de archivo.</p>
     </div>
-    <div class="two-col">
-      <div class="panel prefix-bars reveal" aria-label="Avance por prefijo de archivo">
-        <div class="bar-row">
-  <span class="bar-name">m</span>
-  <div class="bar-track" title="Historia principal: 3.769 de 5.774 spans"><div class="bar-fill" style="--bar-scale:0.6530;--bar-delay:0ms"></div></div>
-  <span class="bar-val">3.769 · 65.3%</span>
-</div><div class="bar-row">
-  <span class="bar-name">t</span>
-  <div class="bar-track" title="Puertas y episodios: 7.204 de 8.016 spans"><div class="bar-fill" style="--bar-scale:0.8990;--bar-delay:70ms"></div></div>
-  <span class="bar-val">7.204 · 89.9%</span>
-</div><div class="bar-row">
-  <span class="bar-name">u</span>
-  <div class="bar-track" title="Escenas: 1.032 de 5.401 spans"><div class="bar-fill" style="--bar-scale:0.1910;--bar-delay:140ms"></div></div>
-  <span class="bar-val">1.032 · 19.1%</span>
-</div><div class="bar-row">
-  <span class="bar-name">c</span>
-  <div class="bar-track" title="Misiones y escenas: 843 de 1.135 spans"><div class="bar-fill" style="--bar-scale:0.7430;--bar-delay:210ms"></div></div>
-  <span class="bar-val">843 · 74.3%</span>
-</div><div class="bar-row">
-  <span class="bar-name">e</span>
-  <div class="bar-track" title="Prólogo y epílogo: 1.169 de 1.961 spans"><div class="bar-fill" style="--bar-scale:0.5960;--bar-delay:280ms"></div></div>
-  <span class="bar-val">1.169 · 59.6%</span>
-</div><div class="bar-row">
-  <span class="bar-name">p</span>
-  <div class="bar-track" title="Escenas: 760 de 818 spans"><div class="bar-fill" style="--bar-scale:0.9290;--bar-delay:350ms"></div></div>
-  <span class="bar-val">760 · 92.9%</span>
-</div><div class="bar-row">
-  <span class="bar-name">r</span>
-  <div class="bar-track" title="Registros: 260 de 467 spans"><div class="bar-fill" style="--bar-scale:0.5570;--bar-delay:420ms"></div></div>
-  <span class="bar-val">260 · 55.7%</span>
-</div><div class="bar-row">
-  <span class="bar-name">otros</span>
-  <div class="bar-track" title="Otros: 0 de 56 spans"><div class="bar-fill" style="--bar-scale:0.0120;--bar-delay:490ms"></div></div>
-  <span class="bar-val">0 · 0.0%</span>
-</div>
+    <div class="prefix-table" role="table" aria-label="Avance por prefijo de archivo">
+      <div class="prefix-row prefix-head" role="row">
+        <span class="prefix-name" role="columnheader">Prefijo</span>
+        <span class="prefix-label" role="columnheader">Tipo de script</span>
+        <span class="prefix-bar" role="columnheader">Avance</span>
+        <span class="prefix-val" role="columnheader">Cadenas · %</span>
       </div>
-      <div class="stack">
-        <div class="panel highlight reveal" style="--delay:80ms">
-          <span class="num">01</span>
-          <h3>Tablero transparente</h3>
-          <p>Los números salen directo de <code>translation/es/scripts/*.json</code>: qué scripts existen, cuántas cadenas tienen y qué porcentaje representan. Nada de capturas de pantalla estáticas como única fuente.</p>
-        </div>
-        <div class="panel highlight reveal" style="--delay:160ms">
-          <span class="num">02</span>
-          <h3>Guion abierto a revisión</h3>
-          <p>El <a href="guion.html">visor de guion</a> permite leer todos los borradores, buscar por texto o archivo y abrir un issue de GitHub desde una línea concreta.</p>
-        </div>
+      <div class="prefix-row" role="row">
+        <span class="prefix-name" role="cell">m</span>
+        <span class="prefix-label" role="cell">Historia principal</span>
+        <span class="prefix-bar" role="cell" title="Historia principal: 3.769 de 5.774 spans"><span class="bar-fill" style="--bar-scale:0.6530;--bar-delay:0ms"></span></span>
+        <span class="prefix-val" role="cell">3.769 · 65.3%</span>
       </div>
+      <div class="prefix-row" role="row">
+        <span class="prefix-name" role="cell">t</span>
+        <span class="prefix-label" role="cell">Puertas y episodios</span>
+        <span class="prefix-bar" role="cell" title="Puertas y episodios: 7.254 de 8.016 spans"><span class="bar-fill" style="--bar-scale:0.9050;--bar-delay:60ms"></span></span>
+        <span class="prefix-val" role="cell">7.254 · 90.5%</span>
+      </div>
+      <div class="prefix-row" role="row">
+        <span class="prefix-name" role="cell">u</span>
+        <span class="prefix-label" role="cell">Escenas</span>
+        <span class="prefix-bar" role="cell" title="Escenas: 1.032 de 5.401 spans"><span class="bar-fill" style="--bar-scale:0.1910;--bar-delay:120ms"></span></span>
+        <span class="prefix-val" role="cell">1.032 · 19.1%</span>
+      </div>
+      <div class="prefix-row" role="row">
+        <span class="prefix-name" role="cell">c</span>
+        <span class="prefix-label" role="cell">Misiones y escenas</span>
+        <span class="prefix-bar" role="cell" title="Misiones y escenas: 843 de 1.135 spans"><span class="bar-fill" style="--bar-scale:0.7430;--bar-delay:180ms"></span></span>
+        <span class="prefix-val" role="cell">843 · 74.3%</span>
+      </div>
+      <div class="prefix-row" role="row">
+        <span class="prefix-name" role="cell">e</span>
+        <span class="prefix-label" role="cell">Prólogo y epílogo</span>
+        <span class="prefix-bar" role="cell" title="Prólogo y epílogo: 1.169 de 1.961 spans"><span class="bar-fill" style="--bar-scale:0.5960;--bar-delay:240ms"></span></span>
+        <span class="prefix-val" role="cell">1.169 · 59.6%</span>
+      </div>
+      <div class="prefix-row" role="row">
+        <span class="prefix-name" role="cell">p</span>
+        <span class="prefix-label" role="cell">Escenas</span>
+        <span class="prefix-bar" role="cell" title="Escenas: 760 de 818 spans"><span class="bar-fill" style="--bar-scale:0.9290;--bar-delay:300ms"></span></span>
+        <span class="prefix-val" role="cell">760 · 92.9%</span>
+      </div>
+      <div class="prefix-row" role="row">
+        <span class="prefix-name" role="cell">r</span>
+        <span class="prefix-label" role="cell">Registros</span>
+        <span class="prefix-bar" role="cell" title="Registros: 260 de 467 spans"><span class="bar-fill" style="--bar-scale:0.5570;--bar-delay:360ms"></span></span>
+        <span class="prefix-val" role="cell">260 · 55.7%</span>
+      </div>
+      <div class="prefix-row" role="row">
+        <span class="prefix-name" role="cell">otros</span>
+        <span class="prefix-label" role="cell">Otros</span>
+        <span class="prefix-bar" role="cell" title="Otros: 0 de 56 spans"><span class="bar-fill" style="--bar-scale:0.0120;--bar-delay:420ms"></span></span>
+        <span class="prefix-val" role="cell">0 · 0.0%</span>
+      </div>
+    </div>
+    <div class="notes-two">
+      <div><h3>Tablero transparente</h3><p>Los números salen directo de <code>translation/es/scripts/*.json</code>: qué scripts existen, cuántas cadenas tienen y qué porcentaje representan.</p></div>
+      <div><h3>Guion abierto a revisión</h3><p>El <a href="guion.html">visor de guion</a> permite leer todos los borradores, buscar por texto o archivo y abrir un issue de GitHub desde una línea concreta.</p></div>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="bitacora">
   <div class="wrap">
-    <div class="section-head reveal">
-      <div><p class="section-kicker">Bitácora</p><h2>Últimos avances</h2></div>
-      <a class="btn btn-ghost" href="bitacora.html">Ver toda la bitácora →</a>
+    <div class="section-head">
+      <h2>Últimos avances</h2>
+      <a class="text-link" href="bitacora.html">Ver toda la bitácora →</a>
     </div>
-    <div class="post-list reveal"><a class="panel post-card" href="bitacora.html#2027-01-01-avance">
-  
-  <div class="post-card-body">
-    <div class="post-meta"><span class="tag">Hito</span><time datetime="2027-01-01">1 de enero de 2027</time></div>
+    <div class="post-list"><a class="post-row" href="bitacora.html#2027-01-01-avance">
+  <div class="post-date"><span class="tag">Hito</span><time datetime="2027-01-01">1 de enero de 2027</time></div>
+  <div class="post-body">
     <h3>14.735 cadenas: la traducción supera el 62%</h3>
     <p>La jornada del 31 de diciembre sumó 5.874 cadenas y 36 scripts, y llevó el total a 279 scripts y 14.735 cadenas, un 62,4% del corpus.</p>
   </div>
-</a>
-<a class="panel post-card" href="bitacora.html#2026-12-31-avance">
   
-  <div class="post-card-body">
-    <div class="post-meta"><span class="tag">Hito</span><time datetime="2026-12-31">31 de diciembre de 2026</time></div>
+</a>
+<a class="post-row" href="bitacora.html#2026-12-31-avance">
+  <div class="post-date"><span class="tag">Hito</span><time datetime="2026-12-31">31 de diciembre de 2026</time></div>
+  <div class="post-body">
     <h3>8.861 cadenas: el proyecto cierra el día en 37,5%</h3>
     <p>La jornada sumó 1.722 cadenas y llevó la traducción a 243 scripts y 8.861 cadenas, un 37,5% del corpus total.</p>
   </div>
-</a>
-<a class="panel post-card" href="bitacora.html#2026-12-30-avance">
   
-  <div class="post-card-body">
-    <div class="post-meta"><span class="tag">Hito</span><time datetime="2026-12-30">30 de diciembre de 2026</time></div>
+</a>
+<a class="post-row" href="bitacora.html#2026-12-30-avance">
+  <div class="post-date"><span class="tag">Hito</span><time datetime="2026-12-30">30 de diciembre de 2026</time></div>
+  <div class="post-body">
     <h3>7.139 cadenas: la traducción cierra el día en 30,2%</h3>
     <p>La sesión silenciosa sumó 15 scripts y 1.139 cadenas en la noche del 29, llevando el total a 7.139 y el avance al 30,2% del corpus.</p>
   </div>
+  
 </a></div>
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap">
-    <div class="panel" style="padding:clamp(1.3rem,3vw,2rem);display:flex;gap:1.2rem;align-items:center;justify-content:space-between;flex-wrap:wrap">
-      <div style="max-width:44rem"><p class="section-kicker" style="margin-top:0">Colaborar</p><h2 style="margin-bottom:.25rem">¿Encontraste algo raro o una mejor forma de decirlo?</h2><p class="muted" style="margin:0">Podés reportar una errata desde el visor o abrir un issue general. No hace falta saber programar; alcanza con indicar archivo, línea y una propuesta.</p></div>
-      <a class="btn btn-primary" href="colaborar.html">Cómo ayudar →</a>
+<section class="closing">
+  <div class="wrap closing-grid">
+    <div>
+      <h2>¿Encontraste algo raro o una mejor forma de decirlo?</h2>
+      <p>Podés reportar una errata desde el visor o abrir un issue general. No hace falta saber programar; alcanza con indicar archivo, línea y una propuesta.</p>
     </div>
+    <a class="btn btn-paper" href="colaborar.html">Cómo ayudar →</a>
   </div>
 </section>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
-    <div>
-      <p><strong style="color:var(--cream)">Trails 3rd ES</strong> · Traducción fan al español de <em>The Legend of Heroes: Trails in the Sky the 3rd</em> (PSP, ULJM05353 v1.01).</p>
+    <div class="footer-colophon">
+      <p><strong>Trails 3rd ES</strong> · Traducción fan al español de <em>The Legend of Heroes: Trails in the Sky the 3rd</em> (PSP, ULJM05353 v1.01).</p>
       <p>Proyecto abierto y sin fines de lucro. No se distribuye el juego: solo herramientas, documentación y traducción propia. Textos en <strong>CC BY-SA 4.0</strong>; código del toolkit base bajo MIT.</p>
       <p>Obra original © Nihon Falcom / XSEED Games. Proyecto no oficial, sin afiliación ni respaldo.</p>
     </div>
-    <div>
+    <div class="footer-links">
       <p><a href="https://github.com/Pedvera/trails3rd-psp-es" target="_blank" rel="noopener noreferrer">Repositorio en GitHub ↗</a></p>
       <p><a href="https://github.com/Pedvera/trails3rd-psp-es/issues" target="_blank" rel="noopener noreferrer">Issues / erratas ↗</a></p>
       <p><a href="colaborar.html">Cómo colaborar</a></p>
-      <p><small>Actualizado: 01/01/2027 00:40</small></p>
+      <p class="footer-updated"><small>Actualizado: 01/01/2027 00:45</small></p>
     </div>
   </div>
 </footer>
