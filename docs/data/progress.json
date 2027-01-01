@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01T12:23:58-03:00",
-  "updated_display": "01/01/2027 12:23 (-03:00)",
-  "translated_strings": 19416,
-  "translated_scripts": 293,
+  "updated_at": "2027-01-01T12:29:33-03:00",
+  "updated_display": "01/01/2027 12:29 (-03:00)",
+  "translated_strings": 19471,
+  "translated_scripts": 294,
   "total_spans": 23628,
   "total_files": 352,
-  "remaining_spans": 4212,
-  "pct_spans": 82.2,
-  "pct_scripts": 83.2,
+  "remaining_spans": 4157,
+  "pct_spans": 82.4,
+  "pct_scripts": 83.5,
   "by_prefix": [
     {
       "prefix": "m",
@@ -66,11 +66,11 @@
     {
       "prefix": "r",
       "label": "Registros",
-      "strings": 260,
-      "scripts": 4,
+      "strings": 315,
+      "scripts": 5,
       "corpus_spans": 467,
       "corpus_files": 9,
-      "pct": 55.7
+      "pct": 67.5
     },
     {
       "prefix": "otros",
