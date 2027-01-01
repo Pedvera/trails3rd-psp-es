@@ -5,6 +5,12 @@
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
   "strings": {
     "m7203.bin:1283": "\\x07\\x02#56Isepith de tierra × 200\\x01\\x07\\x02#57Isepith de agua × 200\\x01\\x07\\x02#58Isepith de fuego × 200\\x01\\x07\\x02#59Isepith de viento × 200\\x01\\x07\\x02#62Isepith de tiempo × 200\\x01\\x07\\x02#60Isepith de espacio × 200\\x01\\x07\\x02#61Isepith de espejismo × 200\\x01\\x07\\x00 obtenidos.\\x02",
-    "m7203.bin:7232": "\\x07\\x05#40W  ¿Elegir la derecha o la izquierda...?\\x01       Solo la «Carta» conoce\\x01 su porvenir...\\x01#500W \\x01#40W    Si desean cruzar la «Puerta»,\\x01  muestren la «Carta» que rige el destino.\\x07\\x00\\x02"
+    "m7203.bin:7232": "\\x07\\x05#40W  ¿Elegir la derecha o la izquierda...?\\x01       Solo la «Carta» conoce\\x01 su porvenir...\\x01#500W \\x01#40W    Si desean cruzar la «Puerta»,\\x01  muestren la «Carta» que rige el destino.\\x07\\x00\\x02",
+    "m7203.bin:3604": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7203.bin:3918": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7203.bin:3964": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7203.bin:3665": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m7203.bin:6881": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "m7203.bin:6939": "【Sí】\\x01【No】\\x01"
   }
 }

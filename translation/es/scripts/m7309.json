@@ -127,6 +127,11 @@
     "m7309.bin:21331": "#271F#11P#3S¡Ante la espada de los Vander,\\x01hechos añicos todos a la vez!\\x02",
     "m7309.bin:21418": "#1005F#5P#4S¡Todos... vamos!\\x02",
     "m7309.bin:21485": "Todos",
-    "m7309.bin:21491": "\\x07\\x00#5S¡Ohhh!\\x02"
+    "m7309.bin:21491": "\\x07\\x00#5S¡Ohhh!\\x02",
+    "m7309.bin:12655": "\\x07\\x05Kevin ha aprendido una nueva técnica S:\\x01\\x07\\x02『Lanza Sagrada Ul』\\x07\\x05.\\x02",
+    "m7309.bin:12721": "\\x07\\x05Tiene un ataque de área de atributo Espacio,\\x01y es eficaz contra enemigos de tipo demonio.\\x02",
+    "m7309.bin:12801": "\\x07\\x05¿Registrar 『Lanza Sagrada Ul』 como S-Break?\\x18\\x02",
+    "m7309.bin:12887": "【Sí】\\x01【No】\\x01",
+    "m7309.bin:22866": "【Guardar】\\x01【Continuar al siguiente episodio】\\x01"
   }
 }

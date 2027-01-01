@@ -481,6 +481,10 @@
     "m7408.bin:58291": "#1937F#6P#16A...Fufu, es broma.\\x02\\x03#1946F#16APero vayamos juntos.\\x02\\x03#20AAl lugar con el que soñó mi hermana...\\x01al que algún día llegaremos.\\x05\\x02",
     "m7408.bin:58413": "#1840F#12P#16ASí...\\x05\\x02",
     "m7408.bin:58447": "#1078F#12P#20AUna vez más...\\x01¡Cuento contigo, compañera!\\x05\\x02",
-    "m7408.bin:58510": "#1932F#6P#16ASí...!\\x05\\x02"
+    "m7408.bin:58510": "#1932F#6P#16ASí...!\\x05\\x02",
+    "m7408.bin:14947": "\\x07\\x05¿Guardar el progreso hasta ahora?\\x18\\x02",
+    "m7408.bin:14990": "【Sí】\\x01【No (avanzar)】\\x01",
+    "m7408.bin:15058": "\\x07\\x05　　　　　　　　　　　 ～　【Atención】　～　　　　　　　　　　\\x01　(※Si sobrescribes una partida, al no poder volver atrás\\x01　　　el progreso del juego podría volverse difícil.\\x01　　　Se recomienda guardar en una ranura nueva aparte de los demás datos.)\\x06\\x18\\x02",
+    "m7408.bin:15296": "【Guardar】\\x01【Salir】\\x01"
   }
 }

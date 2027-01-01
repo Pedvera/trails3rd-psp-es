@@ -6,6 +6,9 @@
   "strings": {
     "m7313.bin:495": "\\x07\\x05Ronda una bestia mágica misteriosa.\\x02",
     "m7313.bin:911": "\\x07\\x05¡Bestia mágica derrotada!\\x02",
-    "m7313.bin:1425": "\\x07\\x05#40WTú, la muchacha amada por las tinieblas del mundo,\\x01  tráela ante mí.\\x01#500W \\x01#40W  Si lo haces, la «Puerta» se abrirá.\\x07\\x00\\x02"
+    "m7313.bin:1425": "\\x07\\x05#40WTú, la muchacha amada por las tinieblas del mundo,\\x01  tráela ante mí.\\x01#500W \\x01#40W  Si lo haces, la «Puerta» se abrirá.\\x07\\x00\\x02",
+    "m7313.bin:544": "【Luchar】\\x01【Salir】\\x01",
+    "m7313.bin:1074": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "m7313.bin:1132": "【Sí】\\x01【No】\\x01"
   }
 }

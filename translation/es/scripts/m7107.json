@@ -75,6 +75,7 @@
     "m7107.bin:16194": "#062FSi vamos a entrar,\\x01será mejor que estemos preparados.\\x02",
     "m7107.bin:16618": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "m7107.bin:16932": "\\x07\\x05Selecciona una opción.\\x18\\x02",
-    "m7107.bin:16978": "\\x07\\x05Selecciona una opción.\\x18\\x02"
+    "m7107.bin:16978": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7107.bin:16679": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
   }
 }

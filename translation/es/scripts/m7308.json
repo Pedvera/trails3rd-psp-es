@@ -4,6 +4,7 @@
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
   "strings": {
-    "m7308.bin:261": "\\x07\\x05Una fuerza misteriosa mana de su interior.\\x02"
+    "m7308.bin:261": "\\x07\\x05Una fuerza misteriosa mana de su interior.\\x02",
+    "m7308.bin:323": "Descansar aquí\\x01Salir\\x01"
   }
 }

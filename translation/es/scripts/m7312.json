@@ -6,6 +6,8 @@
   "strings": {
     "m7312.bin:757": "\\x07\\x05Ronda un monstruo peligroso.\\x02",
     "m7312.bin:1237": "\\x07\\x05¡Monstruo derrotado!\\x02",
-    "m7312.bin:1560": "\\x07\\x05Brota una fuente misteriosa.\\x02"
+    "m7312.bin:1560": "\\x07\\x05Brota una fuente misteriosa.\\x02",
+    "m7312.bin:804": "【Luchar】\\x01【Salir】\\x01",
+    "m7312.bin:1622": "Beber agua del manantial\\x01Salir\\x01"
   }
 }

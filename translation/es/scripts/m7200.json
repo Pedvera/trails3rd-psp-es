@@ -65,6 +65,7 @@
     "m7200.bin:14242": "\\x06\\x07\\x05¿Abrir la «Puerta»?\\x18\\x02",
     "m7200.bin:14300": "【Sí】\\x01【No】\\x01",
     "m7200.bin:14603": "\\x07\\x05#40W      El camino ya está abierto...\\x01#500W \\x01#40WAtraviesen la «Puerta».\\x07\\x00\\x02",
-    "m7200.bin:14685": "\\x07\\x05#40WMi «Puerta» se abre a todos...\\x01  pero en el camino hay pruebas.\\x01#500W \\x01#40W  Si aun así se atreven a avanzar,\\x01atraviesen la «Puerta». \\x07\\x00\\x02"
+    "m7200.bin:14685": "\\x07\\x05#40WMi «Puerta» se abre a todos...\\x01  pero en el camino hay pruebas.\\x01#500W \\x01#40W  Si aun así se atreven a avanzar,\\x01atraviesen la «Puerta». \\x07\\x00\\x02",
+    "m7200.bin:11419": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
   }
 }

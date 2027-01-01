@@ -1,0 +1,12 @@
+{
+  "file": "m7206.bin",
+  "scope": "Visible menu/system/UI prompts",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim.",
+  "strings": {
+    "m7206.bin:473": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7206.bin:787": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7206.bin:833": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7206.bin:534": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "file": "m7419.bin",
+  "scope": "Visible menu/system/UI prompts",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim.",
+  "strings": {
+    "m7419.bin:1793": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7419.bin:2107": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7419.bin:2153": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m7419.bin:1854": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
+  }
+}
