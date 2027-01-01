@@ -1,8 +1,8 @@
 {
   "file": "c5400.bin",
-  "scope": "Gilbert and Campanella at the cathedral (partial draft 15/28; continues at c5400.bin:3675; 13 dialogue lines pending)",
+  "scope": "Gilbert and Campanella at the cathedral (complete 28/28)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 15 eligible lines through c5400.bin:3644; next untranslated dialogue line is c5400.bin:3675. Control codes preserved verbatim; page/line breaks preserved.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Complete script through c5400.bin:4932. Control codes preserved verbatim; page/line breaks preserved.",
   "strings": {
     "c5400.bin:1484": "#1224F#6P¿Q-qué es eso...?\\x02\\x03¡¿Qué demonios es eso?!\\x02",
     "c5400.bin:1667": "#1227F#6PP-pero...\\x01¡Íbamos a usar esa ciudad flotante\\x01para dominar Liberl!\\x02\\x03Es más, ¡hasta todo el continente...!\\x02\\x03#1225F¡E-esto no es\\x01lo que nos dijeron!\\x02",
@@ -18,6 +18,19 @@
     "c5400.bin:3229": "#5P¡¿E-está bien?!\\x02",
     "c5400.bin:3370": "#853F#11PUfufu, buen trabajo.\\x02\\x03#850FPero trabajar hasta en un momento así,\\x01¿no es ser demasiado serios?\\x02\\x03#851FVaya, ¡afuera está increíble!\\x02\\x03No es una vista que se pueda ver\\x01ni pagando millones de mira.\\x02\\x03#854FCreo que aún están a tiempo,\\x01¿por qué no van a echar un vistazo?\\x02",
     "c5400.bin:3613": "#5P¡D-de ninguna manera!\\x02",
-    "c5400.bin:3644": "#5PE-eso no es posible...\\x02"
+    "c5400.bin:3644": "#5PE-eso no es posible...\\x02",
+    "c5400.bin:3675": "#853F#11PFufu...\\x01quizá para ustedes, condicionados,\\x01era una explicación difícil.\\x02\\x03#850FBueno, da igual.\\x01¿Me dejan pasar?\\x02\\x03Tengo un asuntillo\\x01en la 《Catedral》.\\x02",
+    "c5400.bin:3825": "#5P¿Eh...?\\x02",
+    "c5400.bin:3840": "#5PP-pero...\\x01#5PAunque sea usted, señorita Campanella,\\x01sin el permiso del profesor...\\x02",
+    "c5400.bin:3918": "#853F#11PAh, es que el profesor está muerto.\\x02",
+    "c5400.bin:4015": "#5P¿¡Q-qué...!?\\x02",
+    "c5400.bin:4036": "#5P¿¡N-no puede ser...!?\\x02",
+    "c5400.bin:4059": "#852F#11P¿No estarás insinuando\\x01que lo que digo es un disparate...?\\x02\\x03#855FHmm.\\x01Me has herido un poco.\\x02\\x03#854FBien, entonces les daré a ustedes\\x01una experiencia tan divertida\\x01como la del señor Gilbert.\\x02\\x03Así seguro que también\\x01creen lo que digo.\\x02",
+    "c5400.bin:4461": "#5PN-no, este...\\x02",
+    "c5400.bin:4486": "#5P¡No hace falta que se preocupe por nosotros,\\x01ya le creíamos desde el principio!\\x02",
+    "c5400.bin:4548": "#853F#11PEntonces, vayan rápido a ver\\x01lo que pasa afuera.\\x02\\x03#854FLa persona que les ordenó vigilar\\x01ya no está.\\x02",
+    "c5400.bin:4671": "#5P#3S¡Así lo haremos!\\x02",
+    "c5400.bin:4729": "#5P#3S¡P-pues tómese su tiempo!\\x02",
+    "c5400.bin:4932": "#853F#5PFufu, así que ya no les necesitamos.\\x02\\x03#854FBueno, sería una pena quitarles la memoria\\x01y abandonarlos, así que quizá me quede\\x01con todo el pelotón.\\x02"
   }
 }
