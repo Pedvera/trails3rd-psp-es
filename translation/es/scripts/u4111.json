@@ -5,6 +5,8 @@
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
   "strings": {
     "u4111.bin:398": "\\x07\\x02#56Isepith de tierra × 50\\x01\\x07\\x02#57Isepith de agua × 50\\x01\\x07\\x02#58Isepith de fuego × 50\\x01\\x07\\x02#59Isepith de viento × 50\\x01\\x07\\x00 obtenidos.\\x02",
-    "u4111.bin:654": "\\x07\\x02#56Isepith de tierra × 50\\x01\\x07\\x02#57Isepith de agua × 50\\x01\\x07\\x02#58Isepith de fuego × 50\\x01\\x07\\x02#59Isepith de viento × 50\\x01\\x07\\x00 obtenidos.\\x02"
+    "u4111.bin:654": "\\x07\\x02#56Isepith de tierra × 50\\x01\\x07\\x02#57Isepith de agua × 50\\x01\\x07\\x02#58Isepith de fuego × 50\\x01\\x07\\x02#59Isepith de viento × 50\\x01\\x07\\x00 obtenidos.\\x02",
+    "u4111.bin:527": "\\x07\\x05El cofre está vacío.\\x02",
+    "u4111.bin:783": "\\x07\\x05El cofre está vacío.\\x02"
   }
 }

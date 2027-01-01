@@ -31,6 +31,10 @@
     "u2500.bin:8021": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "u2500.bin:8335": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "u2500.bin:8381": "\\x07\\x05Selecciona una opción.\\x18\\x02",
-    "u2500.bin:8082": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
+    "u2500.bin:8082": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "u2500.bin:1833": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u2500.bin:2003": "\\x07\\x05El cofre está vacío.\\x02",
+    "u2500.bin:2166": "\\x07\\x05El cofre está vacío.\\x02",
+    "u2500.bin:2329": "\\x07\\x05El cofre está vacío.\\x02"
   }
 }

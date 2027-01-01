@@ -319,6 +319,7 @@
     "t3121.bin:50802": "#065F#5PEh, eh...\\x02",
     "t3121.bin:50888": "#065F#5P(¿S-será que...?)\\x02\\x03(¿Tienen alguna idea equivocada\\x01  sobre el señor Agate...?)\\x02",
     "t3121.bin:51038": "\u0007\u0000#20YEpisodio『Proyecto Orbal Gear / Primera parte』　～Fin～\\x02",
-    "t3121.bin:51198": "\u0007\u0002Obtuvo 3000 mira.\\x07\\x00\\x02"
+    "t3121.bin:51198": "\u0007\u0002Obtuvo 3000 mira.\\x07\\x00\\x02",
+    "t3121.bin:51167": "Se obtuvo: \\x1fS\\x01\\x07\\x00.\\x02"
   }
 }

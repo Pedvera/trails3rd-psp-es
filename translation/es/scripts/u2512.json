@@ -11,6 +11,8 @@
     "u2512.bin:3834": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
     "u2512.bin:3892": "【Sí】\\x01【No】\\x01",
     "u2512.bin:4478": "\\x07\\x05¿Ofrecer 『50.000 mira』 y\\x01abrir la “puerta”?\\x18\\x02",
-    "u2512.bin:4553": "【Sí】\\x01【No】\\x01"
+    "u2512.bin:4553": "【Sí】\\x01【No】\\x01",
+    "u2512.bin:1787": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u2512.bin:2101": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

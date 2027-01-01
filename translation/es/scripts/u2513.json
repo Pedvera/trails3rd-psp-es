@@ -1,0 +1,9 @@
+{
+  "file": "u2513.bin",
+  "scope": "Chest/item templates",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes and placeholders preserved verbatim.",
+  "strings": {
+    "u2513.bin:1012": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+  }
+}

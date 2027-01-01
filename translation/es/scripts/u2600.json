@@ -6,6 +6,15 @@
   "strings": {
     "u2600.bin:1764": "\\x07\\x05#40W  La felicidad adopta mil formas...\\x01Y sus interpretaciones son también infinitas.\\x01#500W \\x01#40W  Muestren ante mí una forma\\x01    de felicidad que hayan obtenido...\\x01  Y la «Puerta» se abrirá.\\x07\\x00\\x02",
     "u2600.bin:1413": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
-    "u2600.bin:1471": "【Sí】\\x01【No】\\x01"
+    "u2600.bin:1471": "【Sí】\\x01【No】\\x01",
+    "u2600.bin:533": "Se obtuvo: \\x1fZ\\x05\\x07\\x00.\\x02",
+    "u2600.bin:594": "El cofre contiene \\x1fZ\\x05\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fZ\\x05\\x07\\x00.\\x02",
+    "u2600.bin:715": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u2600.bin:847": "Se obtuvo: \\x1fr\\x01\\x07\\x00.\\x02",
+    "u2600.bin:908": "El cofre contiene \\x1fr\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fr\\x01\\x07\\x00.\\x02",
+    "u2600.bin:1029": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u2600.bin:1161": "Se obtuvo: \\x1f\\x04\\x02\\x07\\x00.\\x02",
+    "u2600.bin:1222": "El cofre contiene \\x1f\\x04\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x04\\x02\\x07\\x00.\\x02",
+    "u2600.bin:1343": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }
