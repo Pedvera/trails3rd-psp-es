@@ -32,6 +32,14 @@
     "m7304.bin:6427": "#1068F#6P#40W...Y ahora me insulta más.\\x02",
     "m7304.bin:6676": "#1840F#12PBien... ¿estás bien?\\x02",
     "m7304.bin:6712": "#1935F#6P...No hace falta que te preocupes\\x01por mí.\\x02\\x03#1936FHaré todo lo posible por ayudarte\\x01a salir de aquí...\\x02\\x03#1933FPor eso...\\x01me gustaría que confiaras un poco en mí.\\x02",
-    "m7304.bin:6858": "#1078F#12P...Sí.\\x01Contaré contigo.\\x02"
+    "m7304.bin:6858": "#1078F#12P...Sí.\\x01Contaré contigo.\\x02",
+    "m7304.bin:940": "Se obtuvo: \\x1f[\\x05\\x07\\x00.\\x02",
+    "m7304.bin:1001": "El cofre contiene \\x1f[\\x05\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f[\\x05\\x07\\x00.\\x02",
+    "m7304.bin:1122": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7304.bin:1254": "Se obtuvo: \\x1fn\\x00\\x07\\x00.\\x02",
+    "m7304.bin:1315": "El cofre contiene \\x1fn\\x00\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fn\\x00\\x07\\x00.\\x02",
+    "m7304.bin:1436": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7304.bin:1568": "Se obtuvo: \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m7304.bin:1629": "El cofre contiene \\x1f\\x01\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x01\\x02\\x07\\x00.\\x02"
   }
 }

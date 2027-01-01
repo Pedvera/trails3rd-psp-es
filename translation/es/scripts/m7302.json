@@ -19,6 +19,10 @@
     "m7302.bin:3441": "#1075F#5PHa, ha, qué lástima das.\\x02\\x03#1073FBueno, da igual...\\x01parece que has sufrido bastante,\\x01así que te daré el golpe de gracia una vez más.\\x02",
     "m7302.bin:4078": "#1067F#6P……………………………………\\x02",
     "m7302.bin:4121": "#1949F#6P...Kevin............\\x02",
-    "m7302.bin:4168": "#1075F#12P...Y bien.\\x01Todavía queda un largo camino.\\x02\\x03#1840FAvancemos rápido.\\x02"
+    "m7302.bin:4168": "#1075F#12P...Y bien.\\x01Todavía queda un largo camino.\\x02\\x03#1840FAvancemos rápido.\\x02",
+    "m7302.bin:751": "Se obtuvo: \\x1f~\\x01\\x07\\x00.\\x02",
+    "m7302.bin:812": "El cofre contiene \\x1f~\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f~\\x01\\x07\\x00.\\x02",
+    "m7302.bin:933": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7302.bin:1247": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

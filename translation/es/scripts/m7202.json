@@ -46,6 +46,14 @@
     "m7202.bin:6982": "#063F#5PRenne...\\x02",
     "m7202.bin:7010": "#1445F#5P...Ya veo.\\x02",
     "m7202.bin:7041": "#1003F#11P…………………………………\\x02\\x03#1006FBien, entonces\\x01sigamos adelante con ánimo.\\x02\\x03Quizá encontremos una pista\\x01para hacer funcionar a ese pequeño.\\x02",
-    "m7202.bin:7191": "#261F#11PJe, je... sí.\\x02"
+    "m7202.bin:7191": "#261F#11PJe, je... sí.\\x02",
+    "m7202.bin:1227": "Se obtuvo: \\x1fl\\x00\\x07\\x00.\\x02",
+    "m7202.bin:1288": "El cofre contiene \\x1fl\\x00\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fl\\x00\\x07\\x00.\\x02",
+    "m7202.bin:1409": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7202.bin:1723": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7202.bin:1855": "Se obtuvo: \\x1fm\\x01\\x07\\x00.\\x02",
+    "m7202.bin:1916": "El cofre contiene \\x1fm\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fm\\x01\\x07\\x00.\\x02",
+    "m7202.bin:2037": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7202.bin:4646": "Se obtuvo: \\x1f_\\x03\\x07\\x00.\\x02"
   }
 }
