@@ -8,6 +8,9 @@
     "m7312.bin:1237": "\\x07\\x05¡Monstruo derrotado!\\x02",
     "m7312.bin:1560": "\\x07\\x05Brota una fuente misteriosa.\\x02",
     "m7312.bin:804": "【Luchar】\\x01【Salir】\\x01",
-    "m7312.bin:1622": "Beber agua del manantial\\x01Salir\\x01"
+    "m7312.bin:1622": "Beber agua del manantial\\x01Salir\\x01",
+    "m7312.bin:1298": "Se obtuvo: \\x1f;\\x03\\x07\\x00.\\x02",
+    "m7312.bin:1371": "Se obtuvo: \\x1f;\\x03\\x07\\x00.\\x02",
+    "m7312.bin:1444": "Se obtuvo: \\x1f;\\x03\\x07\\x00.\\x02"
   }
 }

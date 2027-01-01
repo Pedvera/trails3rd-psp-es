@@ -7,6 +7,12 @@
     "m7411.bin:2204": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "m7411.bin:2518": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "m7411.bin:2564": "\\x07\\x05Selecciona una opción.\\x18\\x02",
-    "m7411.bin:2265": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
+    "m7411.bin:2265": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m7411.bin:1103": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7411.bin:1410": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7411.bin:1724": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7411.bin:1864": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7411.bin:1997": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7411.bin:2130": "\\x07\\x05El cofre está vacío.\\x02"
   }
 }
