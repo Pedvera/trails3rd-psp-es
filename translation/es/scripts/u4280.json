@@ -5,6 +5,8 @@
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
   "strings": {
     "u4280.bin:1145": "\\x07\\x05La cerradura de la puerta se abrió.\\x02",
-    "u4280.bin:1246": "\\x07\\x05La puerta de la tesorería está cerrada con llave.\\x02"
+    "u4280.bin:1246": "\\x07\\x05La puerta de la tesorería está cerrada con llave.\\x02",
+    "u4280.bin:723": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4280.bin:1037": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

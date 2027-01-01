@@ -51,6 +51,10 @@
     "u4204.bin:9986": "#1446F#5P...Nos ha hecho perder\\x01el tiempo.\\x02\\x03#1440FContinuemos explorando el castillo.\\x02",
     "u4204.bin:10196": "\\x06\\x07\\x05¿Abrir la «puerta»?\\x18\\x02",
     "u4204.bin:10254": "【  Sí  】\\x01【  No  】\\x01",
-    "u4204.bin:10547": "\\x07\\x05#40W Joven que alberga la luz ámbar,\\x01junto a la princesa de firme determinación\\x01  condúcelos ante mí.\\x01#500W \\x01#40W Entonces la «puerta» se abrirá...\\x07\\x00\\x02"
+    "u4204.bin:10547": "\\x07\\x05#40W Joven que alberga la luz ámbar,\\x01junto a la princesa de firme determinación\\x01  condúcelos ante mí.\\x01#500W \\x01#40W Entonces la «puerta» se abrirá...\\x07\\x00\\x02",
+    "u4204.bin:1058": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4204.bin:1190": "Se obtuvo: \\x1f_\\x02\\x07\\x00.\\x02",
+    "u4204.bin:1251": "El cofre contiene \\x1f_\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f_\\x02\\x07\\x00.\\x02",
+    "u4204.bin:1372": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

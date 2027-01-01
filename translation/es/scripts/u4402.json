@@ -1,0 +1,11 @@
+{
+  "file": "u4402.bin",
+  "scope": "Chest/item templates",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes and placeholders preserved verbatim.",
+  "strings": {
+    "u4402.bin:335": "Se obtuvo: \\x1fL\\x01\\x07\\x00.\\x02",
+    "u4402.bin:396": "El cofre contiene \\x1fL\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fL\\x01\\x07\\x00.\\x02",
+    "u4402.bin:517": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+  }
+}

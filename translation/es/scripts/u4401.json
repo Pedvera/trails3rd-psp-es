@@ -1,0 +1,15 @@
+{
+  "file": "u4401.bin",
+  "scope": "Chest/item templates",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes and placeholders preserved verbatim.",
+  "strings": {
+    "u4401.bin:1136": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4401.bin:1450": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4401.bin:1764": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4401.bin:2078": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4401.bin:2392": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4401.bin:2706": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4401.bin:3020": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+  }
+}
