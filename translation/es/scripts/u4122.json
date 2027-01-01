@@ -1,0 +1,13 @@
+{
+  "file": "u4122.bin",
+  "scope": "Chest/item templates",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes and placeholders preserved verbatim.",
+  "strings": {
+    "u4122.bin:485": "Se obtuvo: \\x1fE\\x01\\x07\\x00.\\x02",
+    "u4122.bin:546": "El cofre contiene \\x1fE\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fE\\x01\\x07\\x00.\\x02",
+    "u4122.bin:667": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4122.bin:981": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4122.bin:1249": "\\x07\\x05El cofre está vacío.\\x02"
+  }
+}

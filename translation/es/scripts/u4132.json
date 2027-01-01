@@ -6,6 +6,12 @@
   "strings": {
     "u4132.bin:821": "\\x07\\x02500 miras\\x07\\x00 obtenidas.\\x02",
     "u4132.bin:980": "\\x07\\x02500 miras\\x07\\x00 obtenidas.\\x02",
-    "u4132.bin:1139": "\\x07\\x02500 miras\\x07\\x00 obtenidas.\\x02"
+    "u4132.bin:1139": "\\x07\\x02500 miras\\x07\\x00 obtenidas.\\x02",
+    "u4132.bin:518": "Se obtuvo: \\x1fh\\x01\\x07\\x00.\\x02",
+    "u4132.bin:579": "El cofre contiene \\x1fh\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fh\\x01\\x07\\x00.\\x02",
+    "u4132.bin:700": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4132.bin:866": "\\x07\\x05El cofre está vacío.\\x02",
+    "u4132.bin:1025": "\\x07\\x05El cofre está vacío.\\x02",
+    "u4132.bin:1184": "\\x07\\x05El cofre está vacío.\\x02"
   }
 }

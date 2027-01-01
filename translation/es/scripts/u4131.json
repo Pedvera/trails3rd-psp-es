@@ -7,6 +7,9 @@
     "u4131.bin:1853": "\\x07\\x05#40W   Los que carecen de «hazañas»\\x01 no merecen cruzar mi «Puerta»...\\x01#500W \\x01#40WSi desean ser reconocidos, acumulen batallas...\\x01 Cuando superen 100 combates,\\x01  reconoceré su fuerza y abriré la «Puerta»...\\x07\\x00\\x02",
     "u4131.bin:2493": "\\x07\\x05La puerta está cerrada con llave.\\x02",
     "u4131.bin:1502": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
-    "u4131.bin:1560": "【Sí】\\x01【No】\\x01"
+    "u4131.bin:1560": "【Sí】\\x01【No】\\x01",
+    "u4131.bin:804": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4131.bin:1118": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4131.bin:1432": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

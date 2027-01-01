@@ -7,6 +7,8 @@
     "u4137.bin:1016": "\\x07\\x05¡El plato estrella de la cafetería «Baral»!\\x01«Curry de arroz maduro»  900 miras\\x02",
     "u4137.bin:1091": "\\x07\\x05Pruebe nuestro curry picante\\x01preparado con especias secretas.\\x02",
     "u4137.bin:1199": "\\x07\\x05～  Menú  ～\\x01Pastel casero de mentira  400 miras\\x01Sándwich triple de tomate  1400 miras\\x02",
-    "u4137.bin:1281": "\\x07\\x05～  Recomendación de la casa  ～\\x01Sopa marina caliente  1200 miras\\x02"
+    "u4137.bin:1281": "\\x07\\x05～  Recomendación de la casa  ～\\x01Sopa marina caliente  1200 miras\\x02",
+    "u4137.bin:622": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4137.bin:936": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

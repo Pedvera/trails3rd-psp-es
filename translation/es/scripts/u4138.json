@@ -11,6 +11,11 @@
     "u4138.bin:4504": "#173F#5PEso es... ¿quizá...?\\x02",
     "u4138.bin:4540": "#1448F#12P...Sí.\\x01La piedra donde estaba la capitana\\x01era igual a esta.\\x02\\x03Así que alguien debe de estar\\x01sellado en su interior.\\x02",
     "u4138.bin:4665": "#062F#5PHmm, si estaba en la embajada\\x01del Imperio...\\x02\\x03#064FAh, pero Joshua también\\x01nació en Erebonia...\\x02\\x03#067FHmm...\\x01¿Quién saldrá?\\x02",
-    "u4138.bin:4848": "#1075F#2PBueno, lo sabremos cuando\\x01liberemos esto.\\x02\\x03#1060FPor ahora, volvamos a la «Base»\\x01cuando llegue el momento.\\x02"
+    "u4138.bin:4848": "#1075F#2PBueno, lo sabremos cuando\\x01liberemos esto.\\x02\\x03#1060FPor ahora, volvamos a la «Base»\\x01cuando llegue el momento.\\x02",
+    "u4138.bin:4433": "Se obtuvo: \\x1fT\\x03\\x07\\x00.\\x02",
+    "u4138.bin:5063": "Se obtuvo: \\x1f\\x11\\x06\\x07\\x00.\\x02",
+    "u4138.bin:5124": "El cofre contiene \\x1f\\x11\\x06\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x11\\x06\\x07\\x00.\\x02",
+    "u4138.bin:5245": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4138.bin:5559": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }
