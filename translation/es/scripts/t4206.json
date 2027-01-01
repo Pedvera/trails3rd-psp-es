@@ -1,0 +1,26 @@
+{
+  "file": "t4206.bin",
+  "scope": "The royal celebration party (partial draft 18/518; continues at t4206.bin:12819; rest of dialogue, ruby and empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 18 eligible lines through t4206.bin:12703; next untranslated dialogue line is t4206.bin:12819. Control codes preserved verbatim; page/line breaks preserved. Ruby and empty lines left untranslated.",
+  "strings": {
+    "t4206.bin:9220": "\\x18\\x07\\x0c#40WOye, Estelle...\\x02",
+    "t4206.bin:9301": "\u0007\u0000#20YEpisode 『La noche de la celebración』　～Fin～\\x02",
+    "t4206.bin:9427": "\\x06\\x07\\x02Has aprendido la receta del Menú Elegante ≪Plena Satisfacción≫\\x07\\x00.\\x02",
+    "t4206.bin:9487": "\\x07\\x02Has obtenido 3500 mira\\x07\\x00.\\x02",
+    "t4206.bin:10348": "Reina Alicia",
+    "t4206.bin:10362": "\\x07\\x00#40A...Y aunque en algún momento esta capital\\x01también se vio amenazada por la crisis...\\x05\\x02",
+    "t4206.bin:10577": "Reina Alicia",
+    "t4206.bin:10591": "\\x07\\x00#50A...Gracias a todos ustedes,\\x01el 《Fenómeno》 también llegó a su fin.\\x05\\x02",
+    "t4206.bin:10779": "#094F#6P...Para celebrarlo,\\x01quisiera ofrecer una pequeña\\x01fiesta en este lugar.\\x02\\x03#090FEntonces, Claudia.\\x02",
+    "t4206.bin:10886": "#1873F#6PSí.\\x02",
+    "t4206.bin:10949": "#1810F#6P...A la fiesta de hoy he invitado\\x01a quienes se esforzaron en este incidente\\x01y a sus acompañantes.\\x02\\x03#1817FA quienes tendieron una mano cálida\\x01a los que sufrían, y disiparon los días\\x01de inquietud de tanta gente...\\x02\\x03Como Princesa Heredera de Liberl,\\x01quiero expresarles mi gratitud.\\x02\\x03#1818FDe verdad, muchas gracias.\\x02\\x03Aunque la fiesta de hoy es modesta,\\x01espero que la disfruten.\\x02",
+    "t4206.bin:11352": "#1P...¡Por los pelos!\\x02",
+    "t4206.bin:11383": "#1P¡P-por fin llegué...!\\x02\\x03¡C-comida, por favor...!\\x02",
+    "t4206.bin:11517": "#142F#1PDorothy, ¿¡qué estás haciendo!?\\x01¡Apunta con la cámara de una vez!\\x02\\x03#144F¡Va a terminar\\x01el discurso!\\x02",
+    "t4206.bin:11628": "#1PAy, es verdad...\\x02",
+    "t4206.bin:11751": "#1815F#6PEh...\\x02\\x03P-por favor, disfruten\\x01de la velada.\\x02",
+    "t4206.bin:12583": "#1017F#6P...Mmm, Kloe de verdad\\x01es impresionante.\\x02\\x03Lleva ese vestido y\\x01da un discurso con toda\\x01tranquilidad delante de todos.\\x02",
+    "t4206.bin:12703": "#1053F#12PSí, cuando la vi la última vez\\x01decía que no tenía confianza...\\x02\\x03#1041FPero parece que cumple\\x01muy bien como Princesa Heredera.\\x02"
+  }
+}
