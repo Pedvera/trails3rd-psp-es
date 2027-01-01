@@ -53,6 +53,7 @@
     "m5503.bin:8684": "\\x07\\x05¿Ir al Bosque de Saint-Croix?\\x02",
     "m5503.bin:8742": "【Sí】\\x01【No】\\x01",
     "m5503.bin:8828": "\\x07\\x05¿Ir a la Pequeña Fortaleza de Grimsel?\\x02",
-    "m5503.bin:8886": "【Sí】\\x01【No】\\x01"
+    "m5503.bin:8886": "【Sí】\\x01【No】\\x01",
+    "m5503.bin:7338": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
   }
 }

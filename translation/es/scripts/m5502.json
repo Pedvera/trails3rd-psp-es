@@ -11,6 +11,16 @@
     "m5502.bin:5595": "\\x07\\x05No ocurrió nada.\\x02",
     "m5502.bin:5853": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02",
     "m5502.bin:6149": "\\x07\\x05No ocurrió nada.\\x02",
-    "m5502.bin:6525": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02"
+    "m5502.bin:6525": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02",
+    "m5502.bin:1425": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "m5502.bin:1483": "【Sí】\\x01【No】\\x01",
+    "m5502.bin:4602": "Inclinar a la derecha\\x01Inclinar a la izquierda\\x01Salir\\x01",
+    "m5502.bin:4985": "Devolver a su posición original\\x01Salir\\x01",
+    "m5502.bin:5259": "Inclinar a la derecha\\x01Inclinar a la izquierda\\x01Salir\\x01",
+    "m5502.bin:5642": "Devolver a su posición original\\x01Salir\\x01",
+    "m5502.bin:5916": "Inclinar a la derecha\\x01Inclinar a la izquierda\\x01Salir\\x01",
+    "m5502.bin:6304": "Devolver a su posición original\\x01Salir\\x01",
+    "m5502.bin:6583": "Bajar la palanca\\x01Salir\\x01",
+    "m5502.bin:6694": "Devolver a su posición original\\x01Salir\\x01"
   }
 }

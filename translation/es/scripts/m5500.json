@@ -6,6 +6,10 @@
   "strings": {
     "m5500.bin:1309": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02",
     "m5500.bin:1605": "\\x07\\x05No ocurrió nada.\\x02",
-    "m5500.bin:1981": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02"
+    "m5500.bin:1981": "\\x07\\x05Hay una palanca que parece poder moverse.\\x02",
+    "m5500.bin:1372": "Inclinar a la derecha\\x01Inclinar a la izquierda\\x01Salir\\x01",
+    "m5500.bin:1760": "Devolver a su posición original\\x01Salir\\x01",
+    "m5500.bin:2044": "Inclinar a la derecha\\x01Inclinar a la izquierda\\x01Salir\\x01",
+    "m5500.bin:2228": "Devolver a su posición original\\x01Salir\\x01"
   }
 }

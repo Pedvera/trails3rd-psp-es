@@ -19,6 +19,10 @@
     "m5504.bin:4086": "#413F#11PUf...\\x01la señorita del látigo, ¿eh?\\x02",
     "m5504.bin:4148": "#1541F#11PFufu...\\x01Así que por fin nos reencontramos.\\x02\\x03#1540FEntonces, sin más,\\x01volvamos a la base.\\x02",
     "m5504.bin:4263": "#1075F#6PSí, no hay duda.\\x02\\x03#1060FBien...\\x01volvamos enseguida a la base.\\x02",
-    "m5504.bin:4359": "#811F#11PJe, je, qué ganas tengo.\\x02\\x03#1310FCon Schera de nuestro lado,\\x01somos invencibles, sin duda.\\x02"
+    "m5504.bin:4359": "#811F#11PJe, je, qué ganas tengo.\\x02\\x03#1310FCon Schera de nuestro lado,\\x01somos invencibles, sin duda.\\x02",
+    "m5504.bin:5558": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5504.bin:5619": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m5504.bin:5872": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5504.bin:5918": "\\x07\\x05Selecciona una opción.\\x18\\x02"
   }
 }

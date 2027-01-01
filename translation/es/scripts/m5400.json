@@ -102,6 +102,13 @@
     "m5400.bin:17237": "#261F#5PUfufu...\\x01creo que entiendo por qué\\x01Campanella le tiene cariño.\\x02",
     "m5400.bin:17317": "#1503F#6P…………………………………\\x02",
     "m5400.bin:17370": "#1513F#12P...Kevin.\\x02\\x03#1500FEsta tarjeta de seguridad...\\x01quizá sí funcione.\\x02",
-    "m5400.bin:17651": "#1075F#5PSí, justo estaba pensando\\x01lo mismo.\\x02\\x03#1078FSi hay algún lugar donde pueda servir,\\x01probémosla sin más.\\x02"
+    "m5400.bin:17651": "#1075F#5PSí, justo estaba pensando\\x01lo mismo.\\x02\\x03#1078FSi hay algún lugar donde pueda servir,\\x01probémosla sin más.\\x02",
+    "m5400.bin:12751": "\\x18\\x07\\x05Introduce el número de barrera que quieres desactivar\\x18\\x02",
+    "m5400.bin:12789": "【1】\\x01【2】\\x01【3】\\x01【4】\\x01【5】\\x01",
+    "m5400.bin:17910": "Abrir la puerta\\x01Dejarlo\\x01",
+    "m5400.bin:18849": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5400.bin:18910": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m5400.bin:19193": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5400.bin:19239": "\\x07\\x05Selecciona una opción.\\x18\\x02"
   }
 }

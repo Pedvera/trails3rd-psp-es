@@ -19,6 +19,9 @@
     "m5404.bin:7085": "#1513F#6PEn cualquier caso...\\x01así ya podemos bajar al hangar.\\x02\\x03#1500FVamos a echar un vistazo.\\x02",
     "m5404.bin:7179": "#1060F#12PSí... es cierto.\\x02",
     "m5404.bin:7309": "\\x07\\x05La compuerta está firmemente cerrada.\\x02",
-    "m5404.bin:7879": "\\x07\\x05#40W  Los que carecen de «hazañas» pueden irse...\\x01       Si desean ser reconocidos,\\x01no hay otro camino que acumular batallas...\\x01\\x01Cuando superen 400 combates,\\x01  abriré mi «Puerta»...\\x07\\x00\\x02"
+    "m5404.bin:7879": "\\x07\\x05#40W  Los que carecen de «hazañas» pueden irse...\\x01       Si desean ser reconocidos,\\x01no hay otro camino que acumular batallas...\\x01\\x01Cuando superen 400 combates,\\x01  abriré mi «Puerta»...\\x07\\x00\\x02",
+    "m5404.bin:6027": "Usar la tarjeta de seguridad\\x01No usar\\x01",
+    "m5404.bin:7528": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "m5404.bin:7586": "【Sí】\\x01【No】\\x01"
   }
 }

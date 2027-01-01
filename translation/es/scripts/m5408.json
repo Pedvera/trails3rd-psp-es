@@ -17,6 +17,10 @@
     "m5408.bin:3430": "#1500F#6PSí... entendido.\\x02",
     "m5408.bin:3931": "\\x07\\x05Josette ha aprendido la S-Craft\\x01\\x07\\x02«Wildcat II»\\x07\\x05.\\x02",
     "m5408.bin:4005": "\\x07\\x05La S-Craft de Josette\\x01\\x07\\x02«Wildcat»\\x07\\x05 se ha mejorado.\\x02",
-    "m5408.bin:4081": "\\x07\\x05Con la participación de Dorn y Keel,\\x01además del ataque de cañón Gatling,\\x01se añade un potente ataque de misiles.\\x02"
+    "m5408.bin:4081": "\\x07\\x05Con la participación de Dorn y Keel,\\x01además del ataque de cañón Gatling,\\x01se añade un potente ataque de misiles.\\x02",
+    "m5408.bin:4441": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5408.bin:4502": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m5408.bin:4755": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5408.bin:4801": "\\x07\\x05Selecciona una opción.\\x18\\x02"
   }
 }

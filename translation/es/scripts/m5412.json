@@ -1,0 +1,12 @@
+{
+  "file": "m5412.bin",
+  "scope": "Menu/UI prompts (4 translated; pending non-translatable lines)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim.",
+  "strings": {
+    "m5412.bin:455": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5412.bin:516": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m5412.bin:769": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5412.bin:815": "\\x07\\x05Selecciona una opción.\\x18\\x02"
+  }
+}
