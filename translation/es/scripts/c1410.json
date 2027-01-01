@@ -1,0 +1,23 @@
+{
+  "file": "c1410.bin",
+  "scope": "Bracer final exam briefing at the mountain hut (partial draft 15/26; continues at c1410.bin:2122; 10 dialogue lines and 1 ruby line pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 15 eligible lines through c1410.bin:2097; next untranslated dialogue line is c1410.bin:2122. Control codes preserved verbatim; page/line breaks preserved. Ruby lines left untranslated.",
+  "strings": {
+    "c1410.bin:601": "#1749F#6PDijeron que saldríamos de Ruan,\\x01así que tenía algo de ilusión, pero...\\x02",
+    "c1410.bin:673": "#1765F#6PHum, no imaginé que\\x01me traerían a una cabaña\\x01en un valle lleno de niebla.\\x02",
+    "c1410.bin:758": "#1755F#6PSi lo pensamos bien,\\x01es la primera vez que salimos de Ruan, ¿no?\\x02\\x03#1754FY encima, nada menos que\\x01a un lugar tan recóndito.\\x02",
+    "c1410.bin:879": "#1744F#6PBueno, aunque el objetivo\\x01es solo el examen.\\x02\\x03#1740FIlusionarse sería\\x01pedir demasiado.\\x02",
+    "c1410.bin:970": "#1751F#6POh, Ding es todo un adulto.\\x02",
+    "c1410.bin:1246": "#1742F#6PS-sí... hermano mayor.\\x02",
+    "c1410.bin:1279": "#1763F#6PTsk, qué creído...\\x02",
+    "c1410.bin:1312": "#053F#12PBien, ahora por fin se enfrentarán\\x01al examen final por la licencia\\x01de bracer.\\x02\\x03Si lo superan, serán oficialmente\\x01bracers junior, pero...\\x02\\x03#051F...Primero, veamos.\\x02\\x03Les felicitaré, en cierto modo,\\x01por no haber abandonado hasta hoy.\\x02",
+    "c1410.bin:1620": "#1743F#6P¿F-felicitarnos...?\\x02",
+    "c1410.bin:1651": "#1753F#6P¿A qué se debe\\x01ese cambio de opinión?\\x02",
+    "c1410.bin:1699": "#1764F#6PHum, qué asco.\\x02",
+    "c1410.bin:1764": "#555F#12P...Ustedes, ¿qué se creen\\x01que soy?\\x02",
+    "c1410.bin:1826": "#1761F#6PEn fin, expliquen de una vez\\x01en qué consiste el examen.\\x02\\x03Me muero de ganas\\x01de mover el cuerpo.\\x02",
+    "c1410.bin:1935": "#051F#12PHeh, sigues siendo\\x01tan bocazas.\\x02\\x03#053FBueno, entonces lo explicaré\\x01de inmediato.\\x02\\x03#050FEl examen es simple y claro:\\x01atravesar una cueva donde rondan monstruos.\\x02",
+    "c1410.bin:2097": "#1743F#6P¿U-una cueva?\\x02"
+  }
+}
