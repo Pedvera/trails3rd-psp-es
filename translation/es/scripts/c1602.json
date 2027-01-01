@@ -41,6 +41,16 @@
     "c1602.bin:5630": "#1749F#12PExacto...\\x02\\x03Él fanfarronea, pero no se queja\\x01como nosotros.\\x02\\x03#1745FAl final, quien siempre\\x01nos empuja\\x01hacia adelante es él.\\x02",
     "c1602.bin:5789": "#1754F#6PCierto...\\x01si lo pones así, sí.\\x02\\x03#1750FSi no fuera por él,\\x01ni siquiera nos habríamos propuesto\\x01ser bracers.\\x02",
     "c1602.bin:5935": "#1744F#6P..................\\x02\\x03...Je, no hay remedio.\\x02\\x03#1741FEs un tipo irritante...\\x01pero vayamos a alcanzarlo rápido.\\x02",
-    "c1602.bin:6059": "#1756F#6PJa, ja, ja, ¡claro!\\x02"
+    "c1602.bin:6059": "#1756F#6PJa, ja, ja, ¡claro!\\x02",
+    "c1602.bin:6179": "Se obtuvo: \\x1f\\x07\\x02\\x07\\x00.\\x02",
+    "c1602.bin:6240": "El cofre contiene \\x1f\\x07\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x07\\x02\\x07\\x00.\\x02",
+    "c1602.bin:6361": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "c1602.bin:6493": "Se obtuvo: \\x1f\\x07\\x02\\x07\\x00.\\x02",
+    "c1602.bin:6554": "El cofre contiene \\x1f\\x07\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x07\\x02\\x07\\x00.\\x02",
+    "c1602.bin:6675": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "c1602.bin:6807": "Se obtuvo: \\x1f\\x07\\x02\\x07\\x00.\\x02",
+    "c1602.bin:6868": "El cofre contiene \\x1f\\x07\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x07\\x02\\x07\\x00.\\x02",
+    "c1602.bin:6989": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "c1602.bin:7303": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

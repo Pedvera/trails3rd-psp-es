@@ -1,0 +1,11 @@
+{
+  "file": "h3300.bin",
+  "scope": "Chest/item templates",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes and placeholders preserved verbatim.",
+  "strings": {
+    "h3300.bin:325": "Se obtuvo: \\x1f\\x04\\x02\\x07\\x00.\\x02",
+    "h3300.bin:386": "El cofre contiene \\x1f\\x04\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x04\\x02\\x07\\x00.\\x02",
+    "h3300.bin:507": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+  }
+}

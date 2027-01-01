@@ -61,6 +61,9 @@
     "m3101.bin:6982": "\\x07\\x05Richard usó la llave del cuartel general.\\x02",
     "m3101.bin:7053": "#115F#6P...Compañeros.\\x02\\x03Más adelante les esperarán\\x01pruebas aún más duras que las anteriores.\\x02",
     "m3101.bin:7307": "Compañeros",
-    "m3101.bin:7317": "\\x07\\x00#4S¡Sí!\\x02"
+    "m3101.bin:7317": "\\x07\\x00#4S¡Sí!\\x02",
+    "m3101.bin:737": "Se obtuvo: \\x1fv\\x01\\x07\\x00.\\x02",
+    "m3101.bin:798": "El cofre contiene \\x1fv\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fv\\x01\\x07\\x00.\\x02",
+    "m3101.bin:919": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

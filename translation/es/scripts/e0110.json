@@ -207,6 +207,7 @@
     "e0110.bin:19102": "#1841F#12PBueno, era de esperar.\\x02",
     "e0110.bin:19144": "#1440F#11P...Por ahora no queda\\x01otra que rendirse.\\x02",
     "e0110.bin:19436": "\\x07\\x05Encendí el interruptor del terminal,\\x01pero no hay ninguna reacción.\\x02",
-    "e0110.bin:19483": "\\x07\\x05Parece que el motor orbal\\x01no arranca.\\x02"
+    "e0110.bin:19483": "\\x07\\x05Parece que el motor orbal\\x01no arranca.\\x02",
+    "e0110.bin:17131": "Se obtuvo: \\x1fU\\x03\\x07\\x00.\\x02"
   }
 }

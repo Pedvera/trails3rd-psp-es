@@ -395,6 +395,10 @@
     "e1110.bin:43533": "\\x07\\x05En la estantería está \\\"Carnelia\\\".\\x02",
     "e1110.bin:43585": "[Tomos 1-6]\\x01[Tomos 7-último]\\x01",
     "e1110.bin:43683": "[Leer tomo 1]\\x01[Leer tomo 2]\\x01[Leer tomo 3]\\x01[Leer tomo 4]\\x01[Leer tomo 5]\\x01[Leer tomo 6]\\x01[Salir]\\x01",
-    "e1110.bin:43983": "[Leer tomo 7]\\x01[Leer tomo 8]\\x01[Leer tomo 9]\\x01[Leer tomo 10]\\x01[Leer último tomo]\\x01[Salir]\\x01"
+    "e1110.bin:43983": "[Leer tomo 7]\\x01[Leer tomo 8]\\x01[Leer tomo 9]\\x01[Leer tomo 10]\\x01[Leer último tomo]\\x01[Salir]\\x01",
+    "e1110.bin:5053": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "e1110.bin:5367": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "e1110.bin:5681": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "e1110.bin:5995": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

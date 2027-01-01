@@ -36,6 +36,9 @@
     "m3102.bin:4503": "Renne",
     "m3102.bin:4509": "\\x07\\x00#1305FHmm...\\x02",
     "m3102.bin:4618": "#1069F#5PUgh...\\x01¡Esto es una locura!\\x02",
-    "m3102.bin:4658": "#117F#5P¡No podemos ganarle\\x01en un combate justo!\\x02\\x03¡Retirémonos sin hacer locuras!\\x02"
+    "m3102.bin:4658": "#117F#5P¡No podemos ganarle\\x01en un combate justo!\\x02\\x03¡Retirémonos sin hacer locuras!\\x02",
+    "m3102.bin:525": "Se obtuvo: \\x1fH\\x01\\x07\\x00.\\x02",
+    "m3102.bin:586": "El cofre contiene \\x1fH\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fH\\x01\\x07\\x00.\\x02",
+    "m3102.bin:707": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }
