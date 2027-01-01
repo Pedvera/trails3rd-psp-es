@@ -26,6 +26,10 @@
     "u4100.bin:4436": "#175F#5P……………………………\\x02\\x03#176F...Entendido.\\x01Tienen razón.\\x02",
     "u4100.bin:4512": "#1063F#6PBien... entonces\\x01observemos la ciudad mientras\\x01vamos hacia el castillo.\\x02\\x03Parece que rondan enemigos\\x01bastante peligrosos,\\x01así que vayamos con cuidado.\\x02",
     "u4100.bin:4683": "#1443F#4P...Entendido.\\x02",
-    "u4100.bin:4708": "#062F#2P¡S-sí!\\x02"
+    "u4100.bin:4708": "#062F#2P¡S-sí!\\x02",
+    "u4100.bin:6054": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u4100.bin:6368": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u4100.bin:6414": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u4100.bin:6115": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
   }
 }

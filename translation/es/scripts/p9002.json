@@ -7,6 +7,7 @@
     "p9002.bin:1335": "\\x07\\x05#2S#40WAquí concedo fragmentos de memoria y bendiciones...\\x02",
     "p9002.bin:1444": "\\x07\\x05#2S#40W    Has superado la prueba.  \\x01#500W \\x01#40WAquí concedo fragmentos de memoria y bendiciones...\\x07\\x00\\x02",
     "p9002.bin:1601": "\\x07\\x05#40W  Supera mi prueba...\\x01#500W \\x01#40W    Y entonces te daré  \\x01 fragmentos de memoria y bendiciones.\\x07\\x00\\x02",
-    "p9002.bin:1896": "\\x18\\x07\\x05Servicio exprés de los Capua «Lince»\\x02"
+    "p9002.bin:1896": "\\x18\\x07\\x05Servicio exprés de los Capua «Lince»\\x02",
+    "p9002.bin:1940": "Empezar desde el principio\\x01Ir directo a la fase de disparo\\x01"
   }
 }

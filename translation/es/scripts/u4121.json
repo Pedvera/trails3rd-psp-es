@@ -19,6 +19,8 @@
     "u4121.bin:1918": "#1063F#6PLo siento, pero parece que\\x01tendremos que arreglárnoslas solos.\\x02",
     "u4121.bin:2761": "\\x07\\x05#40WTú, la espléndida bailarina de cabello plateado,\\x01  tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
     "u4121.bin:3536": "\\x07\\x05#40WTú, la muchacha que adora pescar,\\x01  tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
-    "u4121.bin:4121": "\\x07\\x05Parece que la comunicación orbal no funciona.\\x02"
+    "u4121.bin:4121": "\\x07\\x05Parece que la comunicación orbal no funciona.\\x02",
+    "u4121.bin:2410": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "u4121.bin:2468": "【Sí】\\x01【No】\\x01"
   }
 }

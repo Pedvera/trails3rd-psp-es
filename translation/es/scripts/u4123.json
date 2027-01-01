@@ -5,6 +5,8 @@
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
   "strings": {
     "u4123.bin:648": "\\x07\\x05#40WTú, la espléndida bailarina de cabello plateado,\\x01  tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
-    "u4123.bin:1190": "\\x07\\x05Parece que la comunicación orbal no funciona.\\x02"
+    "u4123.bin:1190": "\\x07\\x05Parece que la comunicación orbal no funciona.\\x02",
+    "u4123.bin:297": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "u4123.bin:355": "【Sí】\\x01【No】\\x01"
   }
 }

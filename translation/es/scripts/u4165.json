@@ -24,6 +24,8 @@
     "u4165.bin:4028": "\\x07\\x05#40W    El camino ya se ha abierto...\\x01#500W \\x01#40W    Porta la «Prueba» de desafío,\\x01  y atraviesa la «Puerta»...\\x07\\x00\\x02",
     "u4165.bin:4137": "\\x07\\x05#40W     El camino ya se ha abierto...\\x01#500W \\x01#40WPasa a través de la «Puerta».\\x07\\x00\\x02",
     "u4165.bin:4219": "\\x07\\x05#40WTú, el musculoso luchador inquebrantable,\\x01  tráelo ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
-    "u4165.bin:4886": "\\x07\\x05La puerta está cerrada con llave.\\x02"
+    "u4165.bin:4886": "\\x07\\x05La puerta está cerrada con llave.\\x02",
+    "u4165.bin:2867": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u4165.bin:2928": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
   }
 }

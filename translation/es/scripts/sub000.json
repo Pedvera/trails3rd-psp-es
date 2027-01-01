@@ -4,6 +4,7 @@
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Eligible dialogue/text included; pending items are menus/system prompts, ruby, chests or empty lines.",
   "strings": {
-    "sub000.bin:355": "\\x07\\x05¿Abrir la “puerta”?\\x18\\x02"
+    "sub000.bin:355": "\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "sub000.bin:407": "【Sí】\\x01【No】\\x01"
   }
 }

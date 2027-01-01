@@ -183,6 +183,8 @@
     "p7000.bin:12814": "\\x07\\x05Hay un pozo.\\x01Parece que aún no está seco.\\x02",
     "p7000.bin:13226": "\\x07\\x05Hay un pozo.\\x01Parece que aún no está seco.\\x02",
     "p7000.bin:15728": "\\x07\\x05Ries registró su hábito.\\x02\\x03Entonces, del bolsillo del pecho,\\x01salió una vieja llave de latón.\\x02",
-    "p7000.bin:18484": "\\x07\\x05La puerta está cerrada con llave.\\x02"
+    "p7000.bin:18484": "\\x07\\x05La puerta está cerrada con llave.\\x02",
+    "p7000.bin:4610": "【Guardar】\\x01【Continuar al siguiente episodio】\\x01",
+    "p7000.bin:19074": "【Usar la llave】\\x01【No usar】\\x01"
   }
 }

@@ -7,6 +7,10 @@
     "u2512.bin:4195": "\\x07\\x05#40W     El camino ya se ha abierto...\\x01#500W \\x01#40WAtraviesa la «Puerta».\\x07\\x00\\x02",
     "u2512.bin:4277": "\\x07\\x05#40W  Las miras dan vueltas por el mundo...\\x01  Aunque a veces se pierdan,\\x01  al dar vueltas se vuelven su sustento.\\x01#500W \\x01#40W  Ofrézcanme «50.000 miras».\\x01  Y la «Puerta» se abrirá...\\x07\\x00\\x02",
     "u2512.bin:4643": "\\x07\\x05¡Pagó 50.000 miras!\\x18\\x02",
-    "u2512.bin:4688": "\\x07\\x05No hay suficientes miras.\\x02"
+    "u2512.bin:4688": "\\x07\\x05No hay suficientes miras.\\x02",
+    "u2512.bin:3834": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "u2512.bin:3892": "【Sí】\\x01【No】\\x01",
+    "u2512.bin:4478": "\\x07\\x05¿Ofrecer 『50.000 mira』 y\\x01abrir la “puerta”?\\x18\\x02",
+    "u2512.bin:4553": "【Sí】\\x01【No】\\x01"
   }
 }

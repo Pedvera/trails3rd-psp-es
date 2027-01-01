@@ -6,6 +6,13 @@
   "strings": {
     "t3112.bin:482": "#561F#40W#5P...Eso ya lo sé.\\x02\\x03Aunque mamá no me lo diga,\\x01eso ya lo sé...\\x02\\x03#069FPero... ¡pero...!\\x02\\x03¡Entonces, ¿qué soy yo?!\\x02\\x03#068F¡¿Que siga sin poder hacer nada...?!\\x02",
     "t3112.bin:720": "#561F#40W#5P............Es cierto.\\x01Voy a consultarlo con papá.\\x02\\x03Quizá papá\\x01lo entienda...\\x02",
-    "t3112.bin:910": "\\x07\\x05Tita insertó la tarjeta de autenticación en la ranura.\\x02"
+    "t3112.bin:910": "\\x07\\x05Tita insertó la tarjeta de autenticación en la ranura.\\x02",
+    "t3112.bin:1382": "　【 Azotea 】\u0001　【 Piso 5 】\u0001　【 Piso 4 】\u0001　【 Piso 3 】\u0001　【 Piso 2 】\u0001　【 Piso 1 】\u0001★【 Sótano 1 】\u0001　【Bajar】\u0001",
+    "t3112.bin:1520": "　【 Azotea 】\u0001　【 Piso 5 】\u0001　【 Piso 4 】\u0001　【 Piso 3 】\u0001　【 Piso 2 】\u0001★【 Piso 1 】\u0001　【 Sótano 1 】\u0001　【Bajar】\u0001",
+    "t3112.bin:1658": "　【 Azotea 】\u0001　【 Piso 5 】\u0001　【 Piso 4 】\u0001　【 Piso 3 】\u0001★【 Piso 2 】\u0001　【 Piso 1 】\u0001　【 Sótano 1 】\u0001　【Bajar】\u0001",
+    "t3112.bin:1796": "　【 Azotea 】\u0001　【 Piso 5 】\u0001　【 Piso 4 】\u0001★【 Piso 3 】\u0001　【 Piso 2 】\u0001　【 Piso 1 】\u0001　【 Sótano 1 】\u0001　【Bajar】\u0001",
+    "t3112.bin:1934": "　【 Azotea 】\u0001　【 Piso 5 】\u0001★【 Piso 4 】\u0001　【 Piso 3 】\u0001　【 Piso 2 】\u0001　【 Piso 1 】\u0001　【 Sótano 1 】\u0001　【Bajar】\u0001",
+    "t3112.bin:2072": "　【 Azotea 】\u0001★【 Piso 5 】\u0001　【 Piso 4 】\u0001　【 Piso 3 】\u0001　【 Piso 2 】\u0001　【 Piso 1 】\u0001　【 Sótano 1 】\u0001　【Bajar】\u0001",
+    "t3112.bin:2210": "★【 Azotea 】\u0001　【 Piso 5 】\u0001　【 Piso 4 】\u0001　【 Piso 3 】\u0001　【 Piso 2 】\u0001　【 Piso 1 】\u0001　【 Sótano 1 】\u0001　【Bajar】\u0001"
   }
 }
