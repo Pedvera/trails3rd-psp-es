@@ -1,8 +1,8 @@
 {
   "file": "p7000.bin",
-  "scope": "Phantasma recreates the Casa Aster (partial draft 154/192; continues at p7000.bin:19460; 18 dialogue lines, 10 system/menu/UI notes, 1 chest placeholder and 9 empty lines pending)",
+  "scope": "Phantasma recreates the Casa Aster (dialogue complete 172/192; 10 system/menu/UI notes, 1 chest placeholder and 9 empty lines pending)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 154 eligible lines through p7000.bin:19147; next untranslated dialogue line is p7000.bin:19460. Control codes preserved verbatim; page/line breaks preserved. System/menu/UI notes, chest placeholders and empty lines left untranslated.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through p7000.bin:21044. Control codes preserved verbatim; page/line breaks preserved. System/menu/UI notes, chest placeholders and empty lines left untranslated.",
   "strings": {
     "p7000.bin:3218": "#273F#5P¿¡El emblema de la Copa Estelar...!?\\x02",
     "p7000.bin:3318": "#113F#5P¿¡El emblema de la Copa Estelar...!?\\x02",
@@ -157,6 +157,24 @@
     "p7000.bin:18787": "#1802F#4P........................\\x02",
     "p7000.bin:18831": "#1065F#5PCuando abras esa puerta...\\x01ya no podrás volver atrás.\\x02\\x03#1840FConocerás toda la verdad\\x01de lo que ocurrió aquel día.\\x02\\x03...¿Estás dispuesta a eso?\\x02",
     "p7000.bin:18986": "#1802F#4P........................\\x02",
-    "p7000.bin:19147": "#1443F#4P...Es justo lo que quiero.\\x02\\x03#1445FEstos cinco años...\\x01nunca pude aceptarlo.\\x02\\x03Después de aquello, todos,\\x01incluida yo, fuimos acogidos en otras instituciones...\\x02\\x03Antes de empezar mi formación como escudera,\\x01vine a ver este lugar\\x01y ya lo habían demolido...\\x02\\x03#1446FPor eso...\\x01hace tiempo que estoy dispuesta.\\x02\\x03#1806FSobre todo... porque quiero acercarme\\x01a mi hermana y a Kevin.\\x02"
+    "p7000.bin:19147": "#1443F#4P...Es justo lo que quiero.\\x02\\x03#1445FEstos cinco años...\\x01nunca pude aceptarlo.\\x02\\x03Después de aquello, todos,\\x01incluida yo, fuimos acogidos en otras instituciones...\\x02\\x03Antes de empezar mi formación como escudera,\\x01vine a ver este lugar\\x01y ya lo habían demolido...\\x02\\x03#1446FPor eso...\\x01hace tiempo que estoy dispuesta.\\x02\\x03#1806FSobre todo... porque quiero acercarme\\x01a mi hermana y a Kevin.\\x02",
+    "p7000.bin:19460": "#1067F#5P¿Ah, sí...?\\x02\\x03#1840FEntendido.\\x01Entremos de una vez.\\x02",
+    "p7000.bin:19524": "#1448F#4PSí...\\x02",
+    "p7000.bin:19595": "#1445F#6P........................\\x02",
+    "p7000.bin:19655": "#1007F#5PE-este...\\x02\\x03#1025F¿Será mejor que esperemos\\x01nosotras fuera?\\x02",
+    "p7000.bin:19751": "#1505F#5P...Señor Kevin.\\x02\\x03#1502F¿Será mejor que esperemos\\x01nosotros fuera?\\x02",
+    "p7000.bin:19844": "#1545F#5PHmm, Kevin.\\x02\\x03#1540FAunque es sumamente interesante,\\x01¿será mejor que esperemos\\x01nosotros fuera?\\x02",
+    "p7000.bin:19969": "#267F#5POigan, señores.\\x02\\x03¿Renne y los demás deberíamos\\x01esperar fuera?\\x02",
+    "p7000.bin:20070": "#065F#5PE-este...\\x02\\x03#067FNosotras...\\x01deberíamos esperar fuera, ¿verdad?\\x02",
+    "p7000.bin:20165": "#176F#5P...Señor Kevin.\\x02\\x03#178F¿Sería mejor que esperáramos\\x01nosotros fuera?\\x02",
+    "p7000.bin:20256": "#1169F#5PEh... señor Kevin.\\x02\\x03#1382F¿Será mejor que esperemos\\x01nosotras fuera?\\x02",
+    "p7000.bin:20355": "#1526F#5POye...\\x02\\x03#1534F¿Será mejor que esperemos\\x01nosotras fuera?\\x02",
+    "p7000.bin:20448": "#053F#5POye...\\x02\\x03#050F¿Será mejor que esperemos\\x01nosotros fuera?\\x02",
+    "p7000.bin:20532": "#215F#5PE-este...\\x02\\x03#212F¿Nosotros deberíamos\\x01esperar fuera?\\x02",
+    "p7000.bin:20626": "#813F#5PE-este...\\x02\\x03#810F¿Nosotras deberíamos\\x01esperar fuera...?\\x02",
+    "p7000.bin:20719": "#074F#5PHmm...\\x02\\x03#070F¿Será mejor que esperemos\\x01nosotros fuera?\\x02",
+    "p7000.bin:20800": "#115F#5P...Padre Kevin.\\x02\\x03#110F¿Será mejor que esperemos\\x01nosotros fuera?\\x02",
+    "p7000.bin:20940": "#1075F#2PNo...\\x01si es posible, vengan conmigo.\\x02\\x03#1840FEn cierto sentido,\\x01también es un asunto que les concierne.\\x02",
+    "p7000.bin:21044": "#1075F#2PNo...\\x01si es posible, vengan conmigo.\\x02\\x03#1840FEn cierto sentido,\\x01también es un asunto que les concierne.\\x02"
   }
 }
