@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01T12:04:15-03:00",
-  "updated_display": "01/01/2027 12:04 (-03:00)",
-  "translated_strings": 19205,
-  "translated_scripts": 292,
+  "updated_at": "2027-01-01T12:09:22-03:00",
+  "updated_display": "01/01/2027 12:09 (-03:00)",
+  "translated_strings": 19260,
+  "translated_scripts": 293,
   "total_spans": 23628,
   "total_files": 352,
-  "remaining_spans": 4423,
-  "pct_spans": 81.3,
-  "pct_scripts": 83.0,
+  "remaining_spans": 4368,
+  "pct_spans": 81.5,
+  "pct_scripts": 83.2,
   "by_prefix": [
     {
       "prefix": "m",
@@ -48,11 +48,11 @@
     {
       "prefix": "e",
       "label": "Prólogo y epílogo",
-      "strings": 1557,
-      "scripts": 12,
+      "strings": 1612,
+      "scripts": 13,
       "corpus_spans": 1961,
       "corpus_files": 13,
-      "pct": 79.4
+      "pct": 82.2
     },
     {
       "prefix": "p",
