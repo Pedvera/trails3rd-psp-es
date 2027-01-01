@@ -1,0 +1,16 @@
+{
+  "file": "u7000_1.bin",
+  "scope": "Ruins exploration (partial draft 8/544; continues at u7000_1.bin:1614; the rest of dialogue, location title, ruby, chest and empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 8 eligible lines through u7000_1.bin:1584; next untranslated dialogue line is u7000_1.bin:1614. Control codes preserved verbatim; page/line breaks preserved. Location-title line with fullwidth Japanese annotation at u7000_1.bin:1426, ruby, chest and empty lines left untranslated.",
+  "strings": {
+    "u7000_1.bin:424": "#1079F#6PEso es......\\x02",
+    "u7000_1.bin:870": "#1063F#5PVaya......\\x01qué cosa tan sugerente.\\x02\\x03Por la factura,\\x01parece que no es cosa\\x01de la época zemuriana.\\x02",
+    "u7000_1.bin:980": "#1440F#5PCierto......\\x01Parece una estela, no un dispositivo.\\x02",
+    "u7000_1.bin:1055": "#1444F#5P...Ah.\\x01Hay algo escrito abajo.\\x02",
+    "u7000_1.bin:1103": "#1079F#5POh, es verdad.\\x02",
+    "u7000_1.bin:1310": "#1067F#6PA ver, a ver......\\x02",
+    "u7000_1.bin:1545": "#1079F#6P………………………………\\x02",
+    "u7000_1.bin:1584": "#1802F#11P...¿Qué es esto?\\x02"
+  }
+}
