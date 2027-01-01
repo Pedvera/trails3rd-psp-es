@@ -229,23 +229,25 @@ def nav(current: str) -> str:
 
 
 def header(current: str) -> str:
+    cta = "" if current == "colaborar.html" else '\n    <a class="btn btn-primary btn-nav" href="colaborar.html">Reportar errata</a>'
     return f"""<a class="skip-link" href="#contenido">Saltar al contenido</a>
-<header class="site-header">
+<header class="site-header" data-od-id="topnav">
   <div class="wrap masthead">
     <a class="brand" href="index.html" aria-label="Trails 3rd ES, inicio">
       <span class="brand-mark" aria-hidden="true">T3</span>
       <span class="brand-text"><strong>Trails 3rd ES</strong><span>Traducción fan · PSP</span></span>
     </a>
-    <nav class="nav-links" aria-label="Navegación principal">{nav(current)}</nav>
+    <nav class="nav-links" aria-label="Navegación principal">{nav(current)}</nav>{cta}
   </div>
 </header>"""
 
 
 def footer() -> str:
-    return f"""<footer class="site-footer">
+    return f"""<footer class="site-footer" data-od-id="footer">
   <div class="wrap footer-grid">
     <div class="footer-colophon">
-      <p><strong>Trails 3rd ES</strong> · Traducción fan al español de <em>The Legend of Heroes: Trails in the Sky the 3rd</em> (PSP, ULJM05353 v1.01).</p>
+      <p class="footer-brand"><span class="brand-mark" aria-hidden="true">T3</span> Trails 3rd ES</p>
+      <p>Traducción fan al español de <em>The Legend of Heroes: Trails in the Sky the 3rd</em> (PSP, ULJM05353 v1.01).</p>
       <p>Proyecto abierto y sin fines de lucro. No se distribuye el juego: solo herramientas, documentación y traducción propia. Textos en <strong>CC BY-SA 4.0</strong>; código del toolkit base bajo MIT.</p>
       <p>Obra original © Nihon Falcom / XSEED Games. Proyecto no oficial, sin afiliación ni respaldo.</p>
     </div>
@@ -253,7 +255,7 @@ def footer() -> str:
       <p><a href="{REPO_URL}" target="_blank" rel="noopener noreferrer">Repositorio en GitHub ↗</a></p>
       <p><a href="{REPO_URL}/issues" target="_blank" rel="noopener noreferrer">Issues / erratas ↗</a></p>
       <p><a href="colaborar.html">Cómo colaborar</a></p>
-      <p class="footer-updated"><small>Actualizado: {e(datetime.now().astimezone().strftime("%d/%m/%Y %H:%M"))}</small></p>
+      <p class="footer-updated">Actualizado: {e(datetime.now().astimezone().strftime("%d/%m/%Y %H:%M"))}</p>
     </div>
   </div>
 </footer>"""
@@ -268,9 +270,9 @@ def page(title: str, current: str, body: str, description: str = "") -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{e(title)}</title>
   <meta name="description" content="{e(desc)}">
-  <meta name="theme-color" content="#f3ecdd">
+  <meta name="theme-color" content="#000000">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/newsreader-normal-300_800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-tight-300_700-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -287,16 +289,15 @@ def page(title: str, current: str, body: str, description: str = "") -> str:
 
 
 def post_card(p: dict) -> str:
-    cover = ""
+    media = ""
     if p["image"]:
-        cover = f'<div class="post-thumb"><img src="{e(p["image"])}" alt="{e(p["image_alt"] or p["title"])}" loading="lazy"></div>'
-    return f"""<a class="post-row" href="bitacora.html#{e(p["slug"])}">
-  <div class="post-date"><span class="tag">{e(p["tag"])}</span><time datetime="{e(p["date"])}">{e(p["date_display"])}</time></div>
-  <div class="post-body">
+        media = f'\n  <div class="post-media"><img src="{e(p["image"])}" alt="{e(p["image_alt"] or p["title"])}" loading="lazy"></div>'
+    return f"""<a class="post-card" href="bitacora.html#{e(p["slug"])}">{media}
+  <div class="post-card-body">
+    <div class="post-meta"><span class="pill">{e(p["tag"])}</span><time datetime="{e(p["date"])}">{e(p["date_display"])}</time></div>
     <h3>{e(p["title"])}</h3>
     <p>{e(p["excerpt"])}</p>
   </div>
-  {cover}
 </a>"""
 
 
@@ -313,69 +314,75 @@ def render_index(progress: dict, posts: list[dict]) -> str:
       </div>""")
     bars_html = "\n".join(bars)
     body = f"""
-<section class="hero">
-  <div class="wrap hero-grid">
+<section class="hero" data-od-id="hero">
+  <div class="wrap hero-split">
     <div class="hero-copy">
-      <p class="hero-kicker">Fan translation · japonés → español</p>
-      <h1>Trails in the Sky the 3rd,<br><em>en español.</em></h1>
+      <p class="hero-kicker">Traducción fan · japonés → español</p>
+      <h1>Trails in the Sky the 3rd,<br><span class="hero-em">en español.</span></h1>
       <p class="hero-lead">Un proyecto abierto para traducir al español neutro el tercer capítulo de la trilogía de Liberl en PSP. Acá podés seguir el avance, leer la bitácora y revisar el borrador completo del guion.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="guion.html">Explorar el guion →</a>
-        <a class="btn btn-text" href="colaborar.html">Reportar una errata →</a>
+        <a class="btn btn-primary" href="guion.html">Explorar el guion</a>
+        <a class="btn btn-outline" href="colaborar.html">Reportar una errata</a>
       </div>
-      <p class="notice"><strong>Borrador abierto:</strong> todos los textos son borradores asistidos por IA y quedan pendientes de revisión humana. Tu ojo crítico es parte del proceso.</p>
+      <p class="hero-note"><strong>Borrador abierto:</strong> todos los textos son borradores asistidos por IA y quedan pendientes de revisión humana. Tu ojo crítico es parte del proceso.</p>
     </div>
-    <figure class="hero-proof">
-      <div class="proof-frame">
+    <figure class="hero-visual">
+      <div class="hero-shot">
         <img src="assets/capturas/prologo-01.png" width="960" height="540" alt="Prueba local del prólogo: el Anfitrión dice «Hace diez años, un día como hoy, nuestra empresa Conrad…» en español.">
       </div>
-      <figcaption><span>Prueba de pantalla</span> Prólogo · diálogo del Anfitrión en una ISO de prueba</figcaption>
+      <div class="hero-float">
+        <div class="hero-float-top">
+          <span class="hero-float-label">Avance global</span>
+          <span class="hero-float-pct">{p["pct_spans"]:.1f}%</span>
+        </div>
+        <div class="hero-progress" role="progressbar" aria-label="Avance global del corpus" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{p["pct_spans"]:.1f}"><span style="width:{p["pct_spans"]:.1f}%;--bar-scale:1"></span></div>
+        <p class="hero-float-note">{fmt_int(p["translated_strings"])} cadenas en {p["translated_scripts"]} de {p["total_files"]} scripts · actualizado {e(p["updated_display"])}</p>
+      </div>
     </figure>
   </div>
-  <div class="wrap">
-    <dl class="ledger" aria-label="Resumen de avance">
-      <div class="ledger-item ledger-main">
-        <dt>Avance global</dt>
-        <dd><span class="numeral">{p["pct_spans"]:.1f}%</span><span class="ledger-note">del corpus, medido sobre spans del guion</span></dd>
-      </div>
-      <div class="ledger-item">
-        <dt>Cadenas traducidas</dt>
-        <dd><span class="numeral">{fmt_int(p["translated_strings"])}</span><span class="ledger-note">100% en borrador, pendientes de revisión humana</span></dd>
-      </div>
-      <div class="ledger-item">
-        <dt>Scripts iniciados</dt>
-        <dd><span class="numeral">{p["translated_scripts"]} <small>/ {p["total_files"]}</small></span><span class="ledger-note">{p["pct_scripts"]:.1f}% del total de archivos</span></dd>
-      </div>
-      <div class="ledger-item">
-        <dt>Spans restantes</dt>
-        <dd><span class="numeral">{fmt_int(p["remaining_spans"])}</span><span class="ledger-note">sobre {fmt_int(p["total_spans"])} spans del corpus</span></dd>
-      </div>
-    </dl>
-  </div>
 </section>
 
-<section class="section" id="taller">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Cómo se traduce</h2>
-      <p>Cada tanda elige un script, traduce sus cadenas, valida los códigos de control y deja el borrador listo para que alguien lo revise.</p>
+<section class="section section-stats" data-od-id="stats">
+  <div class="wrap stats-grid">
+    <div class="stat">
+      <div class="stat-num">{fmt_int(p["translated_strings"])}</div>
+      <p class="stat-label">cadenas traducidas, todas en borrador y pendientes de revisión humana.</p>
     </div>
-    <div class="workshop">
-      <figure class="workshop-shot">
-        <img src="assets/capturas/prologo-02.png" width="960" height="540" alt="Prueba local del prólogo: el Caballero Enmascarado dice «Desde luego, por su historial, es todo un personaje.» en español." loading="lazy">
-        <figcaption>Prueba local · Prólogo · diálogo del Caballero Enmascarado</figcaption>
-      </figure>
-      <ol class="steps">
-        <li><span class="step-no">01</span><div><h3>Extraer</h3><p>Los spans del guion japonés marcan el total del corpus ({fmt_int(CORPUS_TOTAL_SPANS)}). Cada script se separa y se validan sus códigos de control.</p></div></li>
-        <li><span class="step-no">02</span><div><h3>Traducir</h3><p>Las cadenas en español viven en archivos JSON versionados dentro de <code>translation/es/scripts/</code>; nada de capturas de pantalla estáticas como única fuente.</p></div></li>
-        <li><span class="step-no">03</span><div><h3>Validar y probar</h3><p>Se revisan etiquetas, longitudes y glifos de la fuente PSP, y el parche se prueba en PPSSPP sobre una ISO propia sin tocar la original.</p></div></li>
-        <li><span class="step-no">04</span><div><h3>Revisar</h3><p>El <a href="guion.html">visor de guion</a> permite leer todos los borradores, buscar por texto o archivo y abrir un issue de GitHub desde una línea concreta.</p></div></li>
-      </ol>
+    <div class="stat">
+      <div class="stat-num">{p["translated_scripts"]} <span class="stat-unit">/ {p["total_files"]}</span></div>
+      <p class="stat-label">scripts iniciados: {p["pct_scripts"]:.1f}% de los archivos del corpus.</p>
+    </div>
+    <div class="stat">
+      <div class="stat-num">{fmt_int(p["remaining_spans"])}</div>
+      <p class="stat-label">spans restantes sobre {fmt_int(p["total_spans"])} extraídos del guion japonés.</p>
     </div>
   </div>
 </section>
 
-<section class="section" id="avance">
+<section class="section section-ice" data-od-id="how">
+  <div class="wrap">
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Cómo se traduce</h2>
+        <p>Cada tanda elige un script, traduce sus cadenas, valida los códigos de control y deja el borrador listo para que alguien lo revise.</p>
+      </div>
+      <div class="how-grid">
+        <figure class="shot-figure">
+          <img src="assets/capturas/prologo-02.png" width="960" height="540" alt="Prueba local del prólogo: el Caballero Enmascarado dice «Desde luego, por su historial, es todo un personaje.» en español." loading="lazy">
+          <figcaption>Prueba local · Prólogo · diálogo del Caballero Enmascarado</figcaption>
+        </figure>
+        <ol class="steps">
+          <li><span class="step-num">01</span><div><h3>Extraer</h3><p>Los spans del guion japonés marcan el total del corpus ({fmt_int(CORPUS_TOTAL_SPANS)}). Cada script se separa y se validan sus códigos de control.</p></div></li>
+          <li><span class="step-num">02</span><div><h3>Traducir</h3><p>Las cadenas en español viven en archivos JSON versionados dentro de <code>translation/es/scripts/</code>; nada de capturas de pantalla estáticas como única fuente.</p></div></li>
+          <li><span class="step-num">03</span><div><h3>Validar y probar</h3><p>Se revisan etiquetas, longitudes y glifos de la fuente PSP, y el parche se prueba en PPSSPP sobre una ISO propia sin tocar la original.</p></div></li>
+          <li><span class="step-num">04</span><div><h3>Revisar</h3><p>El <a href="guion.html">visor de guion</a> permite leer todos los borradores, buscar por texto o archivo y abrir un issue de GitHub desde una línea concreta.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-od-id="progress">
   <div class="wrap">
     <div class="section-head">
       <h2>Avance por tipo de script</h2>
@@ -397,23 +404,21 @@ def render_index(progress: dict, posts: list[dict]) -> str:
   </div>
 </section>
 
-<section class="section" id="bitacora">
+<section class="section section-ice" data-od-id="log">
   <div class="wrap">
     <div class="section-head">
       <h2>Últimos avances</h2>
-      <a class="text-link" href="bitacora.html">Ver toda la bitácora →</a>
+      <a class="link-arrow" href="bitacora.html">Ver toda la bitácora <span aria-hidden="true">→</span></a>
     </div>
-    <div class="post-list">{latest}</div>
+    <div class="post-grid">{latest}</div>
   </div>
 </section>
 
-<section class="closing">
-  <div class="wrap closing-grid">
-    <div>
-      <h2>¿Encontraste algo raro o una mejor forma de decirlo?</h2>
-      <p>Podés reportar una errata desde el visor o abrir un issue general. No hace falta saber programar; alcanza con indicar archivo, línea y una propuesta.</p>
-    </div>
-    <a class="btn btn-paper" href="colaborar.html">Cómo ayudar →</a>
+<section class="cta" data-od-id="cta">
+  <div class="wrap cta-inner">
+    <h2>¿Encontraste algo raro o una mejor forma de decirlo?</h2>
+    <p>Podés reportar una errata desde el visor o abrir un issue general. No hace falta saber programar; alcanza con indicar archivo, línea y una propuesta.</p>
+    <a class="btn btn-primary" href="colaborar.html">Cómo ayudar</a>
   </div>
 </section>"""
     return page("Trails 3rd ES — Traducción al español", "index.html", body)
@@ -437,15 +442,15 @@ def render_bitacora(posts: list[dict]) -> str:
   <div class="blog-body">{post["html"]}</div>
 </article>""")
     body = f"""
-<section class="page-head">
+<section class="page-hero" data-od-id="page-head">
   <div class="wrap">
     <p class="hero-kicker">Bitácora del proyecto</p>
     <h1>Avances, sin spoilers pesados.</h1>
     <p class="page-lead">Entradas breves sobre hitos de traducción, zonas del juego que se van cubriendo y capturas de cómo se ve el texto en pantalla. La bitácora se actualiza por día, no por cada tanda automática.</p>
-    <p class="notice"><strong>Nota:</strong> las capturas corresponden a pruebas locales con una ISO propia; el repositorio no incluye archivos del juego.</p>
+    <p class="dark-note"><strong>Nota:</strong> las capturas corresponden a pruebas locales con una ISO propia; el repositorio no incluye archivos del juego.</p>
   </div>
 </section>
-<section class="section section-tight">
+<section class="section section-ice" data-od-id="timeline">
   <div class="wrap-narrow timeline">{''.join(articles)}</div>
 </section>"""
     return page("Bitácora — Trails 3rd ES", "bitacora.html", body)
@@ -462,15 +467,15 @@ def render_guion(scripts: list[dict], progress: dict) -> str:
     if other:
         chips.append('<button class="chip" type="button" data-prefix="' + e(other[0]) + '" aria-pressed="false">otros</button>')
     body = f"""
-<section class="page-head">
+<section class="page-hero" data-od-id="page-head">
   <div class="wrap">
     <p class="hero-kicker">Borrador abierto</p>
     <h1>Guion traducido.</h1>
     <p class="page-lead">Todo lo que ya tiene borrador en español, ordenado por archivo. Podés buscar por texto, archivo o zona, abrir un script y reportar una línea concreta. Son <strong>{progress["translated_scripts"]} scripts</strong> y <strong>{fmt_int(progress["translated_strings"])} cadenas</strong> al {e(progress["updated_display"])}.</p>
-    <p class="notice"><strong>Importante:</strong> estos textos son borradores de IA pendientes de revisión humana. Los códigos de control se muestran atenuados; <code>&#92;x01</code> se representa como salto de línea. No hay texto japonés ni archivos del juego en este visor.</p>
+    <p class="dark-note"><strong>Importante:</strong> estos textos son borradores de IA pendientes de revisión humana. Los códigos de control se muestran atenuados; <code>&#92;x01</code> se representa como salto de línea. No hay texto japonés ni archivos del juego en este visor.</p>
   </div>
 </section>
-<section class="section section-tight">
+<section class="section section-ice" data-od-id="viewer">
   <div class="wrap">
     <div class="viewer-tools">
       <label class="visually-hidden" for="script-search">Buscar en el guion</label>
@@ -479,7 +484,7 @@ def render_guion(scripts: list[dict], progress: dict) -> str:
     </div>
     <p class="results-count" id="results-count" aria-live="polite">Cargando guiones…</p>
     <div class="script-grid" id="script-grid"></div>
-    <noscript><p class="notice">El visor necesita JavaScript para cargar el índice de guiones. También podés revisar los JSON directamente en <a href="{REPO_URL}/tree/main/translation/es/scripts">translation/es/scripts</a>.</p></noscript>
+    <noscript><p class="note">El visor necesita JavaScript para cargar el índice de guiones. También podés revisar los JSON directamente en <a href="{REPO_URL}/tree/main/translation/es/scripts">translation/es/scripts</a>.</p></noscript>
   </div>
 </section>
 <dialog class="script-dialog" id="script-dialog" aria-labelledby="dialog-title">
@@ -494,17 +499,17 @@ def render_guion(scripts: list[dict], progress: dict) -> str:
 
 def render_colaborar(progress: dict) -> str:
     body = f"""
-<section class="page-head">
+<section class="page-hero" data-od-id="page-head">
   <div class="wrap">
     <p class="hero-kicker">Revisión humana</p>
     <h1>Tu mirada también traduce.</h1>
     <p class="page-lead">La traducción está en borrador y necesita hablantes nativos de español que lean, marquen dudas y propongan mejores formas de decir las cosas. No hace falta saber programar ni conocer el juego de memoria.</p>
-    <p class="notice"><strong>Estado actual:</strong> {fmt_int(progress["translated_strings"])} cadenas en {progress["translated_scripts"]} scripts, todas pendientes de revisión humana ({progress["pct_spans"]:.1f}% del corpus).</p>
+    <p class="dark-note"><strong>Estado actual:</strong> {fmt_int(progress["translated_strings"])} cadenas en {progress["translated_scripts"]} scripts, todas pendientes de revisión humana ({progress["pct_spans"]:.1f}% del corpus).</p>
   </div>
 </section>
-<section class="section section-tight">
+<section class="section section-ice" data-od-id="colaborar">
   <div class="wrap two-col">
-    <div class="prose">
+    <div class="prose info-card">
       <h2>Cómo reportar una errata</h2>
       <p>La forma más rápida es abrir el <a href="guion.html">visor de guion</a>, buscar el archivo o la frase y usar <strong>“Reportar esta línea”</strong>. Eso abre un issue de GitHub con el archivo, la clave y el texto actual ya cargados.</p>
       <p>Si preferís escribirlo acá, completá el formulario de la derecha: se arma un issue nuevo con el formato de errata. Podés adjuntar una captura en el mismo issue si hace falta.</p>
@@ -522,7 +527,7 @@ def render_colaborar(progress: dict) -> str:
         <li><strong>QA en emulador/PSP:</strong> reportar textos cortados, códigos visibles o errores de pantalla.</li>
         <li><strong>Herramientas:</strong> mejorar validadores, fuente o builder; ver <a href="{REPO_URL}/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.</li>
       </ul>
-      <p class="notice"><strong>Regla del proyecto:</strong> no subas ISO, ROM, ejecutables, assets originales ni el corpus japonés completo. Solo documentación, herramientas y texto traducido propio.</p>
+      <p class="note"><strong>Regla del proyecto:</strong> no subas ISO, ROM, ejecutables, assets originales ni el corpus japonés completo. Solo documentación, herramientas y texto traducido propio.</p>
     </div>
     <div class="report-sheet">
       <h2>Preparar reporte</h2>
@@ -534,7 +539,7 @@ def render_colaborar(progress: dict) -> str:
         <div class="field"><label for="report-proposal">Corrección propuesta</label><textarea id="report-proposal" name="report-proposal" placeholder="Escribí tu propuesta o describí el problema"></textarea></div>
         <div class="form-actions">
           <button class="btn btn-primary" type="submit">Abrir issue en GitHub ↗</button>
-          <a class="btn btn-text" href="{REPO_URL}/issues" target="_blank" rel="noopener noreferrer">Ver issues existentes ↗</a>
+          <a class="link-arrow" href="{REPO_URL}/issues" target="_blank" rel="noopener noreferrer">Ver issues existentes ↗</a>
         </div>
         <p class="form-note form-note-end">¿Preferís GitHub directamente? <a href="{REPO_URL}/issues/new/choose" target="_blank" rel="noopener noreferrer">Crear issue en blanco ↗</a></p>
       </form>
