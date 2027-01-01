@@ -23,6 +23,7 @@
     "m5504.bin:5558": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "m5504.bin:5619": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
     "m5504.bin:5872": "\\x07\\x05Selecciona una opción.\\x18\\x02",
-    "m5504.bin:5918": "\\x07\\x05Selecciona una opción.\\x18\\x02"
+    "m5504.bin:5918": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5504.bin:3921": "Se obtuvo: \\x1f[\\x03\\x07\\x00.\\x02"
   }
 }

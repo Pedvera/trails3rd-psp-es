@@ -21,6 +21,21 @@
     "m5502.bin:5916": "Inclinar a la derecha\\x01Inclinar a la izquierda\\x01Salir\\x01",
     "m5502.bin:6304": "Devolver a su posición original\\x01Salir\\x01",
     "m5502.bin:6583": "Bajar la palanca\\x01Salir\\x01",
-    "m5502.bin:6694": "Devolver a su posición original\\x01Salir\\x01"
+    "m5502.bin:6694": "Devolver a su posición original\\x01Salir\\x01",
+    "m5502.bin:2395": "Se obtuvo: \\x1ft\\x00\\x07\\x00.\\x02",
+    "m5502.bin:2456": "El cofre contiene \\x1ft\\x00\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1ft\\x00\\x07\\x00.\\x02",
+    "m5502.bin:2577": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5502.bin:2709": "Se obtuvo: \\x1f\\x14\\x06\\x07\\x00.\\x02",
+    "m5502.bin:2770": "El cofre contiene \\x1f\\x14\\x06\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x14\\x06\\x07\\x00.\\x02",
+    "m5502.bin:2891": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5502.bin:3023": "Se obtuvo: \\x1f'\\x05\\x07\\x00.\\x02",
+    "m5502.bin:3084": "El cofre contiene \\x1f'\\x05\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f'\\x05\\x07\\x00.\\x02",
+    "m5502.bin:3205": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5502.bin:3519": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5502.bin:3833": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5502.bin:3965": "Se obtuvo: \\x1fn\\x01\\x07\\x00.\\x02",
+    "m5502.bin:4026": "El cofre contiene \\x1fn\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fn\\x01\\x07\\x00.\\x02",
+    "m5502.bin:4147": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5502.bin:4461": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

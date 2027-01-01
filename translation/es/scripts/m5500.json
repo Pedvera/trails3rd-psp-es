@@ -10,6 +10,10 @@
     "m5500.bin:1372": "Inclinar a la derecha\\x01Inclinar a la izquierda\\x01Salir\\x01",
     "m5500.bin:1760": "Devolver a su posición original\\x01Salir\\x01",
     "m5500.bin:2044": "Inclinar a la derecha\\x01Inclinar a la izquierda\\x01Salir\\x01",
-    "m5500.bin:2228": "Devolver a su posición original\\x01Salir\\x01"
+    "m5500.bin:2228": "Devolver a su posición original\\x01Salir\\x01",
+    "m5500.bin:735": "Se obtuvo: \\x1ft\\x00\\x07\\x00.\\x02",
+    "m5500.bin:796": "El cofre contiene \\x1ft\\x00\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1ft\\x00\\x07\\x00.\\x02",
+    "m5500.bin:917": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5500.bin:1231": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

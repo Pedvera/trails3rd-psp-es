@@ -54,6 +54,8 @@
     "m5503.bin:8742": "【Sí】\\x01【No】\\x01",
     "m5503.bin:8828": "\\x07\\x05¿Ir a la Pequeña Fortaleza de Grimsel?\\x02",
     "m5503.bin:8886": "【Sí】\\x01【No】\\x01",
-    "m5503.bin:7338": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
+    "m5503.bin:7338": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m5503.bin:773": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5503.bin:6146": "Se obtuvo: \\x1fZ\\x03\\x07\\x00.\\x02"
   }
 }

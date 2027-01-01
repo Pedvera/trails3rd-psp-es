@@ -22,6 +22,23 @@
     "m5404.bin:7879": "\\x07\\x05#40W  Los que carecen de «hazañas» pueden irse...\\x01       Si desean ser reconocidos,\\x01no hay otro camino que acumular batallas...\\x01\\x01Cuando superen 400 combates,\\x01  abriré mi «Puerta»...\\x07\\x00\\x02",
     "m5404.bin:6027": "Usar la tarjeta de seguridad\\x01No usar\\x01",
     "m5404.bin:7528": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
-    "m5404.bin:7586": "【Sí】\\x01【No】\\x01"
+    "m5404.bin:7586": "【Sí】\\x01【No】\\x01",
+    "m5404.bin:1973": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5404.bin:2287": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5404.bin:2601": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5404.bin:2915": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5404.bin:3047": "Se obtuvo: \\x1fF\\x01\\x07\\x00.\\x02",
+    "m5404.bin:3108": "El cofre contiene \\x1fF\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fF\\x01\\x07\\x00.\\x02",
+    "m5404.bin:3229": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5404.bin:3543": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5404.bin:3857": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5404.bin:4171": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5404.bin:4485": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5404.bin:4799": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5404.bin:4931": "Se obtuvo: \\x1fa\\x01\\x07\\x00.\\x02",
+    "m5404.bin:4992": "El cofre contiene \\x1fa\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fa\\x01\\x07\\x00.\\x02",
+    "m5404.bin:5113": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5404.bin:5427": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5404.bin:5741": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }
