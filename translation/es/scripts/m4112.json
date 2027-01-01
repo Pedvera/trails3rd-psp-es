@@ -74,6 +74,7 @@
     "m4112.bin:14276": "Tocar el disco de caracteres\\x01Dejarlo por ahora\\x01",
     "m4112.bin:14914": "\\x07\\x02#40W    El Rey de las Sombras anuncia──\\x01#500W \\x01#40W     Lo que sigue es la Fortaleza Inexpugnable.\\x01#500W \\x01#40W    Acompañado del sucesor del Santo de la Espada,\\x01   pueden tocar el disco de caracteres.\\x07\\x00\\x02",
     "m4112.bin:15139": "\\x07\\x02#40W    El Rey de las Sombras anuncia──\\x01#500W \\x01#40W     Lo que sigue es la Fortaleza Inexpugnable.\\x01#500W \\x01#40W    Acompañado del sucesor del Santo de la Espada,\\x01   pueden tocar el disco de caracteres.\\x07\\x00\\x02",
-    "m4112.bin:15356": "\\x07\\x05El monumento de piedra carmesí no tiene nada grabado.\\x02"
+    "m4112.bin:15356": "\\x07\\x05El monumento de piedra carmesí no tiene nada grabado.\\x02",
+    "m4112.bin:16722": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

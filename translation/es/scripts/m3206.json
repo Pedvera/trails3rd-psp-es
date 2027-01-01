@@ -9,6 +9,10 @@
     "m3206.bin:2577": "Usar la llave C-03\\x01No usar\\x01",
     "m3206.bin:892": "Se obtuvo: \\x1f<\\x03\\x07\\x00.\\x02",
     "m3206.bin:953": "El cofre contiene \\x1f<\\x03\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f<\\x03\\x07\\x00.\\x02",
-    "m3206.bin:1074": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "m3206.bin:1074": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3206.bin:1432": "\\x07\\x05El cofre está vacío.\\x02",
+    "m3206.bin:1739": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3206.bin:2053": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3206.bin:2367": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

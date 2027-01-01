@@ -109,6 +109,13 @@
     "m5400.bin:18849": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "m5400.bin:18910": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
     "m5400.bin:19193": "\\x07\\x05Selecciona una opción.\\x18\\x02",
-    "m5400.bin:19239": "\\x07\\x05Selecciona una opción.\\x18\\x02"
+    "m5400.bin:19239": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "m5400.bin:2178": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5400.bin:2536": "\\x07\\x05El cofre está vacío.\\x02",
+    "m5400.bin:2887": "\\x07\\x05El cofre está vacío.\\x02",
+    "m5400.bin:3048": "\\x07\\x05El cofre está vacío.\\x02",
+    "m5400.bin:3209": "\\x07\\x05El cofre está vacío.\\x02",
+    "m5400.bin:3516": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5400.bin:15245": "Se obtuvo: \\x1f7\\x03\\x07\\x00.\\x02"
   }
 }

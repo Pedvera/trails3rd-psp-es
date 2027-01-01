@@ -5,6 +5,32 @@
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
   "strings": {
     "m5403.bin:2335": "\\x07\\x02#56Isepith de tierra × 200\\x01\\x07\\x02#57Isepith de agua × 200\\x01\\x07\\x02#58Isepith de fuego × 200\\x01\\x07\\x02#59Isepith de viento × 200\\x01\\x07\\x02#62Isepith de tiempo × 200\\x01\\x07\\x02#60Isepith de espacio × 200\\x01\\x07\\x02#61Isepith de espejismo × 200\\x01\\x07\\x00 obtenidos.\\x02",
-    "m5403.bin:5512": "\\x07\\x02#56Isepith de tierra × 200\\x01\\x07\\x02#57Isepith de agua × 200\\x01\\x07\\x02#58Isepith de fuego × 200\\x01\\x07\\x02#59Isepith de viento × 200\\x01\\x07\\x02#62Isepith de tiempo × 200\\x01\\x07\\x02#60Isepith de espacio × 200\\x01\\x07\\x02#61Isepith de espejismo × 200\\x01\\x07\\x00 obtenidos.\\x02"
+    "m5403.bin:5512": "\\x07\\x02#56Isepith de tierra × 200\\x01\\x07\\x02#57Isepith de agua × 200\\x01\\x07\\x02#58Isepith de fuego × 200\\x01\\x07\\x02#59Isepith de viento × 200\\x01\\x07\\x02#62Isepith de tiempo × 200\\x01\\x07\\x02#60Isepith de espacio × 200\\x01\\x07\\x02#61Isepith de espejismo × 200\\x01\\x07\\x00 obtenidos.\\x02",
+    "m5403.bin:1693": "Se obtuvo: \\x1f\\x06\\x02\\x07\\x00.\\x02",
+    "m5403.bin:1754": "El cofre contiene \\x1f\\x06\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x06\\x02\\x07\\x00.\\x02",
+    "m5403.bin:1875": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5403.bin:2007": "Se obtuvo: \\x1fx\\x04\\x07\\x00.\\x02",
+    "m5403.bin:2068": "El cofre contiene \\x1fx\\x04\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fx\\x04\\x07\\x00.\\x02",
+    "m5403.bin:2189": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5403.bin:2547": "\\x07\\x05El cofre está vacío.\\x02",
+    "m5403.bin:2672": "Se obtuvo: \\x1fG\\x01\\x07\\x00.\\x02",
+    "m5403.bin:2733": "El cofre contiene \\x1fG\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fG\\x01\\x07\\x00.\\x02",
+    "m5403.bin:2854": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5403.bin:2986": "Se obtuvo: \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m5403.bin:3047": "El cofre contiene \\x1f\\x01\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m5403.bin:3168": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5403.bin:3482": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5403.bin:3796": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5403.bin:4110": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5403.bin:4424": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5403.bin:4556": "Se obtuvo: \\x1f\\x17\\x06\\x07\\x00.\\x02",
+    "m5403.bin:4617": "El cofre contiene \\x1f\\x17\\x06\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x17\\x06\\x07\\x00.\\x02",
+    "m5403.bin:4738": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5403.bin:5052": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5403.bin:5184": "Se obtuvo: \\x1f\\x06\\x02\\x07\\x00.\\x02",
+    "m5403.bin:5245": "El cofre contiene \\x1f\\x06\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x06\\x02\\x07\\x00.\\x02",
+    "m5403.bin:5366": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5403.bin:5724": "\\x07\\x05El cofre está vacío.\\x02",
+    "m5403.bin:5849": "Se obtuvo: \\x1f\\x04\\x02\\x07\\x00.\\x02"
   }
 }
