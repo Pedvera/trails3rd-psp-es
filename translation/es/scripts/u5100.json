@@ -103,6 +103,18 @@
     "u5100.bin:15291": "Joshua",
     "u5100.bin:15301": "\\x07\\x00#1505FQuizá...\\x01estén más allá de los caminos\\x01que se cortan de forma antinatural.\\x02\\x03#1502FPero parece que esto también\\x01sigue las 《Reglas》.\\x02\\x03Puede que si vamos allí ahora mismo\\x01no haya “nada”.\\x02",
     "u5100.bin:15502": "Kevin",
-    "u5100.bin:15510": "\\x07\\x00#1067Fsi pueden reorganizar el espacio,\\x01puede que sea posible...\\x02\\x03#1060F...No hay más remedio. Primero vayamos\\x01al 『Acueducto de Barstall』.\\x02"
+    "u5100.bin:15510": "\\x07\\x00#1067Fsi pueden reorganizar el espacio,\\x01puede que sea posible...\\x02\\x03#1060F...No hay más remedio. Primero vayamos\\x01al 『Acueducto de Barstall』.\\x02",
+    "u5100.bin:16697": "【Alojamiento del campo de entrenamiento】\\x01【Canal de Balstar】\\x01",
+    "u5100.bin:16745": "【Alojamiento del campo de entrenamiento】\\x01【Canal de Balstar】\\x01【Bosque de Saint-Croix】\\x01",
+    "u5100.bin:16814": "【Alojamiento del campo de entrenamiento】\\x01【Canal de Balstar】\\x01【Bosque de Saint-Croix】\\x01【Pequeña Fortaleza de Grimsel】\\x01",
+    "u5100.bin:16950": "\\x07\\x05¿Ir al Alojamiento del campo de entrenamiento?\\x02",
+    "u5100.bin:17002": "【Sí】\\x01【No】\\x01",
+    "u5100.bin:17088": "\\x07\\x05¿Ir al Canal de Balstar?\\x02",
+    "u5100.bin:17146": "【Sí】\\x01【No】\\x01",
+    "u5100.bin:17232": "\\x07\\x05¿Ir al Bosque de Saint-Croix?\\x02",
+    "u5100.bin:17290": "【Sí】\\x01【No】\\x01",
+    "u5100.bin:17376": "\\x07\\x05¿Ir a la Pequeña Fortaleza de Grimsel?\\x02",
+    "u5100.bin:17434": "【Sí】\\x01【No】\\x01",
+    "u5100.bin:18632": "\\x07\\x05　　　Gremio de Bracers\\x01【Campo de entrenamiento de Le Locle】\\x02"
   }
 }

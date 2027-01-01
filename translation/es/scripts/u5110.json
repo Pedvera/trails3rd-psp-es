@@ -18,6 +18,12 @@
     "u5110.bin:3467": "Voz de Gilbert",
     "u5110.bin:3482": "#5P#40WNo estoy llorando... no estoy llorando...\\x02\\x03Ugh... mastic...\\x01...hip, hip... ñam, ñam...\\x02",
     "u5110.bin:3881": "\\x07\\x05Una voz resuena en mi cabeza――\\x02",
-    "u5110.bin:3928": "\\x07\\x0c\\x18#2S#80W       Bienvenidos......\\x02\\x03Encomienda tu destino a los dados......\\x01 ¿Será buena o mala suerte...?\\x01    Solo los dados lo saben.\\x01  Muestra tus «dados».\\x02\\x03Y la «Puerta» se abrirá......\\x02"
+    "u5110.bin:3928": "\\x07\\x0c\\x18#2S#80W       Bienvenidos......\\x02\\x03Encomienda tu destino a los dados......\\x01 ¿Será buena o mala suerte...?\\x01    Solo los dados lo saben.\\x01  Muestra tus «dados».\\x02\\x03Y la «Puerta» se abrirá......\\x02",
+    "u5110.bin:2380": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u5110.bin:2694": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u5110.bin:2740": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u5110.bin:2441": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "u5110.bin:3685": "\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "u5110.bin:3728": "【Sí】\\x01【No】\\x01"
   }
 }

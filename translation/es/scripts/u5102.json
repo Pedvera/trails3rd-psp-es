@@ -186,6 +186,20 @@
     "u5102.bin:31071": "#1019F#6P¡E-espera!\\x01¡¿Por qué se ríen ahí?!\\x02",
     "u5102.bin:31127": "#1447F#11P...Ya veo.\\x01Así que no hacía falta preguntar.\\x02",
     "u5102.bin:31200": "#1007F#6PM-miren...\\x01No se den por satisfechos con eso.\\x02\\x03#1008FBueno, da igual; entremos rápido\\x01¡y vayamos a la 《Quinta Capa Estelar》!\\x02",
-    "u5102.bin:31311": "#1448F#11PSí, entendido.\\x02"
+    "u5102.bin:31311": "#1448F#11PSí, entendido.\\x02",
+    "u5102.bin:18417": "\\x07\\x05Kevin ha aprendido una nueva técnica S:\\x01\\x07\\x02『Lanza Demoníaca de Roa』\\x07\\x05.\\x02",
+    "u5102.bin:18494": "\\x07\\x05『Lanza Demoníaca de Roa』 se ha registrado como S-Break.\\x02",
+    "u5102.bin:32133": "【Alojamiento del campo de entrenamiento】\\x01【Canal de Balstar】\\x01",
+    "u5102.bin:32181": "【Alojamiento del campo de entrenamiento】\\x01【Canal de Balstar】\\x01【Bosque de Saint-Croix】\\x01",
+    "u5102.bin:32250": "【Alojamiento del campo de entrenamiento】\\x01【Canal de Balstar】\\x01【Bosque de Saint-Croix】\\x01【Pequeña Fortaleza de Grimsel】\\x01",
+    "u5102.bin:32386": "\\x07\\x05¿Ir al Alojamiento del campo de entrenamiento?\\x02",
+    "u5102.bin:32438": "【Sí】\\x01【No】\\x01",
+    "u5102.bin:32524": "\\x07\\x05¿Ir al Canal de Balstar?\\x02",
+    "u5102.bin:32582": "【Sí】\\x01【No】\\x01",
+    "u5102.bin:32668": "\\x07\\x05¿Ir al Bosque de Saint-Croix?\\x02",
+    "u5102.bin:32726": "【Sí】\\x01【No】\\x01",
+    "u5102.bin:32812": "\\x07\\x05¿Ir a la Pequeña Fortaleza de Grimsel?\\x02",
+    "u5102.bin:32870": "【Sí】\\x01【No】\\x01",
+    "u5102.bin:34495": "\\x07\\x05　　　Gremio de Bracers\\x01【Campo de entrenamiento de Le Locle】\\x02"
   }
 }

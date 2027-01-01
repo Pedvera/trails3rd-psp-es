@@ -26,6 +26,12 @@
     "u4165.bin:4219": "\\x07\\x05#40WTú, el musculoso luchador inquebrantable,\\x01  tráelo ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
     "u4165.bin:4886": "\\x07\\x05La puerta está cerrada con llave.\\x02",
     "u4165.bin:2867": "\\x07\\x05Selecciona una opción.\\x18\\x02",
-    "u4165.bin:2928": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
+    "u4165.bin:2928": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "u4165.bin:3181": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u4165.bin:3227": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u4165.bin:3328": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "u4165.bin:3444": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "u4165.bin:3386": "【Sí】\\x01【No】\\x01",
+    "u4165.bin:3502": "【Sí】\\x01【No】\\x01"
   }
 }

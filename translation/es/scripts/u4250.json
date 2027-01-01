@@ -20,6 +20,10 @@
     "u4250.bin:2101": "#1446F#2PDiosa...\\x02\\x03#1443FConcede descanso\\x01a estas almas extraviadas...!\\x02",
     "u4250.bin:2678": "#175F#12PUgh, ¿cómo es posible...?\\x02\\x03#177F¿Adónde habrá ido\\x01toda la gente del castillo?\\x02",
     "u4250.bin:2827": "#1065F#6PPor ahora...\\x01exploremos el castillo.\\x02\\x03#1063FPuede que encontremos\\x01alguna pista.\\x02",
-    "u4250.bin:2934": "#176F#12PSí...\\x02\\x03#178FLa sala de audiencias, el puesto de la guardia,\\x01la zona subterránea y el palacio de la Reina...\\x02\\x03Tendremos que recorrerlos todos.\\x02"
+    "u4250.bin:2934": "#176F#12PSí...\\x02\\x03#178FLa sala de audiencias, el puesto de la guardia,\\x01la zona subterránea y el palacio de la Reina...\\x02\\x03Tendremos que recorrerlos todos.\\x02",
+    "u4250.bin:3669": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u4250.bin:3983": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u4250.bin:4029": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u4250.bin:3730": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
   }
 }

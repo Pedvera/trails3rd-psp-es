@@ -21,6 +21,10 @@
     "u4241.bin:2037": "#1802F#6P¿Quiere decir...\\x01que el tiempo retrocedió?\\x02",
     "u4241.bin:2091": "#175F#11PNo, por más que sea\\x01eso es imposible.\\x02\\x03Ojalá sea solo una confusión...\\x02",
     "u4241.bin:2183": "#1063F#6P…………………………………\\x02\\x03#1065F...En cualquier caso,\\x01si confiamos en la guía del fantasma,\\x01parece que no queda más que avanzar.\\x02\\x03#1060FPreparemos el ánimo y\\x01bajemos al subterráneo.\\x02",
-    "u4241.bin:2347": "#172F#11P¡Sí...!\\x02"
+    "u4241.bin:2347": "#172F#11P¡Sí...!\\x02",
+    "u4241.bin:2774": "\\x07\\x05¿Activar el ascensor?\\x18\\x02",
+    "u4241.bin:2843": "Activar\\x01No activar\\x01",
+    "u4241.bin:3783": "\\x07\\x05¿Activar el ascensor?\\x18\\x02",
+    "u4241.bin:3852": "Activar\\x01No activar\\x01"
   }
 }

@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01T19:30:36-03:00",
-  "updated_display": "01/01/2027 19:30 (-03:00)",
-  "translated_strings": 19936,
+  "updated_at": "2027-01-01T19:35:17-03:00",
+  "updated_display": "01/01/2027 19:35 (-03:00)",
+  "translated_strings": 19991,
   "translated_scripts": 315,
   "total_spans": 23628,
   "total_files": 352,
-  "remaining_spans": 3692,
-  "pct_spans": 84.4,
+  "remaining_spans": 3637,
+  "pct_spans": 84.6,
   "pct_scripts": 89.5,
   "by_prefix": [
     {
@@ -30,11 +30,11 @@
     {
       "prefix": "u",
       "label": "Escenas",
-      "strings": 4499,
+      "strings": 4554,
       "scripts": 60,
       "corpus_spans": 5401,
       "corpus_files": 80,
-      "pct": 83.3
+      "pct": 84.3
     },
     {
       "prefix": "c",

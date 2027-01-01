@@ -21,6 +21,8 @@
     "u4203.bin:2897": "#560F#11PA-ah, ya veo...\\x01Tiene sentido.\\x02",
     "u4203.bin:2947": "#1448F#5PSi vamos a traerla,\\x01volvamos primero a la «Base».\\x02",
     "u4203.bin:3524": "#1063F#6P(...Antes de entrar al castillo,\\x01  traigamos a Julia.)\\x02\\x03(Estaba muy preocupada,\\x01  y parece conocer bien el interior.)\\x02",
-    "u4203.bin:4202": "\u0007\u0005#40W　　　Tú, espada guardiana del palacio real,\u0001　 junto con la espada firme que sirve a la casa real,\u0001　　 tráela ante mí.\u0001#500W \u0001#40W　Entonces la 《Puerta》 se abrirá......\u0007\u0000\u0002"
+    "u4203.bin:4202": "\u0007\u0005#40W　　　Tú, espada guardiana del palacio real,\u0001　 junto con la espada firme que sirve a la casa real,\u0001　　 tráela ante mí.\u0001#500W \u0001#40W　Entonces la 《Puerta》 se abrirá......\u0007\u0000\u0002",
+    "u4203.bin:3851": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "u4203.bin:3909": "【Sí】\\x01【No】\\x01"
   }
 }

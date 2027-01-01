@@ -12,6 +12,10 @@
     "u4200.bin:2266": "#1065F#11PLa probabilidad es alta.\\x02\\x03#1063F...¿Qué hacemos?\\x01¿Probamos en otro lugar?\\x02",
     "u4200.bin:2369": "#178F#5PSí...\\x01por ahora solo nos queda rogar a la Diosa\\x01por la seguridad de Su Majestad.\\x02\\x03Volvamos a explorar la ciudad.\\x02",
     "u4200.bin:2469": "#1060F#11PEntendido.\\x02\\x03En todo caso, recorramos\\x01todos los lugares accesibles.\\x02",
-    "u4200.bin:3076": "\\x07\\x05#40WTú, la espada guardiana del palacio,\\x01  junto a la espada firme que sirve a la familia real,\\x01  tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02"
+    "u4200.bin:3076": "\\x07\\x05#40WTú, la espada guardiana del palacio,\\x01  junto a la espada firme que sirve a la familia real,\\x01  tráela ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá...\\x07\\x00\\x02",
+    "u4200.bin:941": "\\x07\\x05¿Quieres desafiarlo a luchar?\\x02",
+    "u4200.bin:1015": "Desafiarlo a luchar\\x01Alejarse del lugar\\x01",
+    "u4200.bin:2725": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
+    "u4200.bin:2783": "【Sí】\\x01【No】\\x01"
   }
 }
