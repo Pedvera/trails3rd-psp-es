@@ -2,7 +2,7 @@
   "file": "t2500.bin",
   "scope": "Star Door / episode: daily life at the Royal Academy (dialogue complete; 1 chest, 2 ruby, 18 empty lines pending)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 45 dialogue lines through 5752; lines from 5784 onward NOT yet translated. Control codes preserved verbatim; page/line breaks preserved. Chest placeholder, ruby and empty lines left untranslated.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete; control codes preserved verbatim; page/line breaks preserved. Chest placeholder, ruby and empty lines left untranslated.",
   "strings": {
     "t2500.bin:3221": "Me pareció verlo\\x01hace un momento...\\x02",
     "t2500.bin:3270": "¡Bah, qué tipo tan escurridizo!\\x02",

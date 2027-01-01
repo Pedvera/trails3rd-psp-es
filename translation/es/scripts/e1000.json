@@ -1,8 +1,8 @@
 {
   "file": "e1000.bin",
-  "scope": "Quiz game, card duel, Salt Pillar report, Phantom Thief B, Epstein Foundation, imperial guild attacks report and Gordias-class plan (partial draft 370/467; continues at e1000.bin:60360; 18 non-menu dialogue lines, 15 fullwidth menus, 9 chests, 3 ruby, 1 UI loading line and 51 empty lines pending)",
+  "scope": "Complete translatable dialogue and documents (370/467; remaining 15 fullwidth menus, 9 chests, 3 ruby, 1 UI loading line and 51 empty lines left untranslated)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 370 eligible lines through e1000.bin:60316; next untranslated dialogue line is e1000.bin:60360. UI loading line e1000.bin:57880 left untranslated. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menus, chests, ruby and empty lines left untranslated.",
+  "notes": "Spanish neutral draft translated directly from Japanese. All eligible dialogue/document lines completed. UI loading line e1000.bin:57880, fullwidth menus, chests, ruby and empty lines left untranslated.",
   "strings": {
     "e1000.bin:636": "#6P#850FHola, eres tú.\\x01Veo que volviste.\\x02\\x03#6P¿Quieres hacer un cuestionario?\\x02",
     "e1000.bin:759": "Voz sospechosa",
@@ -373,6 +373,24 @@
     "e1000.bin:59874": "Avance de cada parte del plan\\x01",
     "e1000.bin:59938": "Nuevo motor orbal\\x01",
     "e1000.bin:59974": "\\x07\\x00Según el diseño del doctor Novartis,\\x01el desarrollo avanza sin problemas.\\x02\\x03Ya se ha probado con éxito el suministro orbal\\x01a los actuadores de cada parte――\\x02\\x03Sin embargo, el doctor muestra reparos ante\\x01la mala respuesta del mecanismo de vuelo.\\x01(※Sobre todo la baja respuesta del generador antigravedad.)\\x02\\x03Se juzga imposible su uso táctico en el estado actual.\\x01Además del despliegue por flotación con el mecanismo de vuelo,\\x01se estudia añadir propulsión con propulsores――\\x02",
-    "e1000.bin:60316": "Actuadores de cada parte\\x01"
+    "e1000.bin:60316": "Actuadores de cada parte\\x01",
+    "e1000.bin:60360": "\\x07\\x00El desarrollo de los actuadores se ha estancado.\\x01Porque no es posible reutilizarlos de las armas humanoides existentes.\\x02\\x03El aumento de tamaño del armamento principal incrementa el peso de combate,\\x01y surgen problemas en las pruebas de resistencia de las articulaciones de las piernas.\\x02\\x03Se prevé que la mejora será posible\\x01evitando la concentración de carga mediante control preciso――\\x02",
+    "e1000.bin:60609": "Armamento principal\\x01",
+    "e1000.bin:60639": "\\x07\\x00El armamento principal, el cañón de energía orbal,\\x01ya ha completado las pruebas de combate real――\\x02\\x03Sin embargo, por indicación del doctor Novartis,\\x01se estudia la instalación doble y se aplaza su implementación.\\x02\\x03Se prevé que el aumento de potencia requerido\\x01quede dentro de la potencia del nuevo motor orbal.\\x02",
+    "e1000.bin:60860": "Sistema de control\\x01",
+    "e1000.bin:60896": "\\x07\\x00El sistema de control está en experimentación――\\x02\\x03Para detalles de los resultados, consúltese el apartado correspondiente.\\x02",
+    "e1000.bin:60987": "Resultados de las pruebas de control\\x01",
+    "e1000.bin:61180": "\\x07\\x00Las pruebas de control con el sistema nervioso\\x01siguen en curso――\\x02\\x03Sin embargo, hasta la fecha\\x01no se ha alcanzado la precisión prevista.\\x02\\x03Los principales resultados obtenidos hasta ahora por el equipo del doctor Novartis\\x01pueden consultarse arriba.\\x02",
+    "e1000.bin:61388": "Ver resultados de las pruebas\\x01",
+    "e1000.bin:61431": "\\x07\\x00Sujeto: código A1　.........\\x01　　Anomalía de reacción en la fase 2 de conexión, inconsciente\\x02\\x01Sujeto: código B3　.........\\x01　　Anomalía de reacción en la fase 3 de conexión, paro cardíaco\\x02\\x01Sujeto: código C1　.........\\x01　　Anomalía de reacción en la fase 1 de conexión, pérdida de la razón\\x01　\\x02",
+    "e1000.bin:61637": "\\x07\\x00Sujeto: código D7　.........\\x01　　Anomalía de reacción en la fase 2 de conexión, inconsciente\\x02\\x01Sujeto: código E3　.........\\x01　　Anomalía de reacción en la fase 2 de conexión, paro cardíaco\\x02\\x01Sujeto: código F2　.........\\x01　　Anomalía de reacción en la fase 2 de conexión, inconsciente\\x01　\\x02",
+    "e1000.bin:61843": "\\x07\\x00Sujeto: código G4　.........\\x01　　Anomalía de reacción en la fase 3 de conexión, inconsciente\\x02\\x01Sujeto: código H1　.........\\x01　　Anomalía de reacción en la fase 2 de conexión, inconsciente\\x02\\x01Sujeto: código I6　.........\\x01　　Anomalía de reacción en la fase 4 de conexión, colapso mental\\x01　\\x02",
+    "e1000.bin:62060": "\\x07\\x00――Todos los sujetos fracasaron en la adaptación.\\x02\\x03Recibiendo sujetos de prueba de 《Sociedad》,\\x01se prevé continuar los experimentos en el futuro――\\x02",
+    "e1000.bin:62186": "Plan de desarrollo posterior\\x01",
+    "e1000.bin:62263": "\\x07\\x00――Aviso de suspensión temporal por parte de 《Sociedad》.\\x02\\x03El motivo es que no se confirma la estabilidad del sistema de control.\\x02\\x03En adelante, los sujetos que participen en las pruebas de conexión\\x01se limitarán a los candidatos seleccionados por 《Sociedad》――\\x02",
+    "e1000.bin:62502": "\\x07\\x05Sujeto: código R3――\\x01Sigue con vida tras la prueba de conexión de fase 4.\\x02\\x01※No obstante, presenta flashbacks leves.\\x02",
+    "e1000.bin:62617": "\\x07\\x05Sujeto: código R3――\\x01Logra comunicar su voluntad con 《Pater-Mater》.\\x02\\x03Se consulta con 《Sociedad》 la reanudación del desarrollo――\\x02\\x01El código R3 ya ha logrado pilotar la unidad real.\\x02\\x03Se consulta con 《Sociedad》 la reanudación del desarrollo――\\x02",
+    "e1000.bin:62849": "\\x07\\x00#20YEpisode 『Informe del plan experimental de clase Gordias』　～Fin～\\x02",
+    "e1000.bin:62969": "\\x07\\x02Has obtenido 10000 mira\\x07\\x00.\\x02"
   }
 }
