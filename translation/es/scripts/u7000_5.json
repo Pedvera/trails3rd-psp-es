@@ -1,0 +1,28 @@
+{
+  "file": "u7000_5.bin",
+  "scope": "Garden announcement and abyss area (partial draft 20/264; continues at u7000_5.bin:5820; 178 dialogue lines, 5 fullwidth menus at u7000_5.bin:1271,1465,1684,2765,2875, 24 chests, 10 ruby and 27 empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 20 eligible lines through u7000_5.bin:7062; next untranslated dialogue line in corpus order is u7000_5.bin:5820. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menus, chests, ruby and empty lines left untranslated.",
+  "strings": {
+    "u7000_5.bin:364": "#1615F#6P#12CPor cierto......\\x01tengo algo que informarles.\\x02\\x03#1613FSobre la 《Séptima Capa Estelar》,\\x01confirmé una extensa región distinta\\x01del lugar donde cayeron Kevin y los demás.\\x02\\x03Probablemente sea una zona peligrosa donde vagan\\x01conceptos hostiles llamados 《Demonios》......\\x02\\x03#1612FPor precaución coloqué un ancla......\\x01una 《Estela》, así que compruébenlo\\x01con la 《Piedra Direccional》.\\x02\\x03Debería haber aumentado en uno\\x01el número de lugares a los que teletransportarse.#0C\\x02",
+    "u7000_5.bin:738": "\\x07\\x02Se ha abierto el camino al 『Abismo』\\x07\\x05.\\x02",
+    "u7000_5.bin:774": "\\x07\\x05Se añadió un punto de teletransporte\\x01en la 《Séptima Capa Estelar》 del mapa,\\x01así que se puede explorar directamente desde allí.\\x02",
+    "u7000_5.bin:870": "\\x07\\x05En el 『Abismo』 vagan demonios y otros enemigos;\\x01allí se puede entrenar a los miembros del grupo\\x01con más eficiencia que en otros lugares.\\x02",
+    "u7000_5.bin:2081": "#1614F#12C#6PAh......\\x01La onda que siento de ustedes es......#0C\\x02",
+    "u7000_5.bin:2168": "#1612F#12C#6P¿¡E-eso es......?\\x01¡¿Piedra de Zemuria!?\\x02\\x03#1613FNo puede ser......\\x01que hasta algo así esté reproducido\\x01en el 《País de las Sombras》......\\x02\\x03¿Desde cuándo...?\\x01No, ¿acaso desde el principio...?#0C\\x02",
+    "u7000_5.bin:2381": "#1615F#12C#6P...Seguramente en su época\\x01ocurre lo mismo......\\x02\\x03La composición de ese material\\x01se consideraba imposible de analizar\\x01por cualquier medio.\\x02\\x03#1610FPero, por un milagroso azar,\\x01solo su método de trabajo fue descubierto.\\x02\\x03Si lo desean, usando las funciones\\x01del 《Jardín》, puedo crear equipo\\x01a partir de esa piedra.#0C\\x02",
+    "u7000_5.bin:2692": "\\x06\\x18\\x07\\x05¿Crear un arma con la Piedra de Zemuria?\\x02",
+    "u7000_5.bin:2818": "\\x06\\x18\\x07\\x05¿Qué arma quieres crear?\\x02",
+    "u7000_5.bin:3366": "#1616F#12C#6PFufu......\\x01Parece que salió bien.\\x02\\x03#1611FCuando encuentren otra de esas piedras,\\x01tráiganla a mí.\\x02\\x03Creo que podré crear equipo\\x01que les ayude.#0C\\x02",
+    "u7000_5.bin:3639": "#1616F#12C#6PFufu......\\x01Parece que salió bien.\\x02\\x03#1611FCuando encuentren otra de esas piedras,\\x01tráiganla a mí.\\x02\\x03Creo que podré crear equipo\\x01que les ayude.#0C\\x02",
+    "u7000_5.bin:3912": "#1616F#12C#6PFufu......\\x01Parece que salió bien.\\x02\\x03#1611FCuando encuentren otra de esas piedras,\\x01tráiganla a mí.\\x02\\x03Creo que podré crear equipo\\x01que les ayude.#0C\\x02",
+    "u7000_5.bin:4185": "#1616F#12C#6PFufu......\\x01Parece que salió bien.\\x02\\x03#1611FCuando encuentren otra de esas piedras,\\x01tráiganla a mí.\\x02\\x03Creo que podré crear equipo\\x01que les ayude.#0C\\x02",
+    "u7000_5.bin:4458": "#1616F#12C#6PFufu......\\x01Parece que salió bien.\\x02\\x03#1611FCuando encuentren otra de esas piedras,\\x01tráiganla a mí.\\x02\\x03Creo que podré crear equipo\\x01que les ayude.#0C\\x02",
+    "u7000_5.bin:4728": "#1616F#12C#6PFufu......\\x01Parece que salió bien.\\x02\\x03#1611FCuando encuentren otra de esas piedras,\\x01tráiganla a mí.\\x02\\x03Creo que podré crear equipo\\x01que les ayude.#0C\\x02",
+    "u7000_5.bin:5001": "#1616F#12C#6PFufu......\\x01Parece que salió bien.\\x02\\x03#1611FCuando encuentren otra de esas piedras,\\x01tráiganla a mí.\\x02\\x03Creo que podré crear equipo\\x01que les ayude.#0C\\x02",
+    "u7000_5.bin:5274": "#1616F#12C#6PFufu......\\x01Parece que salió bien.\\x02\\x03#1611FCuando encuentren otra de esas piedras,\\x01tráiganla a mí.\\x02\\x03Creo que podré crear equipo\\x01que les ayude.#0C\\x02",
+    "u7000_5.bin:5547": "#1616F#12C#6PFufu......\\x01Parece que salió bien.\\x02\\x03#1611FCuando encuentren otra de esas piedras,\\x01tráiganla a mí.\\x02\\x03Creo que podré crear equipo\\x01que les ayude.#0C\\x02",
+    "u7000_5.bin:6549": "#1615F#12C#6PSI see......\\x02\\x03#1610FCuando les apetezca,\\x01déjenme esa piedra.\\x02\\x03Creo que podré crear equipo\\x01que les ayude.#0C\\x02",
+    "u7000_5.bin:7062": "#1610F#12C¿Crear equipo a partir\\x01de la Piedra de Zemuria?\\x02\\x03Entendido.\\x01Elijan el tipo.#0C\\x02"
+  }
+}
