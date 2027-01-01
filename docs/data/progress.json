@@ -1,76 +1,76 @@
 {
-  "updated_at": "2027-01-01T20:49:45-03:00",
-  "updated_display": "01/01/2027 20:49 (-03:00)",
-  "translated_strings": 20816,
+  "updated_at": "2027-01-01T20:55:55-03:00",
+  "updated_display": "01/01/2027 20:55 (-03:00)",
+  "translated_strings": 20871,
   "translated_scripts": 352,
   "total_spans": 23628,
   "total_files": 352,
-  "remaining_spans": 2812,
-  "pct_spans": 88.1,
+  "remaining_spans": 2757,
+  "pct_spans": 88.3,
   "pct_scripts": 100.0,
   "by_prefix": [
     {
       "prefix": "m",
       "label": "Historia principal",
-      "strings": 4523,
+      "strings": 4530,
       "scripts": 115,
       "corpus_spans": 5774,
       "corpus_files": 115,
-      "pct": 78.3
+      "pct": 78.5
     },
     {
       "prefix": "t",
       "label": "Puertas y episodios",
-      "strings": 7562,
+      "strings": 7572,
       "scripts": 96,
       "corpus_spans": 8016,
       "corpus_files": 96,
-      "pct": 94.3
+      "pct": 94.5
     },
     {
       "prefix": "u",
       "label": "Escenas",
-      "strings": 4735,
+      "strings": 4765,
       "scripts": 80,
       "corpus_spans": 5401,
       "corpus_files": 80,
-      "pct": 87.7
+      "pct": 88.2
     },
     {
       "prefix": "c",
       "label": "Misiones y escenas",
-      "strings": 967,
+      "strings": 968,
       "scripts": 23,
       "corpus_spans": 1135,
       "corpus_files": 23,
-      "pct": 85.2
+      "pct": 85.3
     },
     {
       "prefix": "e",
       "label": "Prólogo y epílogo",
-      "strings": 1803,
+      "strings": 1808,
       "scripts": 13,
       "corpus_spans": 1961,
       "corpus_files": 13,
-      "pct": 91.9
+      "pct": 92.2
     },
     {
       "prefix": "p",
       "label": "Escenas",
-      "strings": 790,
+      "strings": 791,
       "scripts": 13,
       "corpus_spans": 818,
       "corpus_files": 13,
-      "pct": 96.6
+      "pct": 96.7
     },
     {
       "prefix": "r",
       "label": "Registros",
-      "strings": 407,
+      "strings": 408,
       "scripts": 9,
       "corpus_spans": 467,
       "corpus_files": 9,
-      "pct": 87.2
+      "pct": 87.4
     },
     {
       "prefix": "otros",

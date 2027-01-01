@@ -53,6 +53,8 @@
     "u7002.bin:10472": "\\x07\\x02#56ISepith de tierra × 200\\x01\\x07\\x02#57ISepith de agua × 200\\x01\\x07\\x02#58ISepith de fuego × 200\\x01\\x07\\x02#59ISepith de viento × 200\\x01\\x07\\x02#62ISepith de tiempo × 200\\x01\\x07\\x02#60ISepith de espacio × 200\\x01\\x07\\x02#61ISepith de espejismo × 200\\x01\\x07\\x00 obtenidos.\\x02",
     "u7002.bin:10693": "\\x07\\x05Se han heredado miras y sepith.\\x02",
     "u7002.bin:10739": "\\x07\\x05Se han heredado los objetos.\\x02",
-    "u7002.bin:10781": "\\x07\\x05Se han heredado los equipamientos.\\x02"
+    "u7002.bin:10781": "\\x07\\x05Se han heredado los equipamientos.\\x02",
+    "u7002.bin:10373": "Se obtuvo: \\x1f[\\x01\\x07\\x00.\\x02",
+    "u7002.bin:10411": "Se obtuvo: \\x1f[\\x01\\x07\\x00.\\x02"
   }
 }

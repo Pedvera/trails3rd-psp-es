@@ -23,6 +23,10 @@
     "u5111.bin:3684": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "u5111.bin:3745": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
     "u5111.bin:3998": "\\x07\\x05Selecciona una opción.\\x18\\x02",
-    "u5111.bin:4044": "\\x07\\x05Selecciona una opción.\\x18\\x02"
+    "u5111.bin:4044": "\\x07\\x05Selecciona una opción.\\x18\\x02",
+    "u5111.bin:1193": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u5111.bin:1507": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u5111.bin:1821": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u5111.bin:2089": "\\x07\\x05El cofre está vacío.\\x02"
   }
 }

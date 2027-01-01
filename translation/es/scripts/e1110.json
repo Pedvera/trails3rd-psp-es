@@ -399,6 +399,9 @@
     "e1110.bin:5053": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "e1110.bin:5367": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "e1110.bin:5681": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "e1110.bin:5995": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "e1110.bin:5995": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "e1110.bin:32823": "Hum, un canciller#2R novato# salido del ejército.\\x02",
+    "e1110.bin:37202": "Je, je, los crupieres también\\x01saben#2R conocen# cómo entretener.\\x02",
+    "e1110.bin:36585": "El gobierno central ha impuesto#6R decretado#\\x01una orden de silencio, y...\\x02"
   }
 }
