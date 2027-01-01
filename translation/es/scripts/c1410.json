@@ -1,8 +1,8 @@
 {
   "file": "c1410.bin",
-  "scope": "Bracer final exam briefing at the mountain hut (partial draft 15/26; continues at c1410.bin:2122; 10 dialogue lines and 1 ruby line pending)",
+  "scope": "Bracer final exam briefing at the mountain hut (dialogue complete 25/26; 1 ruby line pending)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 15 eligible lines through c1410.bin:2097; next untranslated dialogue line is c1410.bin:2122. Control codes preserved verbatim; page/line breaks preserved. Ruby lines left untranslated.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through c1410.bin:2804. Control codes preserved verbatim; page/line breaks preserved. Ruby lines left untranslated.",
   "strings": {
     "c1410.bin:601": "#1749F#6PDijeron que saldríamos de Ruan,\\x01así que tenía algo de ilusión, pero...\\x02",
     "c1410.bin:673": "#1765F#6PHum, no imaginé que\\x01me traerían a una cabaña\\x01en un valle lleno de niebla.\\x02",
@@ -18,6 +18,16 @@
     "c1410.bin:1764": "#555F#12P...Ustedes, ¿qué se creen\\x01que soy?\\x02",
     "c1410.bin:1826": "#1761F#6PEn fin, expliquen de una vez\\x01en qué consiste el examen.\\x02\\x03Me muero de ganas\\x01de mover el cuerpo.\\x02",
     "c1410.bin:1935": "#051F#12PHeh, sigues siendo\\x01tan bocazas.\\x02\\x03#053FBueno, entonces lo explicaré\\x01de inmediato.\\x02\\x03#050FEl examen es simple y claro:\\x01atravesar una cueva donde rondan monstruos.\\x02",
-    "c1410.bin:2097": "#1743F#6P¿U-una cueva?\\x02"
+    "c1410.bin:2097": "#1743F#6P¿U-una cueva?\\x02",
+    "c1410.bin:2122": "#1753F#6P¿Vamos a movernos otra vez?\\x02",
+    "c1410.bin:2157": "#051F#12PNo se preocupen.\\x01El lugar no está muy lejos.\\x02\\x03#053FEn fin, ustedes entrarán\\x01en esa cueva y avanzarán\\x01hasta el fondo.\\x02\\x03No hay límite de tiempo,\\x01pero los estaré esperando al fondo,\\x01así que apúrense todo lo que puedan.\\x02\\x03#050F――Eso es todo.\\x01¿Alguna pregunta?\\x02",
+    "c1410.bin:2416": "#1744F#6P¿Atravesar la cueva...?\\x02\\x03#1741FEn resumen, hay que avanzar\\x01despachando a los monstruos, ¿no?\\x02",
+    "c1410.bin:2504": "#1756F#6PEs simple,\\x01justo lo nuestro, ¿no?\\x02",
+    "c1410.bin:2556": "#1761F#6PHeh, heh, no parece que vaya a ser aburrido.\\x02",
+    "c1410.bin:2599": "#551F#12P...Parece que no hay preguntas.\\x02",
+    "c1410.bin:2652": "#051F#6PEntonces, señor Wemmler.\\x02\\x03Cuento con su apoyo.\\x02",
+    "c1410.bin:2738": "#12PEso está bien, pero...\\x02",
+    "c1410.bin:2766": "#12P¿De verdad está bien dejarlos ir?\\x02",
+    "c1410.bin:2804": "#053F#6PDéjemelo a mí, viejo.\\x02\\x03#051FVamos ya,\\x01entonces, al lugar del examen.\\x02"
   }
 }
