@@ -1,0 +1,19 @@
+{
+  "file": "c5408.bin",
+  "scope": "Ouroboros members after the incident (complete dialogue 11/12; translated 11; pending 0 other, 0 menu, 0 chest, 1 ruby, 0 empty",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Only eligible dialogue/narration lines translated; menus, system/UI notes, ruby, chests and empty lines left untranslated.",
+  "strings": {
+    "c5408.bin:1001": "#232F#6P#30W..............................\\x02",
+    "c5408.bin:1043": "#257F#6P#30W..............................\\x02\\x03#255F......Oye, Bleublanc.\\x02\\x03No te quedes callado y di algo......\\x02",
+    "c5408.bin:1283": "#256F#6P#30W......Tch................\\x02",
+    "c5408.bin:1361": "#257F#6P#30W......Así que al final,\\x01los demás no han vuelto......\\x02\\x03#253FLa cosa no tiene sentido, ¿eh?\\x02",
+    "c5408.bin:1459": "#232F#6P#30W......Parece que Renne ya ha salido\\x01de esta zona aérea.\\x02\\x03Luciola está desaparecida, pero......\\x01no tiene sentido que nos preocupemos.\\x02",
+    "c5408.bin:1581": "#252F#6P#30WJe, je......\\x01No es que me preocupe.\\x02\\x03#250FEs solo que sería una lástima\\x01que muriera.\\x02\\x03Solo rezaré para que no haya muerto\\x01en vano.\\x02",
+    "c5408.bin:1727": "#231F#6P#30WFufu, opino lo mismo.\\x02\\x03#232FPero...... en cuanto a Loewe,\\x01probablemente no haya esperanza.\\x02",
+    "c5408.bin:1817": "#257F#6P#30W......Sí.\\x02\\x03#256FTch, si hubiera sabido que pasaría esto,\\x01habría luchado contra él cuanto antes.\\x02\\x03Ese tipo siempre ponía excusas\\x01para evitar enfrentarse a mí......\\x02",
+    "c5408.bin:1966": "#230F#6P#30WA diferencia de nosotros,\\x01él tenía un objetivo claro.\\x02\\x03Y al parecer......\\x01logró ese objetivo.\\x02\\x03A estas horas, estará satisfecho.\\x02",
+    "c5408.bin:2112": "#257F#6P#30WTch......\\x02",
+    "c5408.bin:2335": "#254F#6P#30W......Después del festival...... ¿eh?.........\\x02"
+  }
+}

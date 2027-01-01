@@ -325,7 +325,13 @@ Actualizado: 2026-12-30
   - `r1204.json`: 107/129 (diálogo completo; 9 ruby, 1 cofre y 12 vacías).
   - `c3100.json`: 27/27 (completo).
   - `r0201.json`: 17/25 (diálogo y narración completos; 8 vacías).
-  - Total: **19567 cadenas** traducidas JP→ES neutro (296 scripts).
+  - `c5408.json`: 11/12 (diálogo completo; 1 ruby).
+  - `r2100.json`: 8/8 (completo).
+  - `r3403.json`: 8/8 (completo).
+  - `c0301.json`: 6/6 (completo).
+  - `c4200.json`: 9/12 (diálogo completo; 1 menú fullwidth y 2 vacías).
+  - `c1401.json`: 5/12 (narración completa; 1 ruby y 6 vacías).
+  - Total: **19614 cadenas** traducidas JP→ES neutro (302 scripts).
   - **Sesión silenciosa 2026-12-27/28**: archivos nuevos `e0110`, `e0710`, `e0810`, `e0900`, `m3201` y ampliación de `e0710`; continuación 2026-12-28: `m3101` (58 cadenas), `m3112` (47), `m3100` (23), `m3102` (33), `m4110` (55), `m4112` (71), `m5505` (67), `m7005` (56), `m7107` (72), `m7100` (83), `m7200` (62), `m7400` (57), `m7407` (49), `m5615` (43), `m5503` (50), `t1101` (65), `p7012` (58), `m7202` (43), `t2402` (52), `t4404` (72), `t4145` (54), `t4152` (73), `t4221` (46), `t4122` (59), `t4130` (58), `t4131` (57), `t4104` (47), `t4110` (46), `t4143` (46), `t4135` (53), `t4111` (38), `t1500` (43), `t3201` (48), `t3200` (49), `t3100` (57), `t3119` (59), `t3133` (56), `t2600` (58), `t2800` (41), `t2400` (40), `t2330` (40), `t4132` (25), `t4120` (34), `t4138` (21), `t4151` (17), `t2812` (78), `t4105` (85), `t4142` (77), `t3130` (42), `u2610` (61), `t3116` (37), `t3115` (36), `t3111` (35), `m7106` (37), `m7105` (38), `u7002` (50), `c1600` (57), `c1400` (50), `c3101` (79), `u7003` (57), `u4204` (48), `u2501` (76), `c4203` (45), `c4201` (50), `c3110` (34), `m7300` (39), `c1602` (38), `r2201` (40), `r2202` (35), `c0302` (40), `m7002` (40) y `m5513` (36). Todos los borradores quedan pendientes de revisión humana.
   - **Sesión silenciosa 2026-12-29 (extendida hasta 06:00 -03) — cierre final (05:43 -03)**: 84 scripts y 4.843 cadenas en borrador JP→ES neutro, todos validados con `tools/check_es_batch.py` (0 problemas de códigos de control). Pendientes para revisión humana: ruby, cofres, cadenas vacías y elementos de UI/gráficos fuera de alcance.
   - **Sesión silenciosa 2026-12-29 (continuación hasta 00:00 -03) — tanda 18:20 -03**: nuevo `c1601.json` (39 cadenas; 21 cofres y 21 vacías pendientes); total 85 scripts y 4.882 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
@@ -609,6 +615,7 @@ Actualizado: 2026-12-30
   - **Continuación automática 2027-01-01 — tanda 12:28 -03**: nuevo `r1204.json` parcial (+55 cadenas, 55/129; continuar desde `r1204.bin:5346`); total 294 scripts y 19.471 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
   - **Continuación automática 2027-01-01 — tanda 12:33 -03**: completado el diálogo de `r1204.json` (+52 cadenas, 107/129; quedan 9 ruby, 1 cofre y 12 vacías); total 294 scripts y 19.523 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
   - **Continuación automática 2027-01-01 — tanda 12:38 -03**: nuevos `c3100.json` completo (27/27) y `r0201.json` (17/25; 8 vacías), +44 cadenas; total 296 scripts y 19.567 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
+  - **Continuación automática 2027-01-01 — tanda 12:43 -03**: nuevos `c5408.json`, `r2100.json`, `r3403.json`, `c0301.json`, `c4200.json` y `c1401.json` (+47 cadenas); total 302 scripts y 19.614 cadenas en borrador, validado con `tools/check_es_batch.py` (0 problemas).
   - **ISO de prueba generada (2026-12-29 05:43 -03)**: `python work\build_revision_iso.py` reconstruyó `work\prueba_revision.iso` con los 84 JSON de `translation/es/scripts`, la fuente española inyectada en `start.dat`/`sfont.itp` y verificación de lectura (`verified start.dat in ISO; sfont len 10170`). Tamaño: **1.666.207.744 bytes** (~1,66 GB, >1 GB). Se amplió el mapa de plegado local de `work\build_revision_iso.py` para símbolos decorativos (`♪`, `■`, `【】`, `○`, etc.) usados en los diálogos. La ISO es local y **no se commitea** (`work/` está ignorado por Git); no se tocó la ISO original.
 - **Fuente y atlas (verificado en PPSSPP)**:
   - `data_3rd/start.dat` es un paquete precargado con 144 entradas; el juego carga desde ahí `sfont.itp` (crudo) y `pspfont.dat` (comprimido con FALCOM3; descomprime idéntico a `system/pspfont.dat`). Editar solo `system/sfont.itp` no surte efecto.

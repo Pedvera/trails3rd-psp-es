@@ -1,0 +1,16 @@
+{
+  "file": "r2100.bin",
+  "scope": "Kloe searching for Polly near Manoria (complete dialogue 8/8); translated 8; pending 0 other, 0 menu, 0 chest, 0 ruby, 0 empty",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Only eligible dialogue/narration lines translated; menus, system/UI notes, ruby, chests and empty lines left untranslated.",
+  "strings": {
+    "r2100.bin:609": "#3S#1717F#6P¡Polly!\\x01¡Sal y muéstrate!#2S\\x02",
+    "r2100.bin:674": "#1717F#4S#6P......¡Polly!#2S\\x02",
+    "r2100.bin:891": "#1716F(......No lo encuentro por ninguna parte......)\\x02\\x03#1713F(......Es mi culpa por haberme distraído.)\\x02\\x03(......Aunque normalmente\\x01  nunca lo pierdo de vista......!)\\x02",
+    "r2100.bin:1074": "#1714F¿Ah, eh?\\x02",
+    "r2100.bin:1251": "#1714F(......¿Estará bien por aquí??)\\x02",
+    "r2100.bin:1360": "#1900F(¿D-de dónde había venido?)\\x02",
+    "r2100.bin:1637": "#1715F¡Que no se puede venir\\x01tan lejos!\\x02",
+    "r2100.bin:1695": "#1714F............¿Eh?\\x01He llegado hasta un sitio muy lejano.\\x02\\x03#1712F¡N-no, no puede ser!\\x01No debo ir más allá de la aldea de Manoria\\x01por mi cuenta!\\x02"
+  }
+}

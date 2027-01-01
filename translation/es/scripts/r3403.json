@@ -1,0 +1,16 @@
+{
+  "file": "r3403.bin",
+  "scope": "Rumors about Fei and the tunnel to the Central Workshop (complete dialogue 8/8); translated 8; pending 0 other, 0 menu, 0 chest, 0 ruby, 0 empty",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Only eligible dialogue/narration lines translated; menus, system/UI notes, ruby, chests and empty lines left untranslated.",
+  "strings": {
+    "r3403.bin:299": "S-si es así, tengo que transmitirle al menos una palabra\\x01de mis sentimientos......\\x02",
+    "r3403.bin:362": "Eh, ¿cómo empiezo a decirlo......?\\x02",
+    "r3403.bin:398": "Murmullo, murmullo......\\x02",
+    "r3403.bin:429": "T-tú, el de ahí...... ¡escucha!\\x02",
+    "r3403.bin:461": "¡Parece que la senpai Fei por fin\\x01se va a convertir en mecánica\\x01del Arseille!\\x02",
+    "r3403.bin:537": "..................¡¡No puede ser...!!\\x01¡Ya no podré volver a verla!\\x02",
+    "r3403.bin:614": "#552FCreo que esos deben de estar\\x01en algún lugar del Taller Central......\\x02",
+    "r3403.bin:675": "#050F¿Así que más adelante está el túnel de Caldea......?\\x02\\x03#552FCreo que esos deben de estar\\x01en algún lugar del Taller Central......\\x02"
+  }
+}

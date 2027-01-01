@@ -1,0 +1,14 @@
+{
+  "file": "c0301.bin",
+  "scope": "Estelle catching insects (complete dialogue 6/6); translated 6; pending 0 other, 0 menu, 0 chest, 0 ruby, 0 empty",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Only eligible dialogue/narration lines translated; menus, system/UI notes, ruby, chests and empty lines left untranslated.",
+  "strings": {
+    "c0301.bin:568": "#290F#6PJe, je, je,\\x01¡huele a presa!\\x02",
+    "c0301.bin:643": "#296FMmm, creo que por aquí.\\x02",
+    "c0301.bin:792": "#291F#6P¡Bien, este árbol!\\x01¡Parece que quiere llamar la atención!\\x02",
+    "c0301.bin:930": "#291F#6PPegando, pegando............\\x02\\x03#290FSí, creo que así está bien.\\x02",
+    "c0301.bin:1116": "#292F#12P............Solo iré a por los grandes.\\x02\\x03Y es que es un insecto legendario.\\x01Seguro que Joshua se sorprenderá.\\x02",
+    "c0301.bin:1216": "#291F#12PJe, je............\\x02"
+  }
+}

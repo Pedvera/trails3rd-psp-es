@@ -1,0 +1,17 @@
+{
+  "file": "c4200.bin",
+  "scope": "Scherazard opening a lock and fishing (complete dialogue 9/12; translated 9; pending 0 other, 1 menu, 0 chest, 0 ruby, 2 empty",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Only eligible dialogue/narration lines translated; menus, system/UI notes, ruby, chests and empty lines left untranslated.",
+  "strings": {
+    "c4200.bin:491": "#1652FEstá cerrado con llave......\\x02",
+    "c4200.bin:525": "#1646F#4P......Lo sé.\\x02\\x03#1642FCállate.\\x01Me distraes.\\x02",
+    "c4200.bin:597": "#1653FAh, sí.\\x02",
+    "c4200.bin:619": "#1648F#4P..............................\\x02",
+    "c4200.bin:668": "\\x07\\x05Scherazard sacó un alambre\\x01y lo introdujo en la cerradura.\\x02",
+    "c4200.bin:1173": "#1646F......Volver es peligroso.\\x02\\x03#1642FDémonos prisa.\\x02",
+    "c4200.bin:1246": "#1646FYa debe de estar a punto de derribarse\\x01la puerta de entrada......\\x02\\x03#1642FDémonos prisa.\\x02",
+    "c4200.bin:1352": "#1001FAquí parece que se puede pescar algo.\\x02",
+    "c4200.bin:1473": "\\x07\\x05¿Quieres pescar?\\x07\\x00\\x02"
+  }
+}
