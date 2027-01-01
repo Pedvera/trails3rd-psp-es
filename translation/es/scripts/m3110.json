@@ -6,6 +6,14 @@
   "strings": {
     "m3110.bin:2649": "\\x07\\x05#40WTú, espadachín patriota arrepentido,\\x01  tráelo ante mí.\\x01#500W \\x01#40WSi lo haces, la «Puerta» se abrirá.\\x07\\x00\\x02",
     "m3110.bin:2293": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
-    "m3110.bin:2351": "【Sí】\\x01【No】\\x01"
+    "m3110.bin:2351": "【Sí】\\x01【No】\\x01",
+    "m3110.bin:889": "Se obtuvo: \\x1f5\\x03\\x07\\x00.\\x02",
+    "m3110.bin:950": "El cofre contiene \\x1f5\\x03\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f5\\x03\\x07\\x00.\\x02",
+    "m3110.bin:1071": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3110.bin:1385": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3110.bin:1517": "Se obtuvo: \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m3110.bin:1578": "El cofre contiene \\x1f\\x01\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m3110.bin:1699": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3110.bin:2013": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

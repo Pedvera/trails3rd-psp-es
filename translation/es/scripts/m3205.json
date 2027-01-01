@@ -6,6 +6,14 @@
   "strings": {
     "m3205.bin:1417": "\\x07\\x02#56Isepith de tierra × 200\\x01\\x07\\x02#57Isepith de agua × 200\\x01\\x07\\x02#58Isepith de fuego × 200\\x01\\x07\\x02#59Isepith de viento × 200\\x01\\x07\\x02#62Isepith de tiempo × 200\\x01\\x07\\x02#60Isepith de espacio × 200\\x01\\x07\\x02#61Isepith de espejismo × 200\\x01\\x07\\x00 obtenidos.\\x02",
     "m3205.bin:2039": "\\x07\\x05La puerta está cerrada con llave.\\x02",
-    "m3205.bin:2146": "Usar la llave C-02\\x01No usar\\x01"
+    "m3205.bin:2146": "Usar la llave C-02\\x01No usar\\x01",
+    "m3205.bin:775": "Se obtuvo: \\x1fu\\x01\\x07\\x00.\\x02",
+    "m3205.bin:836": "El cofre contiene \\x1fu\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fu\\x01\\x07\\x00.\\x02",
+    "m3205.bin:957": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3205.bin:1089": "Se obtuvo: \\x1f\\x06\\x02\\x07\\x00.\\x02",
+    "m3205.bin:1150": "El cofre contiene \\x1f\\x06\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x06\\x02\\x07\\x00.\\x02",
+    "m3205.bin:1271": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3205.bin:1629": "\\x07\\x05El cofre está vacío.\\x02",
+    "m3205.bin:1936": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

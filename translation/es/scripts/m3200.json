@@ -4,6 +4,11 @@
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
   "strings": {
-    "m3200.bin:983": "\\x07\\x05¡Apareció una bestia mágica!\\x07\\x00\\x02"
+    "m3200.bin:983": "\\x07\\x05¡Apareció una bestia mágica!\\x07\\x00\\x02",
+    "m3200.bin:1121": "Se obtuvo: \\x1f3\\x03\\x07\\x00.\\x02",
+    "m3200.bin:1180": "El cofre contiene \\x1f3\\x03\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f3\\x03\\x07\\x00.\\x02",
+    "m3200.bin:1294": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3200.bin:1608": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3200.bin:1922": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

@@ -5,6 +5,19 @@
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
   "strings": {
     "m3202.bin:3043": "\\x07\\x05La puerta está cerrada con llave.\\x02",
-    "m3202.bin:3150": "Usar la llave C-01\\x01No usar\\x01"
+    "m3202.bin:3150": "Usar la llave C-01\\x01No usar\\x01",
+    "m3202.bin:874": "Se obtuvo: \\x1fN\\x01\\x07\\x00.\\x02",
+    "m3202.bin:935": "El cofre contiene \\x1fN\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fN\\x01\\x07\\x00.\\x02",
+    "m3202.bin:1056": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3202.bin:1370": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3202.bin:1684": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3202.bin:1998": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3202.bin:2312": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3202.bin:2444": "Se obtuvo: \\x1f\\x05\\x02\\x07\\x00.\\x02",
+    "m3202.bin:2505": "El cofre contiene \\x1f\\x05\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x05\\x02\\x07\\x00.\\x02",
+    "m3202.bin:2626": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3202.bin:2758": "Se obtuvo: \\x1f\\x02\\x02\\x07\\x00.\\x02",
+    "m3202.bin:2819": "El cofre contiene \\x1f\\x02\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x02\\x02\\x07\\x00.\\x02",
+    "m3202.bin:2940": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

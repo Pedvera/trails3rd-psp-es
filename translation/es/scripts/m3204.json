@@ -142,6 +142,11 @@
     "m3204.bin:17272": "\\x07\\x05Selecciona una opción\\x18\\x02",
     "m3204.bin:17333": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
     "m3204.bin:17586": "\\x07\\x05Selecciona una opción\\x18\\x02",
-    "m3204.bin:17632": "\\x07\\x05Selecciona una opción\\x18\\x02"
+    "m3204.bin:17632": "\\x07\\x05Selecciona una opción\\x18\\x02",
+    "m3204.bin:777": "Se obtuvo: \\x1f\\x05\\x02\\x07\\x00.\\x02",
+    "m3204.bin:838": "El cofre contiene \\x1f\\x05\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x05\\x02\\x07\\x00.\\x02",
+    "m3204.bin:959": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3204.bin:1273": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3204.bin:1587": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }
