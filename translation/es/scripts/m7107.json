@@ -76,6 +76,9 @@
     "m7107.bin:16618": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "m7107.bin:16932": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "m7107.bin:16978": "\\x07\\x05Selecciona una opción.\\x18\\x02",
-    "m7107.bin:16679": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
+    "m7107.bin:16679": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m7107.bin:638": "Se obtuvo: \\x1f?\\x03\\x07\\x00.\\x02",
+    "m7107.bin:699": "El cofre contiene \\x1f?\\x03\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f?\\x03\\x07\\x00.\\x02",
+    "m7107.bin:820": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

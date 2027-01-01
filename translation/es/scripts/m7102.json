@@ -22,6 +22,19 @@
     "m7102.bin:9383": "\\x07\\x021000 miras\\x07\\x00 obtenidas.\\x02",
     "m7102.bin:9569": "\\x07\\x02#56Isepith de tierra × 100\\x01\\x07\\x02#57Isepith de agua × 100\\x01\\x07\\x02#58Isepith de fuego × 100\\x01\\x07\\x02#59Isepith de viento × 100\\x01\\x07\\x02#62Isepith de tiempo × 100\\x01\\x07\\x02#60Isepith de espacio × 100\\x01\\x07\\x02#61Isepith de espejismo × 100\\x01\\x07\\x00 obtenidos.\\x02",
     "m7102.bin:7063": "\\x06\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
-    "m7102.bin:7121": "【Sí】\\x01【No】\\x01"
+    "m7102.bin:7121": "【Sí】\\x01【No】\\x01",
+    "m7102.bin:8016": "Se obtuvo: \\x1f\\x02\\x02\\x07\\x00.\\x02",
+    "m7102.bin:8077": "El cofre contiene \\x1f\\x02\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x02\\x02\\x07\\x00.\\x02",
+    "m7102.bin:8198": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7102.bin:8338": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7102.bin:8471": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7102.bin:8604": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7102.bin:8911": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7102.bin:9269": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7102.bin:9430": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7102.bin:9781": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7102.bin:9906": "Se obtuvo: \\x1fi\\x01\\x07\\x00.\\x02",
+    "m7102.bin:9967": "El cofre contiene \\x1fi\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fi\\x01\\x07\\x00.\\x02",
+    "m7102.bin:10088": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }

@@ -66,6 +66,19 @@
     "m7200.bin:14300": "【Sí】\\x01【No】\\x01",
     "m7200.bin:14603": "\\x07\\x05#40W      El camino ya está abierto...\\x01#500W \\x01#40WAtraviesen la «Puerta».\\x07\\x00\\x02",
     "m7200.bin:14685": "\\x07\\x05#40WMi «Puerta» se abre a todos...\\x01  pero en el camino hay pruebas.\\x01#500W \\x01#40W  Si aun así se atreven a avanzar,\\x01atraviesen la «Puerta». \\x07\\x00\\x02",
-    "m7200.bin:11419": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
+    "m7200.bin:11419": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "m7200.bin:1756": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7200.bin:1888": "Se obtuvo: \\x1f`\\x01\\x07\\x00.\\x02",
+    "m7200.bin:1949": "El cofre contiene \\x1f`\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f`\\x01\\x07\\x00.\\x02",
+    "m7200.bin:2070": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7200.bin:2202": "Se obtuvo: \\x1fN\\x01\\x07\\x00.\\x02",
+    "m7200.bin:2263": "El cofre contiene \\x1fN\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fN\\x01\\x07\\x00.\\x02",
+    "m7200.bin:2384": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7200.bin:2516": "Se obtuvo: \\x1fb\\x01\\x07\\x00.\\x02",
+    "m7200.bin:2577": "El cofre contiene \\x1fb\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fb\\x01\\x07\\x00.\\x02",
+    "m7200.bin:2698": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7200.bin:2830": "Se obtuvo: \\x1fo\\x01\\x07\\x00.\\x02",
+    "m7200.bin:2891": "El cofre contiene \\x1fo\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fo\\x01\\x07\\x00.\\x02",
+    "m7200.bin:3012": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
   }
 }
