@@ -1,0 +1,23 @@
+{
+  "file": "p7011.bin",
+  "scope": "Memories of the Casa Aster living room (partial draft 15/131; continues at p7011.bin:1749; 116 dialogue lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 15 eligible lines through p7011.bin:1590; next untranslated dialogue line is p7011.bin:1749. Control codes preserved verbatim; page/line breaks preserved.",
+  "strings": {
+    "p7011.bin:919": "#1168F#5PAh, este lugar...\\x02",
+    "p7011.bin:965": "#1527F#5P¿Este lugar...?\\x02",
+    "p7011.bin:1007": "#1011F#5P¿Este sitio...?\\x02",
+    "p7011.bin:1051": "#1500F#5P¿Este lugar...?\\x02",
+    "p7011.bin:1093": "#210F#5P¿Este sitio...?\\x02",
+    "p7011.bin:1136": "#264F#5P¿Este lugar...?\\x02",
+    "p7011.bin:1177": "#560F#5P¿Este sitio...?\\x02",
+    "p7011.bin:1220": "#1310F#5PAh, ¿este sitio...?\\x02",
+    "p7011.bin:1268": "#051F#5P¿Este lugar...?\\x02",
+    "p7011.bin:1309": "#070F#5P¿Este lugar...?\\x02",
+    "p7011.bin:1350": "#171F#5P¿Este lugar...?\\x02",
+    "p7011.bin:1391": "#1540F#5P¿Este lugar...?\\x02",
+    "p7011.bin:1433": "#275F#5P...Este lugar.\\x02",
+    "p7011.bin:1476": "#111F#5P¿Este lugar...?\\x02",
+    "p7011.bin:1590": "#1447F#2PEl salón de la 《Casa Aster》...\\x01el lugar donde se tomaban las comidas.\\x02"
+  }
+}
