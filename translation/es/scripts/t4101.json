@@ -1,8 +1,8 @@
 {
   "file": "t4101.bin",
-  "scope": "Waiting around Grancel and the embassy district (partial draft 298/325; continues at t4101.bin:38870; 14 dialogue lines, 1 combat-result menu, 8 ruby and 4 empty lines pending)",
+  "scope": "Waiting around Grancel and the embassy district (complete 312/325; 1 combat-result menu, 8 ruby and 4 empty lines pending)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 298 eligible lines through t4101.bin:38669; next untranslated dialogue line is t4101.bin:38870. Control codes preserved verbatim; page/line breaks preserved. Combat-result menu at t4101.bin:23312, ruby and empty lines left untranslated.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Dialogue and narration complete through t4101.bin:40441. Control codes preserved verbatim; page/line breaks preserved. Combat-result menu at t4101.bin:23312, ruby and empty lines left untranslated.",
   "strings": {
     "t4101.bin:5784": "Qué tarde...\\x02",
     "t4101.bin:5802": "¿Habrá pasado algo?\\x02",
@@ -301,6 +301,20 @@
     "t4101.bin:38435": "#272F#6P...Capitana,\\x01me parece atrevido que alguien como yo\\x01opine, pero...\\x02\\x03#270F...¿No es eso,\\x01más bien, una dicha?\\x02",
     "t4101.bin:38594": "Capitana Julia",
     "t4101.bin:38605": "#463F#12P¿Eh...!?\\x02\\x03...Comandante,\\x01¿qué quiere decir...?\\x02",
-    "t4101.bin:38669": "#272F#6P...No,\\x01si le ofendí, me disculpo...\\x02\\x03#277FPero yo, desde que nací,\\x01casi estaba obligado a ser el niñero\\x01de ese alegre vividor.\\x02\\x03Simplemente sentí un poco de envidia\\x01por la lealtad de la capitana.\\x02"
+    "t4101.bin:38669": "#272F#6P...No,\\x01si le ofendí, me disculpo...\\x02\\x03#277FPero yo, desde que nací,\\x01casi estaba obligado a ser el niñero\\x01de ese alegre vividor.\\x02\\x03Simplemente sentí un poco de envidia\\x01por la lealtad de la capitana.\\x02",
+    "t4101.bin:38870": "Capitana Julia",
+    "t4101.bin:38881": "#462F#12P¿Del príncipe Olivert...?\\x02\\x03Ah, sí, creo que la familia Vander\\x01del comandante Müller es...\\x02",
+    "t4101.bin:38973": "#277F#6P...Una casa marcial que protege a la familia real.\\x02\\x03#278FDe verdad,\\x01nacer en una familia así\\x01es una desgracia.\\x02",
+    "t4101.bin:39082": "Capitana Julia",
+    "t4101.bin:39093": "#461F#12PHa, ha...\\x01ciertamente es una gran responsabilidad.\\x02\\x03#460FY encima, si el otro es\\x01ese príncipe Olivert...\\x02",
+    "t4101.bin:39201": "#274F#6PExacto. Tal como imagina.\\x02",
+    "t4101.bin:39454": "Capitana Julia",
+    "t4101.bin:39465": "#465F#6P...No, ciertamente...\\x02\\x03quizá preocuparme así sea\\x01un lujo.\\x02\\x03#464FNo sé si alguien que no puede proteger\\x01a Su Alteza puede considerarse\\x01un miembro de la guardia real...\\x02",
+    "t4101.bin:39680": "#278F#6P...Capitana.\\x02\\x03Voy a enseñarle una buena forma\\x01de despejar la mente.\\x02",
+    "t4101.bin:39971": "Capitana Julia",
+    "t4101.bin:39982": "#463F#6P¿Despejar la mente...?\\x02",
+    "t4101.bin:40028": "#278F#6PSí, pero...\\x02\\x03#277Fle pido que esto quede entre nosotros.\\x02",
+    "t4101.bin:40157": "\u0007\u0005《Reloj de energía orbal n.º 2》\\x01　Fabricado en el año 1163 del Calendario Septiano por el Taller Técnico Zeiss\\x02",
+    "t4101.bin:40441": "\\x07\\x05La puerta está cerrada con llave.\\x02"
   }
 }
