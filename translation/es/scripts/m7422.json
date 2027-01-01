@@ -6,6 +6,10 @@
   "strings": {
     "m7422.bin:1531": "\\x07\\x05La puerta ya está cerrada.\\x02",
     "m7422.bin:1624": "\\x07\\x05Una fuerza misteriosa mana de su interior.\\x02",
-    "m7422.bin:1686": "Descansar aquí\\x01Salir\\x01"
+    "m7422.bin:1686": "Descansar aquí\\x01Salir\\x01",
+    "m7422.bin:796": "Se obtuvo: \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m7422.bin:857": "El cofre contiene \\x1f\\x01\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m7422.bin:978": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7422.bin:1118": "\\x07\\x05El cofre está vacío.\\x02"
   }
 }

@@ -1,0 +1,23 @@
+{
+  "file": "m7426.bin",
+  "scope": "Chest/item templates",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes and placeholders preserved verbatim.",
+  "strings": {
+    "m7426.bin:1221": "Se obtuvo: \\x1f\\x7f\\x01\\x07\\x00.\\x02",
+    "m7426.bin:1282": "El cofre contiene \\x1f\\x7f\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x7f\\x01\\x07\\x00.\\x02",
+    "m7426.bin:1403": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7426.bin:1535": "Se obtuvo: \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m7426.bin:1596": "El cofre contiene \\x1f\\x01\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x01\\x02\\x07\\x00.\\x02",
+    "m7426.bin:1717": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7426.bin:2031": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7426.bin:2163": "Se obtuvo: \\x1f\\x06\\x02\\x07\\x00.\\x02",
+    "m7426.bin:2224": "El cofre contiene \\x1f\\x06\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x06\\x02\\x07\\x00.\\x02",
+    "m7426.bin:2345": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7426.bin:2485": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7426.bin:2792": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7426.bin:2924": "Se obtuvo: \\x1f\\x04\\x02\\x07\\x00.\\x02",
+    "m7426.bin:2985": "El cofre contiene \\x1f\\x04\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x04\\x02\\x07\\x00.\\x02",
+    "m7426.bin:3106": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+  }
+}

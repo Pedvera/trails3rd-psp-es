@@ -1,22 +1,22 @@
 {
-  "updated_at": "2027-01-01T20:29:49-03:00",
-  "updated_display": "01/01/2027 20:29 (-03:00)",
-  "translated_strings": 20596,
-  "translated_scripts": 329,
+  "updated_at": "2027-01-01T20:34:46-03:00",
+  "updated_display": "01/01/2027 20:34 (-03:00)",
+  "translated_strings": 20651,
+  "translated_scripts": 333,
   "total_spans": 23628,
   "total_files": 352,
-  "remaining_spans": 3032,
-  "pct_spans": 87.2,
-  "pct_scripts": 93.5,
+  "remaining_spans": 2977,
+  "pct_spans": 87.4,
+  "pct_scripts": 94.6,
   "by_prefix": [
     {
       "prefix": "m",
       "label": "Historia principal",
-      "strings": 4482,
-      "scripts": 111,
+      "strings": 4523,
+      "scripts": 115,
       "corpus_spans": 5774,
       "corpus_files": 115,
-      "pct": 77.6
+      "pct": 78.3
     },
     {
       "prefix": "t",
@@ -57,29 +57,29 @@
     {
       "prefix": "p",
       "label": "Escenas",
-      "strings": 782,
+      "strings": 790,
       "scripts": 13,
       "corpus_spans": 818,
       "corpus_files": 13,
-      "pct": 95.6
+      "pct": 96.6
     },
     {
       "prefix": "r",
       "label": "Registros",
-      "strings": 405,
+      "strings": 407,
       "scripts": 9,
       "corpus_spans": 467,
       "corpus_files": 9,
-      "pct": 86.7
+      "pct": 87.2
     },
     {
       "prefix": "otros",
       "label": "Otros",
-      "strings": 10,
+      "strings": 14,
       "scripts": 3,
       "corpus_spans": 56,
       "corpus_files": 3,
-      "pct": 17.9
+      "pct": 25.0
     }
   ]
 }

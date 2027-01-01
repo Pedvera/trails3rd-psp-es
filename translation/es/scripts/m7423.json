@@ -1,0 +1,12 @@
+{
+  "file": "m7423.bin",
+  "scope": "Chest/item templates",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Control codes and placeholders preserved verbatim.",
+  "strings": {
+    "m7423.bin:912": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7423.bin:1226": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7423.bin:1366": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7423.bin:1673": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+  }
+}

@@ -5,6 +5,10 @@
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
   "strings": {
     "p0311.bin:809": "\\x07\\x02Pappara Paella\\x07\\x00: había un papel con la receta.\\x02",
-    "p0311.bin:876": "\\x06\\x07\\x02Pappara Paella\\x07\\x00: receta aprendida.\\x02"
+    "p0311.bin:876": "\\x06\\x07\\x02Pappara Paella\\x07\\x00: receta aprendida.\\x02",
+    "p0311.bin:483": "Se obtuvo: \\x1fk\\x02\\x07\\x00.\\x02",
+    "p0311.bin:544": "El cofre contiene \\x1fk\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fk\\x02\\x07\\x00.\\x02",
+    "p0311.bin:665": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "p0311.bin:936": "\\x07\\x05El cofre está vacío.\\x02"
   }
 }

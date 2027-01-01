@@ -5,6 +5,10 @@
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Eligible dialogue/text included; pending items are menus/system prompts, ruby, chests or empty lines.",
   "strings": {
     "sub000.bin:355": "\\x07\\x05¿Abrir la “puerta”?\\x18\\x02",
-    "sub000.bin:407": "【Sí】\\x01【No】\\x01"
+    "sub000.bin:407": "【Sí】\\x01【No】\\x01",
+    "sub000.bin:2028": "Se obtuvo: \\x1f \\x04\\x07\\x00.\\x02",
+    "sub000.bin:2080": "Se obtuvo: \\x1fJ\\x04\\x07\\x00.\\x02",
+    "sub000.bin:2132": "Se obtuvo: \\x1fz\\x04\\x07\\x00.\\x02",
+    "sub000.bin:2288": "Se obtuvo: \\x1f\\x02\\x05\\x07\\x00.\\x02"
   }
 }

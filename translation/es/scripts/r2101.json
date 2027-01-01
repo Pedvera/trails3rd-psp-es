@@ -96,6 +96,7 @@
     "r2101.bin:10335": "\\x07\\x05Este · Ciudad de Ruan  374 selge\\x01  Aldea de Manoria  63 selge\\x02",
     "r2101.bin:10447": "\\x07\\x05Sur · Faro de Barenne  70 selge\\x02",
     "r2101.bin:10518": "#1714FPor aquí está el faro, ¿verdad?\\x02\\x03#1900FParece que sin darnos cuenta\\x01salimos de la aldea...\\x02",
-    "r2101.bin:10600": "#1714FAh, por aquí está el faro...\\x02\\x03La feria debe de estar en la aldea\\x01de Manoria, tenemos que volver...\\x02"
+    "r2101.bin:10600": "#1714FAh, por aquí está el faro...\\x02\\x03La feria debe de estar en la aldea\\x01de Manoria, tenemos que volver...\\x02",
+    "r2101.bin:10223": "Se obtuvo: \\x1f-\\x01\\x07\\x00.\\x02"
   }
 }
