@@ -1,0 +1,20 @@
+{
+  "file": "u7000_2.bin",
+  "scope": "Flashback scene (partial draft 12/467; continues at u7000_2.bin:1003; the rest of dialogue, ruby and empty lines pending)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 12 eligible lines through u7000_2.bin:997; next untranslated dialogue line is u7000_2.bin:1003. Control codes preserved verbatim; page/line breaks preserved. Ruby and empty lines left untranslated.",
+  "strings": {
+    "u7000_2.bin:227": "\\x07\\x00#50W#15A........Perdóname......\\x02",
+    "u7000_2.bin:263": "\\x07\\x00#50W#15A...Perdóname......Kevin......\\x02",
+    "u7000_2.bin:305": "\\x07\\x00#50W#20A...Pero mamá......\\x01ya......estoy muy cansado......\\x02",
+    "u7000_2.bin:374": "\\x07\\x00#50W#20A...Por eso......\\x01............por eso......Kevin......\\x02",
+    "u7000_2.bin:437": "\\x07\\x00#50W#25A...Así......\\x01......junto con mamá......\\x02",
+    "u7000_2.bin:519": "Niño",
+    "u7000_2.bin:525": "\\x07\\x0c#3S#30W!!!\\x02",
+    "u7000_2.bin:665": "Niño",
+    "u7000_2.bin:671": "\\x07\\x0c#30WJa, ja, ja, ja......\\x02\\x03………………………………\\x02\\x03.........Otra vez.\\x02\\x03Maldita sea, ¿cuántos años\\x01creen que han pasado......?\\x02\\x03...Y encima,\\x01en el gran día de mi hermana......\\x02\\x03Así nunca dejaré\\x01de preocuparlos......\\x02",
+    "u7000_2.bin:933": "Niña",
+    "u7000_2.bin:939": "\\x07\\x0c#30W...Eso ya\\x01no tiene remedio......\\x02",
+    "u7000_2.bin:997": "Niño"
+  }
+}
