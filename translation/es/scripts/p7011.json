@@ -1,8 +1,8 @@
 {
   "file": "p7011.bin",
-  "scope": "Memories of the Casa Aster living room (partial draft 115/131; continues at p7011.bin:12636; 16 dialogue lines pending)",
+  "scope": "Memories of the Casa Aster living room (dialogue complete 131/131)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 115 eligible lines through p7011.bin:12575; next untranslated dialogue line is p7011.bin:12636. Control codes preserved verbatim; page/line breaks preserved.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through p7011.bin:15334. Control codes preserved verbatim; page/line breaks preserved.",
   "strings": {
     "p7011.bin:919": "#1168F#5PAh, este lugar...\\x02",
     "p7011.bin:965": "#1527F#5P¿Este lugar...?\\x02",
@@ -118,6 +118,22 @@
     "p7011.bin:12378": "#1069F#11P#3S¡Stop!\\x01¡Lo que sigue es un tema prohibido!\\x02",
     "p7011.bin:12459": "#1016F#6P(Me da mucha curiosidad.)\\x02",
     "p7011.bin:12519": "#210F#6P(Qué curiosidad me da.)\\x02",
-    "p7011.bin:12575": "#067F#6P(¿Q-qué habrá pasado...?)\\x02"
+    "p7011.bin:12575": "#067F#6P(¿Q-qué habrá pasado...?)\\x02",
+    "p7011.bin:12636": "#1306F#6P(Fufu...\\x01  ¿Qué habrá pasado?)\\x02",
+    "p7011.bin:12703": "#1504F#6P(¿Qué habrá pasado...?)\\x02",
+    "p7011.bin:12763": "#819F#6P(¿Q-qué habrá pasado...?)\\x02",
+    "p7011.bin:12824": "#1165F#6P(¿Qué habrá pasado...?)\\x02",
+    "p7011.bin:12884": "#1527F#6P(¿Qué habrá pasado...?)\\x02",
+    "p7011.bin:12941": "#1547F#6P(Hmm...\\x01  despierta mi curiosidad.)\\x02",
+    "p7011.bin:13627": "#1065F#6PEsta es la habitación de los chicos...\\x01Yo también me mudé aquí\\x01a eso de los diez años.\\x02\\x03#1840FEn principio, chicos y chicas\\x01tenían prohibido entrar en la habitación del otro...\\x02\\x03Pero tú entrabas como si nada, ¿eh?\\x02",
+    "p7011.bin:13797": "#1801F#11P...Eso fue culpa de Kevin.\\x02\\x03Porque hasta las mañanas\\x01en que le tocaba limpiar se quedaba dormido.\\x02",
+    "p7011.bin:13876": "#1079F#6P¡P-pero es que basta\\x01con llamar a la puerta\\x01y avisar!\\x02",
+    "p7011.bin:13943": "#1443F#11PAsí despertarías\\x01a los demás.\\x02\\x03#1446FCreo que la culpa sigue siendo de Kevin.\\x02",
+    "p7011.bin:14036": "#1840F#6P...Sí, sí.\\x02",
+    "p7011.bin:14865": "#1840F#11PAquí...\\x01está la habitación de las chicas.\\x02\\x03¿Es donde la hermana Rufina\\x01dormía siempre?\\x02",
+    "p7011.bin:14955": "#1442F#5PA veces dormía\\x01con mi hermana.\\x02\\x03#1447FLa cama de mi hermana era cálida\\x01y olía muy bien...\\x02\\x03Y cuando ella se fue de aquí,\\x01pasé a usar la suya.\\x02\\x03#1448F...¿Me envidiabas?\\x02",
+    "p7011.bin:15147": "#1077F#11PHa, ha... pues sí.\\x02\\x03#1078FEn aquel entonces,\\x01la verdad es que te envidiaba un poco.\\x02",
+    "p7011.bin:15226": "#1803F#5P¿Cómo...?\\x01Esperaba que te pusieras más nervioso.\\x02\\x03#1446FEres demasiado sincero, qué aburrido.\\x02",
+    "p7011.bin:15334": "#1068F#11P...Oye.\\x02"
   }
 }
