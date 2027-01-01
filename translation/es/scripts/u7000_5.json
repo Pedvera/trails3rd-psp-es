@@ -1,8 +1,8 @@
 {
   "file": "u7000_5.bin",
-  "scope": "Garden announcement, abyss area and rest dialogue (partial draft 185/264; continues at u7000_5.bin:42683; 10 dialogue lines, 7 fullwidth menus, a UI note at u7000_5.bin:21569, 24 chests, 10 ruby and 27 empty lines pending)",
+  "scope": "Garden announcement, abyss area and rest dialogue (dialogue complete 195/264; 7 fullwidth menus, a UI note at u7000_5.bin:21569, 24 chests, 10 ruby and 27 empty lines pending)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Partial batch: first 185 eligible lines through u7000_5.bin:42644; next untranslated dialogue line is u7000_5.bin:42683. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menus, UI note at u7000_5.bin:21569, chests, ruby and empty lines left untranslated.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Dialogue complete through u7000_5.bin:44676. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menus, UI note at u7000_5.bin:21569, chests, ruby and empty lines left untranslated.",
   "strings": {
     "u7000_5.bin:364": "#1615F#6P#12CPor cierto......\\x01tengo algo que informarles.\\x02\\x03#1613FSobre la 《Séptima Capa Estelar》,\\x01confirmé una extensa región distinta\\x01del lugar donde cayeron Kevin y los demás.\\x02\\x03Probablemente sea una zona peligrosa donde vagan\\x01conceptos hostiles llamados 《Demonios》......\\x02\\x03#1612FPor precaución coloqué un ancla......\\x01una 《Estela》, así que compruébenlo\\x01con la 《Piedra Direccional》.\\x02\\x03Debería haber aumentado en uno\\x01el número de lugares a los que teletransportarse.#0C\\x02",
     "u7000_5.bin:738": "\\x07\\x02Se ha abierto el camino al 『Abismo』\\x07\\x05.\\x02",
@@ -188,6 +188,16 @@
     "u7000_5.bin:41611": "#261F#5PFufu, así que sí viniste.\\x02",
     "u7000_5.bin:41956": "\\x07\\x05Renne ha aprendido la nueva S-Craft\\x01\\x07\\x02『Pater Mater』\\x07\\x05.\\x02",
     "u7000_5.bin:42041": "\\x07\\x05¿Registrar 『Pater Mater』 como S-Break?\\x18\\x02",
-    "u7000_5.bin:42644": "#1934F………………………………\\x02"
+    "u7000_5.bin:42644": "#1934F………………………………\\x02",
+    "u7000_5.bin:42683": "#1444F………………………………\\x02",
+    "u7000_5.bin:42733": "#065FE-este............\\x02",
+    "u7000_5.bin:42779": "#1016FEh............\\x01......Eeeeh............\\x02",
+    "u7000_5.bin:42839": "#1066FAh...... este, ¿Renne?\\x02",
+    "u7000_5.bin:42894": "#812FE-este............\\x02",
+    "u7000_5.bin:42940": "#215FAh...... eh............\\x02",
+    "u7000_5.bin:42972": "\\x07\\x0c#1614FBueno............\\x07\\x00\\x02",
+    "u7000_5.bin:44608": "Todos",
+    "u7000_5.bin:44614": "\\x07\\x00#4S¿¡Eeeeh...!!?\\x02",
+    "u7000_5.bin:44676": "#269F#5PJe, je......\\x01¿Por qué se sorprenden?\\x02\\x03#263FEste es un mundo de sombras\\x01donde se reflejan los pensamientos......\\x02\\x03#265FFufu, claro que Pater Mater\\x01vendría, ¿no?\\x02"
   }
 }
