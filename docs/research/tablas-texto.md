@@ -89,3 +89,9 @@ Tamaño original: **34.929 bytes**. Cabecera de **67 punteros u16** little-endia
 
 Estado: `translation/es/tables/t_quest.json` con **547 cadenas** (lotes 1-10: tabla completa), `ai_draft_pending_human_review`, 0 problemas; 0 entradas JP restantes. Repack de prueba: 34.929 -> 43.635 bytes.
 
+## `t_memo._dt` — historial y etiquetas de menú (`t_memo-v1`)
+
+Tamaño original: **1.858 bytes**. Cabecera de **93 punteros u16** little-endian a registros contiguos. Cada registro tiene una **cabecera cruda de 6 bytes** + etiqueta CP932 terminada en NUL. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **68** etiquetas con texto japonés (historial, orbment, técnicas, cadenas, orden de acción, estados, cocina, nombres de menús, preceptos, artes y circuitos); 25 registros en blanco/espacios se conservan crudos. El repack recalcula los punteros superiores y conserva las cabeceras.
+
+Estado: `translation/es/tables/t_memo.json` con **68 cadenas** (tabla completa), `ai_draft_pending_human_review`, 0 problemas. Repack de prueba: 1.858 -> 2.295 bytes; 0 etiquetas japonesas restantes.
+
