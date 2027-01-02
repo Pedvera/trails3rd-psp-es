@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T07:11:53-03:00",
-  "updated_display": "02/01/2027 07:11 (-03:00)",
+  "updated_at": "2027-01-02T07:14:37-03:00",
+  "updated_display": "02/01/2027 07:14 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,7 +83,7 @@
     }
   ],
   "tables": {
-    "translated_strings": 4524,
+    "translated_strings": 4530,
     "started_tables": 32,
     "completed_tables": 31,
     "total_tables": 59,
@@ -309,9 +309,9 @@
       {
         "file": "t_book02._dt",
         "label": "Libro: Liberl News 5-9",
-        "strings": 7,
+        "strings": 13,
         "total": 31,
-        "pct": 22.6
+        "pct": 41.9
       }
     ]
   }
