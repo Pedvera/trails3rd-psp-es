@@ -1,0 +1,46 @@
+Voy a explicar las jugadas.
+Hay 10 jugadas en total.
+*
+[1 PAIR] Pareja
+Condición: dos cartas del mismo número.
+Pago: x2.
+*
+[2 PAIR] Doble pareja
+Condición: dos parejas.
+Pago: x3.
+*
+[3 OF A KIND] Trío
+Condición: tres cartas del mismo número.
+Pago: x4.
+*
+[STRAIGHT] Escalera
+Condición: cinco números consecutivos.
+Pago: x8.
+*
+Nota: el As puede ir después de K.
+10, J, Q, K, A vale.
+J, Q, K, A, 2 no vale.
+*
+[FLUSH] Color
+Condición: cinco cartas del mismo palo.
+Pago: x10.
+*
+[FULLHOUSE] Full
+Condición: un trío y una pareja.
+Pago: x15.
+*
+[4 OF A KIND] Póker
+Condición: cuatro cartas del mismo número.
+Pago: x50.
+*
+[STRAIGHTFLUSH] Escalera de color
+Condición: escalera y color a la vez.
+Pago: x100.
+*
+[ROYALFLUSH] Escalera real
+Condición: escalera de color 10, J, Q, K, A.
+Pago: x500.
+*
+[NO PAIR] Sin pareja
+Condición: ninguna jugada anterior.
+Pago: x0. Esta mano es una derrota.

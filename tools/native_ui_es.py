@@ -196,7 +196,7 @@ UI_ES.update({
     "0x25e500": "%s no llevaba nada.",
     "0x25e51c": "#%dM#2C%s#0C obtenido!",
     "0x25e558": "Objeto \"%s\" roto!\n",
-    "0x260cb0": " obtenido",
+    "0x260cb0": " en tu bolsa",
     "0x260cd0": "%s:",
     "0x260cd8": " aprendido.",
     "0x260de0": "Efic. elem. (%):",
@@ -517,6 +517,15 @@ UI_ES.update({
     "0x26f8cc": "Error",
 })
 
+# --- battle result banner labels (extra fixed slots outside the recipe) ---
+UI_ES.update({
+    "0x260c80": "Nv.",
+    "0x260c90": "Sig.",
+    "0x260ca0": "Objeto",
+    "0x260cc0": "Tecnica",
+    "0x260cc8": "S-Tec.",
+})
+
 def patch_boot(boot: bytes) -> bytes:
     rec = json.loads(RECIPE.read_text(encoding="utf-8"))
     fields = {f["psp_start"]: f for f in rec["fields"]}
@@ -529,7 +538,9 @@ def patch_boot(boot: bytes) -> bytes:
         else:
             extra = {0x263534:3, 0x263537:3, 0x26353a:3, 0x26353d:3,
                      0x263540:3, 0x263543:3, 0x263546:3,
-                     0x260bec:4, 0x260bf8:12, 0x260c04:3}
+                     0x260bec:4, 0x260bf8:12, 0x260c04:3,
+                     0x260c80:4, 0x260c90:8, 0x260ca0:8,
+                     0x260cc0:8, 0x260cc8:8}
             if off in extra:
                 a, b = off, off + extra[off]
             else:

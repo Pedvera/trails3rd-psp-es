@@ -737,3 +737,12 @@ Actualizado: 2026-12-30
 - **ISO de revisión local**: `work/trails3rd_es_review_v10.iso` (1.689.038.848 bytes), con `BOOT.BIN` y `EBOOT.BIN` idénticos al ELF parcheado; verificación del builder: scripts 444, bancos 3, archivos 348, tablas 34, batalla 337.
 - **Sitio actualizado**: sección «UI nativa del ejecutable» (489/489 + 9 extra), nueva entrada en la bitácora y regeneración de `docs/`.
 - **Siguiente**: minijuegos y textos sueltos (`psele.txt`, `minigame/*.txt`, `m10.dat`/`m11.dat`, metadatos XMB); al final, texturas con texto y cinemáticas.
+
+## Textos sueltos, minijuegos y aviso de objeto (2027-01-02)
+
+- **Aviso de objeto tras batalla**: el sufijo de la ranura 0x260cb0 pasa a ` en tu bolsa` (en v10 ya estaba ` obtenido`) y se añadieron 5 ranuras extra del banner de resultado: `Item`→`Objeto`, `Craft`→`Tecnica`, `SCraft`→`S-Tec.`, `Lv`→`Nv.`, `Next`→`Sig.`. Total de la UI nativa: 489 ranuras del mapa + 14 auxiliares.
+- **Selección de personajes**: `translation/es/tables/psele.json` actualizado con descripciones más compactas (máx. ~350 px con la fuente parcheada); se parchea `text/psele.txt` y su copia en `map5/dt0001.dat`.
+- **Minijuegos**: traducidos los 6 archivos de ayuda (`m00_tx1.txt` ruleta; `m02_tx1/2.txt` blackjack; `m04_tx1/2/3.txt` póker) en `translation/es/plain/minigame/` (81 páginas), con copias actualizadas en `_m10.dat` y `_m11.dat`. `tools/plain_es.py` valida páginas, delimitadores y codificación.
+- **Metadatos XMB**: `savefile/detail.txt`, `dtitle.txt` y `title.txt` traducidos en UTF-8 y parcheados también en `map5/dt0002.dat`.
+- **ISO de revisión local**: `work/trails3rd_es_review_v11.iso` (1.690.611.712 bytes); verificación del builder: 348 archivos, 34 tablas, 337 de batalla, 14 de texto plano.
+- **Pendiente**: diálogos binarios de casino `m10.dat`/`m11.dat` (~113 y ~423 bloques con punteros); al final texturas con texto y cinemáticas.

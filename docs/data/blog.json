@@ -11,6 +11,17 @@
     "html": "<p>Después de los guiones, las tablas y los textos de batalla, el siguiente frente por código quedó cerrado: la <strong>UI nativa que vive dentro del ejecutable</strong>. Se tradujeron las <strong>489 ranuras fijas</strong> del mapa de <code>BOOT.BIN</code>/<code>EBOOT.BIN</code> (más 9 ranuras auxiliares) y ya no queda texto japonés en esos campos.</p>\n<p>El parche cubre las descripciones de dificultad, los menús de herencia de datos, los nombres de cuadernos y secciones, los avisos de compra/venta y alquimia de cuarzos, la mejora de ranuras, el guardado y la carga, los mensajes de combate y sistema, las recompensas, la pesca y los nombres de las puertas y zonas de Phantasma, entre otros. Cada cadena se validó para que quepa en su ranura original y conserve los códigos de formato (<code>%s</code>, <code>%d</code>, anchos), los colores y los saltos de línea.</p>\n<p>La página suma ahora una sección con el avance de la UI nativa, además de la de textos de batalla. Quedan para las próximas tandas los minijuegos y textos sueltos (selección de personajes, reglas de casino, metadatos XMB) y, al final, las texturas con texto y las cinemáticas. Todo sigue siendo <strong>borrador pendiente de revisión humana</strong>.</p>"
   },
   {
+    "slug": "2027-01-02-textos-sueltos",
+    "title": "Aviso de objetos, ruleta, blackjack, póker y textos sueltos",
+    "date": "2027-01-02",
+    "date_display": "2 de enero de 2027",
+    "tag": "Hito",
+    "image": "",
+    "image_alt": "",
+    "excerpt": "El aviso de objeto tras batalla ya queda completo en español, junto con las ayudas de los minijuegos, la selección de personajes y los metadatos XMB.",
+    "html": "<p>Quedó cerrado el aviso que aparece al obtener un objeto después de una batalla: además del sufijo «en tu bolsa», se tradujeron las etiquetas del banner de resultado que aún estaban en inglés (<code>Item</code> → <code>Objeto</code>, <code>Craft</code> → <code>Tecnica</code>, <code>SCraft</code> → <code>S-Tec.</code>, <code>Lv</code> → <code>Nv.</code>, <code>Next</code> → <code>Sig.</code>). Con esto, la UI nativa suma <strong>489 ranuras del mapa principal + 14 auxiliares</strong>, todas verificadas.</p>\n<p>También entraron los <strong>textos sueltos por código</strong>:</p>\n<ul><li><strong>Ayudas de minijuegos</strong>: ruleta, blackjack y póker, en seis archivos y 81 páginas, con sus copias sincronizadas en los paquetes <code>_m10.dat</code> y <code>_m11.dat</code>.</li><li><strong>Selección de personajes</strong>: las 16 descripciones se acortaron para caber mejor en el panel y se actualizan tanto en <code>text/psele.txt</code> como en <code>map5/dt0001.dat</code>.</li><li><strong>Metadatos XMB</strong>: título del juego, título de partida y descripción en español, también reflejados en <code>map5/dt0002.dat</code>.</li></ul>\n<p>El tablero suma una sección de <strong>Textos sueltos y minijuegos</strong>. Quedan los diálogos binarios de casino (<code>m10.dat</code>/<code>m11.dat</code>) y, al final, las texturas con texto y las cinemáticas. Todo sigue como borrador pendiente de revisión humana.</p>"
+  },
+  {
     "slug": "2027-01-02-batalla",
     "title": "Guion y tablas completos; llegan los textos de batalla",
     "date": "2027-01-02",

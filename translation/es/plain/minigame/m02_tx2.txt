@@ -1,0 +1,33 @@
+[BLACKJACK]
+As + J, Q, K o 10. (21 con 2 cartas.)
+Paga 3 veces la apuesta.
+*
+[QUEENJACK]
+As de diamantes + J de diamantes.
+Paga 10 veces la apuesta.
+*
+[BLACKJACK PURO]
+As de picas + J de picas.
+Paga 50 veces la apuesta.
+*
+Si ambos tienen BLACKJACK:
+BJ puro > Queen Jack > BJ.
+Si son iguales, empate.
+*
+[7-7-7]
+Tres 7 con 3 cartas. Solo vale al jugador.
+Para el repartidor es un 21 normal. Paga 100 veces.
+*
+[6 CARD]
+Reúne 6 cartas sin pasarte de 21. Solo jugador.
+Paga 120 veces la apuesta.
+*
+[7 CARD]
+Reúne 7 cartas sin pasarte de 21. Solo jugador.
+No se suma al 6 CARD. Paga 250 veces.
+*
+Con 7-7-7, 6 CARD o 7 CARD ganas
+sin importar la mano del repartidor.
+*
+En cualquier otra victoria,
+se paga 2 veces la apuesta.

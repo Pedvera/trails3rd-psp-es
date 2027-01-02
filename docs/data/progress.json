@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T15:23:15-03:00",
-  "updated_display": "02/01/2027 15:23 (-03:00)",
+  "updated_at": "2027-01-02T15:43:06-03:00",
+  "updated_display": "02/01/2027 15:43 (-03:00)",
   "translated_strings": 23420,
   "translated_scripts": 359,
   "total_spans": 23628,
@@ -348,6 +348,12 @@
   "ui_native": {
     "translated_fields": 489,
     "total_fields": 489,
-    "extra_slots": 9
+    "extra_slots": 14
+  },
+  "plain": {
+    "psele_lines": 16,
+    "minigame_files": 6,
+    "minigame_pages": 81,
+    "xmb_files": 3
   }
 }

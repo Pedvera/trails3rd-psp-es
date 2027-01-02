@@ -1,0 +1,43 @@
+Este póker es para un solo jugador.
+El repartidor solo reparte cartas
+y no juega directamente.
+*
+Se usan 52 cartas: 4 x 13.
+No se usa comodín.
+*
+Primero haces tu apuesta (fichas).
+Elige entre 1 y 10 fichas.
+*
+Recibes 5 cartas. Formando una jugada válida
+obtienes un multiplicador de fichas.
+*
+Si eliges CHANGE en el menú inferior derecho,
+puedes cambiar una vez las cartas que quieras,
+hasta un máximo de 5.
+*
+Para no cambiar una carta, selecciónala
+para dejarla en HOLD (retenida).
+Selecciónala de nuevo para soltarla.
+*
+Si no cambias ninguna, pon todas en HOLD,
+elige CHANGE abajo a la derecha y sigue.
+*
+ALLHOLD abajo a la derecha
+retiene todas las cartas a la vez.
+*
+Tras CHANGE se evalúa la jugada.
+Su tipo fija el multiplicador
+y las fichas que recibes.
+*
+Si tras CHANGE tienes alguna jugada
+con multiplicador mayor que 0,
+podrás elegir si sigues jugando.
+*
+Si sigues y encadenas jugadas,
+el multiplicador sube cada vez más.
+*
+Si te detienes, recibes las fichas según
+tu apuesta y el multiplicador, y vuelves al inicio.
+*
+Si el multiplicador llega a 0,
+pierdes la apuesta y vuelves al inicio sin premio.

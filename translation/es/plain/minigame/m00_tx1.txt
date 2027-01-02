@@ -1,0 +1,47 @@
+Ruleta: haz rodar una bola sobre los números 0, 00 y 1-36
+y adivina en qué número se detendrá.
+*
+Para apostar a un número, pon una ficha justo encima de él.
+El pago es de 36 a 1.
+*
+Apuesta a dos números.
+Aquí se apuesta a 20 y 23. Pago: 18 a 1.
+*
+Apuesta a tres números (calle).
+Aquí se apuesta a 13, 14 y 15. Pago: 12 a 1.
+*
+Apuesta a seis números en dos filas (línea).
+*
+Aquí se apuesta a 13, 14, 15, 16, 17 y 18.
+Pago: 6 a 1.
+*
+Apuesta a cuatro números (esquina).
+Aquí se apuesta a 17, 18, 20 y 21. Pago: 9 a 1.
+*
+Apuesta a una columna completa.
+*
+Aquí se apuesta a 2, 5, 8, ..., 32 y 35.
+Pago: 3 a 1.
+*
+1st 12, 2nd 12 y 3rd 12 apuestan a 1-12, 13-24 y 25-36.
+Pago: 3 a 1.
+*
+1-18 y 19-36 apuestan a 1-18 y 19-36.
+Pago: 2 a 1.
+*
+EVEN apuesta a los números pares.
+Pago: 2 a 1.
+*
+ODD apuesta a los números impares.
+Pago: 2 a 1.
+*
+RED y BLACK apuestan al color rojo o negro.
+Pago: 2 a 1.
+*
+Cuanto menor es la probabilidad, mayor es el pago.
+*
+Puedes poner fichas de 10 en 10 en hasta 10 casillas.
+Prueba distintas apuestas.
+*
+Coloca las fichas y elige START arriba a la izquierda,
+o pulsa el botón START, para iniciar la ruleta.

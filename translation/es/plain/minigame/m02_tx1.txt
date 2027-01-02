@@ -1,0 +1,60 @@
+En este blackjack juegan el jugador
+y el repartidor.
+*
+Se usan 52 cartas: 4 x 13.
+No se usa comodín.
+*
+Primero se reparten dos cartas
+al jugador y dos al repartidor.
+*
+Después haces tu apuesta (fichas).
+Mira las cartas visibles y apuesta
+entre 1 y 100 fichas.
+*
+En blackjack, 2-10 valen su número, J/Q/K valen 10
+y el As vale 1 u 11. El palo no importa.
+*
+Tras las apuestas empieza tu turno
+y se descubre tu carta boca abajo.
+*
+Si sumas 21 en ese momento (BJ),
+pasa el turno al repartidor.
+*
+Mira tu mano y elige
+una de estas 4 acciones.
+*
+1) HIT (PEDIR)
+Pide una carta. Puedes pedir hasta llegar a 21.
+*
+2) STAND (PLANTARSE)
+No pides más y pasas al repartidor.
+*
+3) DOUBLEDOWN (DOBLAR)
+Pides una carta y doblas tu apuesta.
+*
+4) SURRENDER (RENDIRSE)
+Pierdes seguro, pero recuperas la mitad de la apuesta.
+*
+Si con HIT o DOUBLEDOWN pasas de 21,
+pierdes aunque el repartidor también se pase.
+*
+Aunque el repartidor se pase después,
+tú pierdes igualmente.
+*
+Si eliges STAND, pasa el turno al repartidor.
+*
+El repartidor descubre su carta
+y pide con HIT o DOUBLEDOWN
+buscando acercarse a 21.
+*
+Al acabar el repartidor se comparan las sumas:
+gana quien más se acerque a 21.
+*
+Si empatan, devuelven tu apuesta.
+(Si hay jugada especial, consulta la ayuda.)
+*
+Excepción: si tienes 6 o más cartas sin pasarte de 21,
+ganas automáticamente.
+*
+Si ganas, se evalúa tu jugada y recibes
+fichas según el multiplicador de la jugada.
