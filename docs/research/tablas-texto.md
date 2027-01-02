@@ -61,7 +61,7 @@ Estado: `translation/es/tables/t_ittxt2.json` con **387 cadenas** (lotes 1-7), 0
 
 Tamaño original: **47.046 bytes**. Cabecera de **783 punteros u16** little-endian (1.566 bytes) a registros de longitud variable. Cada registro se almacena como `prefijo/ID de 4 bytes crudos + u16 offset_nombre + u16 offset_descripción + nombre\0 + descripción\0`; todos los offsets son absolutos u16 desde el inicio del archivo. Los registros están almacenados en orden físico distinto al índice de la tabla superior (por eso la lista de punteros no es monótona), pero cada uno es contiguo y termina en NUL. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **992** (523 nombres + 469 descripciones con texto japonés; el resto son registros dummy/sin japonés como `--`).
 
-Estado: `translation/es/tables/t_ittxt.json` con **958 cadenas** (lotes 1-17: todas las entradas reales), `ai_draft_pending_human_review`, 0 problemas; quedan 34 marcadores dummy (`■ボツ`, `▼...`, `番号移動`) pendientes de decisión/documentación. Repack de prueba: 47.046 -> 61.820 bytes, dentro del rango de punteros u16 (`0xFFFF`).
+Estado: `translation/es/tables/t_ittxt.json` con **992 cadenas** (lotes 1-18: tabla completa), `ai_draft_pending_human_review`, 0 problemas. Repack de prueba: 47.046 -> 61.998 bytes, dentro del rango de punteros u16 (`0xFFFF`).
 
-Nota: la tabla incluye marcadores de desarrollo/dummy con símbolos difíciles de codificar (`■ボツ`, nombres con `▼` y descripciones `番号移動`) que no son texto visible normal; se dejan para el final y se documentarán aparte si no se traducen.
+Nota: los 34 marcadores de desarrollo/dummy (`■ボツ`, nombres con `▼` y descripciones `番号移動`) se normalizaron a texto legible en español (`Descartado`, nombres descriptivos, `Remisión de número`) sin los símbolos iniciales, para evitar caracteres no codificables por la fuente española; no son texto visible normal del juego.
 
