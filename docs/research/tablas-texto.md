@@ -175,3 +175,14 @@ Estado `t_book01._dt`: `translation/es/tables/t_book01.json` con **33 cadenas** 
 Tamaño original: **2.872 bytes**. Cabecera con **52 punteros u16** little-endian (el primero marca el tamaño de cabecera, 0x68; tres ranuras sin uso valen 0). Cada registro apunta a un bloque con **14 bytes de cabecera cruda**, puntero u16 `data_ptr`, puntero u16 `name_ptr`, nombre CP932 terminado en NUL y una matriz opcional de tokens u16 crudos. Los punteros de registro no están ordenados por ID; el repacker reconstruye el cuerpo en orden de offset y recalcula todos los punteros u16 (límite 65.535 bytes). `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **48** nombres.
 
 Estado `t_shop._dt`: `translation/es/tables/t_shop.json` con **48 cadenas** (tabla completa), 0 problemas; 0 textos JP restantes. Repack de prueba: 2.872 -> 2.988 bytes.
+
+
+## Tablas restantes de `data_3rd/text/` — binarias o sin texto visible (25)
+
+Se inspeccionaron las 25 tablas restantes con lectura directa de la ISO y escaneo CP932/UTF-16 en busca de secuencias japonés legibles o cadenas NUL. **Ninguna contiene texto visible traducible**: no hay cadenas de diálogo, nombres ni etiquetas de interfaz; las pocas secuencias kanji detectadas son coincidencias accidentales en datos binarios compactos. Se documentan sin modificar:
+
+- **Datos numéricos, stats, coordenadas o índices:** `t_bmap._dt` (1.962 B, coordenadas float), `t_btrev._dt` (4.752 B), `t_chrpos._dt` (816 B), `t_crfget._dt` (892 B), `t_dropit._dt` (6.188 B), `t_face._dt` (8.000 B), `t_item._dt` (29.754 B, tabla de parámetros de objetos; los nombres/descripciones visibles viven en `t_ittxt._dt`, ya traducida), `t_item2._dt` (24.738 B, parámetros de equipo; nombres/descripciones en `t_ittxt2._dt`, ya traducida), `t_kage._dt` (1.268 B), `t_magqrt._dt` (2.718 B), `t_mmt._dt` (472 B), `t_msas._dt` (2.368 B), `t_orb._dt` (522 B), `t_quartz._dt` (6.800 B, parámetros de cuarzos; textos en `t_ittxt._dt`), `t_se._dt` (23.304 B), `t_sltget._dt` (5.858 B), `t_status._dt` (61.902 B, tablas de crecimiento), `t_world._dt` (7.380 B, datos de mapa; los nombres visibles están en `t_world2._dt`, ya traducida).
+- **Solo rutas/IDs ASCII internos:** `t_bgmtbl._dt` (2.544 B; IDs `ED60xx`), `t_btset1._dt` (46.322 B; rutas `battle\BTTESTxx.x`), `t_btset1.dt2` (10.336 B), `t_btset2._dt` (13.042 B; rutas `battle\BTTESTxx.x`), `t_btset2.dt2` (3.689 B), `t_mg0500._dt` (5.599 B; rutas `minigame\Mg05_Exx`). Son datos de batalla/minijuego, no texto mostrado al jugador.
+- **`t_book00._dt`** (972 B): ya documentada antes; tabla binaria de 24 bytes por entrada sin japonés legible.
+
+Con esto quedan **34 tablas con texto visible, todas completas** (4.629 cadenas) y **25 tablas binarias documentadas**; no queda texto visible abordable en `data_3rd/text/`.
