@@ -712,6 +712,85 @@ def rebuild_t_name(data: bytes, parsed: dict, translations: dict[str, str]) -> b
     return result
 
 
+def parse_t_shop(data: bytes, table: str = "t_shop._dt") -> dict:
+    """Shop/location name table.
+
+    Header: u16 pointer table of `first_ptr // 2` entries (first pointer equals
+    the header size, 0x68; unused slots are 0). Each record is:
+    14 raw header bytes + u16 data_ptr + u16 name_ptr + NUL-terminated CP932
+    name + optional raw u16 token array. `name_ptr` points at the name string
+    and `data_ptr` points to the first token right after the terminating NUL.
+    Records are addressed by pointer value (not necessarily sorted by id).
+    """
+    require(len(data) >= 4, "t_shop: file too short")
+    first_ptr = struct.unpack_from("<H", data, 0)[0]
+    require(first_ptr >= 4 and first_ptr % 2 == 0 and first_ptr <= len(data),
+            "t_shop: invalid header size")
+    count = first_ptr // 2
+    ptrs = [struct.unpack_from("<H", data, 2 * i)[0] for i in range(count)]
+    require(ptrs[0] == first_ptr, "t_shop: first pointer mismatch")
+    require(all(v == 0 or first_ptr <= v < len(data) for v in ptrs),
+            "t_shop: pointer out of range")
+    starts = sorted(set(v for v in ptrs if v))
+    require(starts and starts[0] == first_ptr, "t_shop: invalid first record")
+    records: list[dict] = []
+    entries: list[dict] = []
+    for start, end in zip(starts, starts[1:] + [len(data)]):
+        require(end - start >= 18, f"t_shop: record at {start:#x} too short")
+        data_ptr, name_ptr = struct.unpack_from("<HH", data, start + 14)
+        require(start + 18 <= name_ptr < end, f"t_shop: bad name pointer at {start:#x}")
+        nul = data.find(b"\0", name_ptr, end)
+        require(nul >= 0, f"t_shop: unterminated name at {start:#x}")
+        require(data_ptr == nul + 1, f"t_shop: data pointer mismatch at {start:#x}")
+        raw_name = data[name_ptr:nul]
+        text = raw_name.decode("cp932", "replace")
+        rec = {
+            "start": start,
+            "header": data[start:start + 14],
+            "raw_name": raw_name,
+            "tokens": data[data_ptr:end],
+        }
+        if text.strip():
+            key = f"{table}:r{len(records)}:name"
+            rec["key"] = key
+            entries.append({"key": key, "offset": name_ptr, "kind": "name", "text": text})
+        records.append(rec)
+    require(entries, "t_shop: no names found")
+    return {
+        "table": table,
+        "format": "t_shop-v1",
+        "entries": entries,
+        "layout": {"header_end": first_ptr, "header": data[:first_ptr], "ptrs": ptrs, "records": records},
+    }
+
+
+def rebuild_t_shop(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"t_shop: unknown translation keys: {unknown[:5]}")
+    header = bytearray(layout["header"])
+    ptrs = list(layout["ptrs"])
+    body = bytearray()
+    base = layout["header_end"]
+    for rec in layout["records"]:
+        new_start = base + len(body)
+        require(new_start <= 0xFFFF, "t_shop: record offset overflow")
+        for idx, val in enumerate(ptrs):
+            if val == rec["start"]:
+                struct.pack_into("<H", header, 2 * idx, new_start)
+        raw = rec["raw_name"]
+        if "key" in rec and rec["key"] in translations:
+            raw = encode_es_text(translations[rec["key"]])
+        name_ptr = new_start + 18
+        data_ptr = name_ptr + len(raw) + 1
+        require(data_ptr <= 0xFFFF, "t_shop: data pointer overflow")
+        body += rec["header"] + struct.pack("<HH", data_ptr, name_ptr) + raw + b"\0" + rec["tokens"]
+    result = bytes(header) + bytes(body)
+    require(len(result) <= 0xFFFF, "t_shop: rebuilt file exceeds 16-bit pointer range")
+    return result
+
+
 def parse_t_world2(data: bytes, table: str = "t_world2._dt") -> dict:
     """World-map place names.
 
@@ -1462,6 +1541,8 @@ def parse_table(table: str, data: bytes) -> dict:
         return parse_t_magic(data, table)
     if table == "t_name._dt":
         return parse_t_name(data, table)
+    if table == "t_shop._dt":
+        return parse_t_shop(data, table)
     if table == "t_world2._dt":
         return parse_t_world2(data, table)
     if table == "t_quest._dt":
@@ -1497,6 +1578,8 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
         return rebuild_t_magic(data, parsed, translations)
     if table == "t_name._dt":
         return rebuild_t_name(data, parsed, translations)
+    if table == "t_shop._dt":
+        return rebuild_t_shop(data, parsed, translations)
     if table == "t_world2._dt":
         return rebuild_t_world2(data, parsed, translations)
     if table == "t_quest._dt":

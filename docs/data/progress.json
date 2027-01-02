@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T07:32:49-03:00",
-  "updated_display": "02/01/2027 07:32 (-03:00)",
+  "updated_at": "2027-01-02T07:38:12-03:00",
+  "updated_display": "02/01/2027 07:38 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,11 +83,11 @@
     }
   ],
   "tables": {
-    "translated_strings": 4581,
-    "started_tables": 33,
-    "completed_tables": 33,
+    "translated_strings": 4629,
+    "started_tables": 34,
+    "completed_tables": 34,
     "total_tables": 59,
-    "pending_tables": 26,
+    "pending_tables": 25,
     "tables": [
       {
         "file": "psele.txt",
@@ -297,6 +297,13 @@
         "label": "Quiz (nivel 4)",
         "strings": 154,
         "total": 154,
+        "pct": 100.0
+      },
+      {
+        "file": "t_shop._dt",
+        "label": "Nombres de tiendas y lugares",
+        "strings": 48,
+        "total": 48,
         "pct": 100.0
       },
       {
