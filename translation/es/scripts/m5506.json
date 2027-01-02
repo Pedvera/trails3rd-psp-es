@@ -6,6 +6,13 @@
   "strings": {
     "m5506.bin:761": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "m5506.bin:1075": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "m5506.bin:1343": "\\x07\\x05El cofre está vacío.\\x02"
+    "m5506.bin:1343": "\\x07\\x05El cofre está vacío.\\x02",
+    "m5506.bin:579": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "m5506.bin:640": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "m5506.bin:893": "Se obtuvo: \\x1f｣\\x04\\x07\\x00.\\x02",
+    "m5506.bin:954": "El cofre contiene \\x1f｣\\x04\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f｣\\x04\\x07\\x00.\\x02",
+    "m5506.bin:1198": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "m5506.bin:1247": "Contenía un trozo de papel con la receta de \\x1f�\\x01\\x07\\x00.\\x02",
+    "m5506.bin:1299": "Se aprendió la receta de \\x1f�\\x01\\x07\\x00.\\x02"
   }
 }

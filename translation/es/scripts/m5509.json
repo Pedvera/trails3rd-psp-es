@@ -33,6 +33,8 @@
     "m5509.bin:1514": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "m5509.bin:1646": "Se obtuvo: \\x1f\\x02\\x02\\x07\\x00.\\x02",
     "m5509.bin:1707": "El cofre contiene \\x1f\\x02\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x02\\x02\\x07\\x00.\\x02",
-    "m5509.bin:1828": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "m5509.bin:1828": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5509.bin:1332": "Se obtuvo: \\x1f｣\\x01\\x07\\x00.\\x02",
+    "m5509.bin:1393": "El cofre contiene \\x1f｣\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f｣\\x01\\x07\\x00.\\x02"
   }
 }

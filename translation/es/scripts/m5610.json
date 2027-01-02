@@ -101,6 +101,16 @@
     "m5610.bin:4765": "Se obtuvo: \\x1f\\x17\\x06\\x07\\x00.\\x02",
     "m5610.bin:4826": "El cofre contiene \\x1f\\x17\\x06\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x17\\x06\\x07\\x00.\\x02",
     "m5610.bin:4947": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "m5610.bin:15868": "Se obtuvo: \\x1f/\\x03\\x07\\x00.\\x02"
+    "m5610.bin:15868": "Se obtuvo: \\x1f/\\x03\\x07\\x00.\\x02",
+    "m5610.bin:2881": "Se obtuvo: \\x1f�\\x05\\x07\\x00.\\x02",
+    "m5610.bin:2942": "El cofre contiene \\x1f�\\x05\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x05\\x07\\x00.\\x02",
+    "m5610.bin:3195": "Se obtuvo: \\x1fﾚ\\x02\\x07\\x00.\\x02",
+    "m5610.bin:3256": "El cofre contiene \\x1fﾚ\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fﾚ\\x02\\x07\\x00.\\x02",
+    "m5610.bin:3509": "Se obtuvo: \\x1fﾛ\\x02\\x07\\x00.\\x02",
+    "m5610.bin:3570": "El cofre contiene \\x1fﾛ\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fﾛ\\x02\\x07\\x00.\\x02",
+    "m5610.bin:4137": "Se obtuvo: \\x1fｸ\\x01\\x07\\x00.\\x02",
+    "m5610.bin:4198": "El cofre contiene \\x1fｸ\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fｸ\\x01\\x07\\x00.\\x02",
+    "m5610.bin:4451": "Se obtuvo: \\x1fｨ\\x01\\x07\\x00.\\x02",
+    "m5610.bin:4512": "El cofre contiene \\x1fｨ\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fｨ\\x01\\x07\\x00.\\x02"
   }
 }

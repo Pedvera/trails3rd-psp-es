@@ -46,6 +46,14 @@
     "m5611.bin:2771": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "m5611.bin:3085": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "m5611.bin:9456": "Se obtuvo: \\x1f0\\x03\\x07\\x00.\\x02",
-    "m5611.bin:8032": "#176F《Usuario de artes arcanas》...\\x01No es un rival#4R oponente# fácil.\\x02"
+    "m5611.bin:8032": "#176F《Usuario de artes arcanas》...\\x01No es un rival#4R oponente# fácil.\\x02",
+    "m5611.bin:1647": "Se obtuvo: \\x1fﾅ\\x02\\x07\\x00.\\x02",
+    "m5611.bin:1708": "El cofre contiene \\x1fﾅ\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fﾅ\\x02\\x07\\x00.\\x02",
+    "m5611.bin:1961": "Se obtuvo: \\x1f｡\\x02\\x07\\x00.\\x02",
+    "m5611.bin:2022": "El cofre contiene \\x1f｡\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f｡\\x02\\x07\\x00.\\x02",
+    "m5611.bin:2275": "Se obtuvo: \\x1f\\x01\\x07\\x00.\\x02",
+    "m5611.bin:2336": "El cofre contiene \\x1f\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x01\\x07\\x00.\\x02",
+    "m5611.bin:2903": "Se obtuvo: \\x1f�\\x02\\x07\\x00.\\x02",
+    "m5611.bin:2964": "El cofre contiene \\x1f�\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x02\\x07\\x00.\\x02"
   }
 }
