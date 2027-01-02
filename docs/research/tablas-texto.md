@@ -55,4 +55,4 @@ Estado: `translation/es/tables/t_cook2.json` con **123 cadenas** (todas las entr
 
 Tamaño original: **37.036 bytes**. Cabecera de **651 punteros u16** (1.302 bytes) a registros de longitud variable; cada registro termina en `nombre\0descripción\0`. Comparte el parser/repacker de `t_cook2._dt`: `t_ittxt2._dt` usa el mismo formato de registros con nombre+descripción al final y prefijos de icono/control en el nombre. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **448** (273 nombres con texto japonés + 199 descripciones; el resto son registros dummy `NON_ITEM`/`NO_ITEM`).
 
-Estado: `translation/es/tables/t_ittxt2.json` con **60 cadenas** (lote 1), 0 problemas; quedan 388 entradas.
+Estado: `translation/es/tables/t_ittxt2.json` con **120 cadenas** (lotes 1-2), 0 problemas; quedan 328 entradas.
