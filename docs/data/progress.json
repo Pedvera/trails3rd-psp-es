@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T05:05:25-03:00",
-  "updated_display": "02/01/2027 05:05 (-03:00)",
+  "updated_at": "2027-01-02T05:08:29-03:00",
+  "updated_display": "02/01/2027 05:08 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,9 +83,9 @@
     }
   ],
   "tables": {
-    "translated_strings": 4214,
+    "translated_strings": 4222,
     "started_tables": 22,
-    "completed_tables": 21,
+    "completed_tables": 22,
     "total_tables": 59,
     "pending_tables": 37,
     "tables": [
@@ -94,6 +94,13 @@
         "label": "Selección de personajes",
         "strings": 16,
         "total": 16,
+        "pct": 100.0
+      },
+      {
+        "file": "t_book12._dt",
+        "label": "Libro: Gambler Jack y El caballero de la muñeca (vol. 1-2)",
+        "strings": 34,
+        "total": 34,
         "pct": 100.0
       },
       {
@@ -235,13 +242,6 @@
         "strings": 65,
         "total": 65,
         "pct": 100.0
-      },
-      {
-        "file": "t_book12._dt",
-        "label": "Libro: Gambler Jack y El caballero de la muñeca (vol. 1-2)",
-        "strings": 26,
-        "total": 34,
-        "pct": 76.5
       }
     ]
   }
