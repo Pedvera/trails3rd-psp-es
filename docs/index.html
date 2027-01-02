@@ -47,7 +47,7 @@
           <span class="hero-float-pct">91.7%</span>
         </div>
         <div class="hero-progress" role="progressbar" aria-label="Avance global del corpus" aria-valuemin="0" aria-valuemax="100" aria-valuenow="91.7"><span style="width:91.7%;--bar-scale:1"></span></div>
-        <p class="hero-float-note">21.663 cadenas en 352 de 352 scripts · actualizado 02/01/2027 00:10 (-03:00)</p>
+        <p class="hero-float-note">21.663 cadenas en 352 de 352 scripts · actualizado 02/01/2027 01:28 (-03:00)</p>
       </div>
     </figure>
   </div>
@@ -162,7 +162,60 @@
   </div>
 </section>
 
-<section class="section section-ice" data-od-id="log">
+<section class="section section-ice" data-od-id="tables">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Tablas de texto</h2>
+      <p>Además de los guiones, el juego guarda nombres y descripciones de objetos, artes, recetas y tiendas en 59 tablas binarias. Este es el avance de la fase 3, separado del contador de los 23.628 spans del guion.</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-num">494</div>
+        <p class="stat-label">cadenas de tablas traducidas, también en borrador pendiente de revisión humana.</p>
+      </div>
+      <div class="stat">
+        <div class="stat-num">3 <span class="stat-unit">/ 59</span></div>
+        <p class="stat-label">tablas iniciadas: 2 completas y 56 aún sin empezar.</p>
+      </div>
+      <div class="stat">
+        <div class="stat-num">2</div>
+        <p class="stat-label">tablas completas: pesca y cocina; armas y equipo siguen en curso.</p>
+      </div>
+    </div>
+    <div class="prefix-table" role="table" aria-label="Avance por tabla de texto">
+      <div class="prefix-row prefix-head" role="row">
+        <span class="prefix-name" role="columnheader">Tabla</span>
+        <span class="prefix-label" role="columnheader">Tipo</span>
+        <span class="prefix-bar" role="columnheader">Avance</span>
+        <span class="prefix-val" role="columnheader">Cadenas · %</span>
+      </div>
+      <div class="prefix-row" role="row">
+        <span class="prefix-name" role="cell">t_cook2._dt</span>
+        <span class="prefix-label" role="cell">Cocina y recetas</span>
+        <span class="prefix-bar" role="cell" title="Cocina y recetas: 123 de 123 cadenas"><span class="bar-fill" style="--bar-scale:1.0000;--bar-delay:0ms"></span></span>
+        <span class="prefix-val" role="cell">123 de 123 · 100.0%</span>
+      </div>
+      <div class="prefix-row" role="row">
+        <span class="prefix-name" role="cell">t_fish._dt</span>
+        <span class="prefix-label" role="cell">Pesca</span>
+        <span class="prefix-bar" role="cell" title="Pesca: 74 de 74 cadenas"><span class="bar-fill" style="--bar-scale:1.0000;--bar-delay:60ms"></span></span>
+        <span class="prefix-val" role="cell">74 de 74 · 100.0%</span>
+      </div>
+      <div class="prefix-row" role="row">
+        <span class="prefix-name" role="cell">t_ittxt2._dt</span>
+        <span class="prefix-label" role="cell">Armas y equipo</span>
+        <span class="prefix-bar" role="cell" title="Armas y equipo: 297 de 388 cadenas"><span class="bar-fill" style="--bar-scale:0.7650;--bar-delay:120ms"></span></span>
+        <span class="prefix-val" role="cell">297 de 388 · 76.5%</span>
+      </div>
+    </div>
+    <div class="notes-two">
+      <div><h3>Tablas en curso</h3><p>Las cadenas salen de <code>translation/es/tables/*.json</code>; los totales por tabla se anotan al descifrar cada formato binario. Quedan 56 tablas de <code>data_3rd/text/</code> por abordar.</p></div>
+      <div><h3>Separado del guion</h3><p>El porcentaje del guion (91.7%) mide solo los spans de los scripts. Las tablas se muestran aparte para no mezclar dos corpus con formatos y tamaños distintos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-od-id="log">
   <div class="wrap">
     <div class="section-head">
       <h2>Últimos avances</h2>
@@ -172,7 +225,7 @@
   <div class="post-card-body">
     <div class="post-meta"><span class="pill">Hito</span><time datetime="2027-01-02">2 de enero de 2027</time></div>
     <h3>21.663 cadenas: todos los guiones traducidos</h3>
-    <p>La jornada del 1 de enero llevó la traducción de 14.735 a 21.663 cadenas y completó los 352 scripts: no quedan spans traducibles pendientes.</p>
+    <p>La jornada del 1 de enero llevó la traducción de 14.735 a 21.663 cadenas y completó los 352 scripts; además ya arrancó la fase de tablas de texto, con 494 cadenas en borrador.</p>
   </div>
 </a>
 <a class="post-card" href="bitacora.html#2027-01-01-avance">
@@ -212,7 +265,7 @@
       <p><a href="https://github.com/Pedvera/trails3rd-psp-es" target="_blank" rel="noopener noreferrer">Repositorio en GitHub ↗</a></p>
       <p><a href="https://github.com/Pedvera/trails3rd-psp-es/issues" target="_blank" rel="noopener noreferrer">Issues / erratas ↗</a></p>
       <p><a href="colaborar.html">Cómo colaborar</a></p>
-      <p class="footer-updated">Actualizado: 02/01/2027 00:10</p>
+      <p class="footer-updated">Actualizado: 02/01/2027 01:28</p>
     </div>
   </div>
 </footer>

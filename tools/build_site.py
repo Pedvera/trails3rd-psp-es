@@ -24,6 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 SCRIPTS_DIR = ROOT / "translation" / "es" / "scripts"
+TABLES_DIR = ROOT / "translation" / "es" / "tables"
 BLOG_DIR = DOCS / "blog"
 DATA_DIR = DOCS / "data"
 
@@ -42,6 +43,12 @@ CORPUS_BY_PREFIX = {
 }
 PREFIX_ORDER = ["m", "t", "u", "c", "e", "p", "r", "otros"]
 REPO_URL = "https://github.com/Pedvera/trails3rd-psp-es"
+TABLES_TOTAL_FILES = 59
+TABLES_META = {
+    "t_fish._dt": {"total": 74, "label": "Pesca"},
+    "t_cook2._dt": {"total": 123, "label": "Cocina y recetas"},
+    "t_ittxt2._dt": {"total": 388, "label": "Armas y equipo"},
+}
 def e(value) -> str:
     return html.escape(str(value), quote=True)
 
@@ -120,6 +127,37 @@ def load_translations():
         ],
     }
     return scripts, progress
+
+
+def load_tables():
+    rows = []
+    translated = 0
+    completed = 0
+    for path in sorted(TABLES_DIR.glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        file_name = data.get("file") or path.stem
+        count = len(data.get("strings") or {})
+        meta = TABLES_META.get(file_name, {"total": count, "label": file_name})
+        total = meta["total"]
+        translated += count
+        if total and count >= total:
+            completed += 1
+        rows.append({
+            "file": file_name,
+            "label": meta["label"],
+            "strings": count,
+            "total": total,
+            "pct": pct(count, total),
+        })
+    rows.sort(key=lambda r: (-r["pct"], r["file"]))
+    return {
+        "translated_strings": translated,
+        "started_tables": len(rows),
+        "completed_tables": completed,
+        "total_tables": TABLES_TOTAL_FILES,
+        "pending_tables": max(TABLES_TOTAL_FILES - len(rows), 0),
+        "tables": rows,
+    }
 
 
 # ---------------------------------------------------------------------------
@@ -313,6 +351,16 @@ def render_index(progress: dict, posts: list[dict]) -> str:
         <span class="prefix-val" role="cell">{fmt_int(item["strings"])} · {item["pct"]:.1f}%</span>
       </div>""")
     bars_html = "\n".join(bars)
+    tables = p["tables"]
+    table_rows = []
+    for idx, item in enumerate(tables["tables"]):
+        table_rows.append(f"""      <div class="prefix-row" role="row">
+        <span class="prefix-name" role="cell">{e(item["file"])}</span>
+        <span class="prefix-label" role="cell">{e(item["label"])}</span>
+        <span class="prefix-bar" role="cell" title="{e(item["label"])}: {fmt_int(item["strings"])} de {fmt_int(item["total"])} cadenas"><span class="bar-fill" style="--bar-scale:{max(item["pct"] / 100, 0.012):.4f};--bar-delay:{idx * 60}ms"></span></span>
+        <span class="prefix-val" role="cell">{fmt_int(item["strings"])} de {fmt_int(item["total"])} · {item["pct"]:.1f}%</span>
+      </div>""")
+    table_rows_html = "\n".join(table_rows)
     body = f"""
 <section class="hero" data-od-id="hero">
   <div class="wrap hero-split">
@@ -404,7 +452,43 @@ def render_index(progress: dict, posts: list[dict]) -> str:
   </div>
 </section>
 
-<section class="section section-ice" data-od-id="log">
+<section class="section section-ice" data-od-id="tables">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Tablas de texto</h2>
+      <p>Además de los guiones, el juego guarda nombres y descripciones de objetos, artes, recetas y tiendas en 59 tablas binarias. Este es el avance de la fase 3, separado del contador de los {fmt_int(CORPUS_TOTAL_SPANS)} spans del guion.</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-num">{fmt_int(tables["translated_strings"])}</div>
+        <p class="stat-label">cadenas de tablas traducidas, también en borrador pendiente de revisión humana.</p>
+      </div>
+      <div class="stat">
+        <div class="stat-num">{tables["started_tables"]} <span class="stat-unit">/ {tables["total_tables"]}</span></div>
+        <p class="stat-label">tablas iniciadas: {tables["completed_tables"]} completas y {tables["pending_tables"]} aún sin empezar.</p>
+      </div>
+      <div class="stat">
+        <div class="stat-num">{tables["completed_tables"]}</div>
+        <p class="stat-label">tablas completas: pesca y cocina; armas y equipo siguen en curso.</p>
+      </div>
+    </div>
+    <div class="prefix-table" role="table" aria-label="Avance por tabla de texto">
+      <div class="prefix-row prefix-head" role="row">
+        <span class="prefix-name" role="columnheader">Tabla</span>
+        <span class="prefix-label" role="columnheader">Tipo</span>
+        <span class="prefix-bar" role="columnheader">Avance</span>
+        <span class="prefix-val" role="columnheader">Cadenas · %</span>
+      </div>
+{table_rows_html}
+    </div>
+    <div class="notes-two">
+      <div><h3>Tablas en curso</h3><p>Las cadenas salen de <code>translation/es/tables/*.json</code>; los totales por tabla se anotan al descifrar cada formato binario. Quedan {tables["pending_tables"]} tablas de <code>data_3rd/text/</code> por abordar.</p></div>
+      <div><h3>Separado del guion</h3><p>El porcentaje del guion ({p["pct_spans"]:.1f}%) mide solo los spans de los scripts. Las tablas se muestran aparte para no mezclar dos corpus con formatos y tamaños distintos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-od-id="log">
   <div class="wrap">
     <div class="section-head">
       <h2>Últimos avances</h2>
@@ -552,6 +636,7 @@ def render_colaborar(progress: dict) -> str:
 def main() -> int:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     scripts, progress = load_translations()
+    progress["tables"] = load_tables()
     posts = load_blog_posts()
 
     (DATA_DIR / "progress.json").write_text(json.dumps(progress, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -566,6 +651,8 @@ def main() -> int:
 
     print(f"Sitio generado en {DOCS}")
     print(f"  scripts: {progress['translated_scripts']} | cadenas: {progress['translated_strings']} | avance: {progress['pct_spans']}%")
+    tables = progress["tables"]
+    print(f"  tablas: {tables['translated_strings']} cadenas | {tables['started_tables']}/{tables['total_tables']} iniciadas | {tables['completed_tables']} completas")
     print(f"  entradas de bitácora: {len(posts)}")
     print(f"  scripts.json: {(DATA_DIR / 'scripts.json').stat().st_size:,} bytes")
     return 0
