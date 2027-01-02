@@ -3,7 +3,7 @@
 
 The table handlers keep all binary data untouched and only replace the
 NUL-terminated strings that are referenced by the file's pointer tables.
-Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt, t_quest._dt, t_memo._dt, t_chain._dt, t_town._dt, t_title._dt and psele.txt.
+Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt, t_quest._dt, t_memo._dt, t_chain._dt, t_town._dt, t_title._dt, psele.txt and t_quizNN._dt.
 """
 from __future__ import annotations
 
@@ -1282,6 +1282,84 @@ def rebuild_psele(data: bytes, parsed: dict, translations: dict[str, str]) -> by
     result = b"\r\n".join(out_lines) + b"\r\n"
     return result
 
+
+def parse_t_quiz(data: bytes, table: str) -> dict:
+    """Quiz records: 4-byte raw header + six u16 internal pointers + 6 strings.
+
+    Strings are stored contiguously after the fixed 0x10-byte record header:
+    question, 4 answer options and explanation.  Internal pointers are
+    absolute u16 offsets.
+    """
+    require(len(data) >= 4, "t_quiz: file too short")
+    first_ptr = struct.unpack_from("<H", data, 0)[0]
+    require(first_ptr >= 2 and first_ptr % 2 == 0 and first_ptr <= len(data),
+            "t_quiz: invalid header size")
+    count = first_ptr // 2
+    ptrs = [struct.unpack_from("<H", data, 2 * i)[0] for i in range(count)]
+    require(all(ptrs[i] < ptrs[i + 1] for i in range(count - 1)), "t_quiz: pointers not increasing")
+    require(ptrs[0] == first_ptr and ptrs[-1] < len(data), "t_quiz: pointer table mismatch")
+
+    records: list[dict] = []
+    entries: list[dict] = []
+    for idx, start in enumerate(ptrs):
+        end = ptrs[idx + 1] if idx + 1 < count else len(data)
+        require(start + 16 <= end, f"t_quiz: record {idx} too short")
+        header = data[start:start + 4]
+        slots = [struct.unpack_from("<H", data, start + 4 + 2 * j)[0] for j in range(6)]
+        pos = start + 16
+        strings: list[dict] = []
+        for j, slot in enumerate(slots):
+            require(slot == pos, f"t_quiz: record {idx} slot {j} not contiguous")
+            nul = data.find(b"\0", slot, end)
+            require(nul >= 0, f"t_quiz: record {idx} slot {j} unterminated")
+            raw = data[slot:nul]
+            text = raw.decode("cp932", "replace")
+            item = {"slot": j, "raw": raw, "text": text}
+            if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", text):
+                key = f"{table}:r{idx}:s{j}"
+                item["key"] = key
+                entries.append({"key": key, "offset": slot, "kind": f"slot{j}", "text": text})
+            strings.append(item)
+            pos = nul + 1
+        require(pos == end, f"t_quiz: record {idx} trailing bytes")
+        records.append({"index": idx, "start": start, "end": end, "header": header, "strings": strings})
+
+    return {
+        "table": table,
+        "format": "t_quiz-v1",
+        "entries": entries,
+        "layout": {"header_end": first_ptr, "header": data[:first_ptr], "records": records},
+    }
+
+
+def rebuild_t_quiz(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"t_quiz: unknown translation keys: {unknown[:5]}")
+
+    header = bytearray(layout["header"])
+    body = bytearray()
+    for rec in layout["records"]:
+        start = layout["header_end"] + len(body)
+        require(start <= 0xFFFF, "t_quiz: record offset overflow")
+        struct.pack_into("<H", header, 2 * rec["index"], start)
+        rec_body = bytearray(rec["header"]) + bytearray(12)
+        strings_blob = bytearray()
+        base = start + 16
+        for j, item in enumerate(rec["strings"]):
+            new_slot = base + len(strings_blob)
+            require(new_slot <= 0xFFFF, "t_quiz: string offset overflow")
+            struct.pack_into("<H", rec_body, 4 + 2 * j, new_slot)
+            raw = item["raw"]
+            if "key" in item and item["key"] in translations:
+                raw = encode_es_text(translations[item["key"]])
+            strings_blob += raw + b"\0"
+        body += rec_body + strings_blob
+    result = bytes(header) + bytes(body)
+    require(len(result) <= 0xFFFF, "t_quiz: rebuilt file exceeds 16-bit pointer range")
+    return result
+
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
@@ -1309,6 +1387,8 @@ def parse_table(table: str, data: bytes) -> dict:
         return parse_t_title(data, table)
     if table == "psele.txt":
         return parse_psele(data, table)
+    if re.fullmatch(r"t_quiz\d\d\._dt", table):
+        return parse_t_quiz(data, table)
     raise TableError(f"unsupported table: {table}")
 
 
@@ -1340,6 +1420,8 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
         return rebuild_t_title(data, parsed, translations)
     if table == "psele.txt":
         return rebuild_psele(data, parsed, translations)
+    if re.fullmatch(r"t_quiz\d\d\._dt", table):
+        return rebuild_t_quiz(data, parsed, translations)
     raise TableError(f"unsupported table: {table}")
 
 
