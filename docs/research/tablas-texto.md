@@ -61,7 +61,7 @@ Estado: `translation/es/tables/t_ittxt2.json` con **387 cadenas** (lotes 1-7), 0
 
 Tamaño original: **47.046 bytes**. Cabecera de **783 punteros u16** little-endian (1.566 bytes) a registros de longitud variable. Cada registro se almacena como `prefijo/ID de 4 bytes crudos + u16 offset_nombre + u16 offset_descripción + nombre\0 + descripción\0`; todos los offsets son absolutos u16 desde el inicio del archivo. Los registros están almacenados en orden físico distinto al índice de la tabla superior (por eso la lista de punteros no es monótona), pero cada uno es contiguo y termina en NUL. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **992** (523 nombres + 469 descripciones con texto japonés; el resto son registros dummy/sin japonés como `--`).
 
-Estado: `translation/es/tables/t_ittxt.json` con **689 cadenas** (lotes 1-12: hasta r568, incluye habilidades de cuarzo y principios elementales), `ai_draft_pending_human_review`, 0 problemas; quedan 303 entradas. Repack de prueba: 47.046 -> 58.241 bytes, todavía dentro del rango de punteros u16 (`0xFFFF`).
+Estado: `translation/es/tables/t_ittxt.json` con **746 cadenas** (lotes 1-13: hasta r602, incluye principios restantes, objetos de misión y llaves), `ai_draft_pending_human_review`, 0 problemas; quedan 246 entradas. Repack de prueba: 47.046 -> 59.045 bytes, todavía dentro del rango de punteros u16 (`0xFFFF`).
 
 Nota: la tabla incluye marcadores de desarrollo/dummy con símbolos difíciles de codificar (`■ボツ`, nombres con `▼` y descripciones `番号移動`) que no son texto visible normal; se dejan para el final y se documentarán aparte si no se traducen.
 
