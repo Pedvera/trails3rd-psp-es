@@ -48,4 +48,4 @@ python tools/check_es_tables.py --iso "<ISO>" translation/es/tables/t_fish.json
 
 Tamaño original: **9.181 bytes**. Cabecera de **100 punteros u16** little-endian (200 bytes) a registros de longitud variable; cada registro termina en `nombre\0descripción\0` y puede incluir bytes de icono/control antes del nombre visible. El tool separa esos bytes de prefijo, traduce solo el texto visible y recalcula la tabla de punteros. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **123** (61 nombres + 62 descripciones, incluidas recetas dummy 077–097 y la etiqueta `説明`).
 
-Estado: `translation/es/tables/t_cook2.json` con **60 cadenas** (30 recetas, lote 1), `ai_draft_pending_human_review`, 0 problemas. Quedan las recetas restantes (incluidas las dummy) para próximas tandas.
+Estado: `translation/es/tables/t_cook2.json` con **123 cadenas** (todas las entradas de la tabla, recetas 0–97), `ai_draft_pending_human_review`, 0 problemas. Tabla completa.
