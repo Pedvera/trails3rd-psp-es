@@ -13,6 +13,12 @@
     "u4130.bin:1400": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "u4130.bin:1532": "Se obtuvo: \\x1fe\\x01\\x07\\x00.\\x02",
     "u4130.bin:1593": "El cofre contiene \\x1fe\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fe\\x01\\x07\\x00.\\x02",
-    "u4130.bin:1714": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "u4130.bin:1714": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4130.bin:590": "Se obtuvo: \\x1fｬ\\x01\\x07\\x00.\\x02",
+    "u4130.bin:651": "El cofre contiene \\x1fｬ\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fｬ\\x01\\x07\\x00.\\x02",
+    "u4130.bin:904": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4130.bin:965": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4130.bin:1218": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4130.bin:1279": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02"
   }
 }

@@ -8,6 +8,11 @@
     "u4141.bin:490": "El cofre contiene \\x1fE\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fE\\x01\\x07\\x00.\\x02",
     "u4141.bin:611": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "u4141.bin:925": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "u4141.bin:1193": "\\x07\\x05El cofre está vacío.\\x02"
+    "u4141.bin:1193": "\\x07\\x05El cofre está vacío.\\x02",
+    "u4141.bin:743": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4141.bin:804": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4141.bin:1048": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4141.bin:1097": "Contenía un trozo de papel con la receta de \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4141.bin:1149": "Se aprendió la receta de \\x1f�\\x01\\x07\\x00.\\x02"
   }
 }

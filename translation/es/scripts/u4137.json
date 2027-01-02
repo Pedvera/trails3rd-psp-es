@@ -9,6 +9,10 @@
     "u4137.bin:1199": "\\x07\\x05～  Menú  ～\\x01Pastel casero de mentira  400 miras\\x01Sándwich triple de tomate  1400 miras\\x02",
     "u4137.bin:1281": "\\x07\\x05～  Recomendación de la casa  ～\\x01Sopa marina caliente  1200 miras\\x02",
     "u4137.bin:622": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "u4137.bin:936": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "u4137.bin:936": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4137.bin:440": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4137.bin:501": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4137.bin:754": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4137.bin:815": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02"
   }
 }

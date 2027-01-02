@@ -16,6 +16,8 @@
     "u4138.bin:5063": "Se obtuvo: \\x1f\\x11\\x06\\x07\\x00.\\x02",
     "u4138.bin:5124": "El cofre contiene \\x1f\\x11\\x06\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x11\\x06\\x07\\x00.\\x02",
     "u4138.bin:5245": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "u4138.bin:5559": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "u4138.bin:5559": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4138.bin:5377": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4138.bin:5438": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02"
   }
 }

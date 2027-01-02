@@ -10,6 +10,12 @@
     "u4134.bin:1489": "【Sí】\\x01【No】\\x01",
     "u4134.bin:733": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "u4134.bin:1047": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "u4134.bin:1361": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "u4134.bin:1361": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4134.bin:551": "Se obtuvo: \\x1f\\x01\\x07\\x00.\\x02",
+    "u4134.bin:612": "El cofre contiene \\x1f\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x01\\x07\\x00.\\x02",
+    "u4134.bin:865": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4134.bin:926": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4134.bin:1179": "Se obtuvo: \\x1f�\\x04\\x07\\x00.\\x02",
+    "u4134.bin:1240": "El cofre contiene \\x1f�\\x04\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x04\\x07\\x00.\\x02"
   }
 }
