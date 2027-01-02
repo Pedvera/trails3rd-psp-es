@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T04:17:21-03:00",
-  "updated_display": "02/01/2027 04:17 (-03:00)",
+  "updated_at": "2027-01-02T04:20:42-03:00",
+  "updated_display": "02/01/2027 04:20 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,9 +83,9 @@
     }
   ],
   "tables": {
-    "translated_strings": 3520,
+    "translated_strings": 3590,
     "started_tables": 14,
-    "completed_tables": 13,
+    "completed_tables": 14,
     "total_tables": 59,
     "pending_tables": 45,
     "tables": [
@@ -160,6 +160,13 @@
         "pct": 100.0
       },
       {
+        "file": "t_quiz01._dt",
+        "label": "Quiz (nivel 1)",
+        "strings": 190,
+        "total": 190,
+        "pct": 100.0
+      },
+      {
         "file": "t_title._dt",
         "label": "Títulos y capítulos",
         "strings": 53,
@@ -179,13 +186,6 @@
         "strings": 65,
         "total": 65,
         "pct": 100.0
-      },
-      {
-        "file": "t_quiz01._dt",
-        "label": "Quiz (nivel 1)",
-        "strings": 120,
-        "total": 190,
-        "pct": 63.2
       }
     ]
   }
