@@ -4,7 +4,7 @@
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved.",
   "strings": {
-    "c4203.bin:1004": "\\x07\\x00#15A~ Capítulo 2: Un suceso en la capital ~\\x05\\x02",
+    "c4203.bin:1004": "\\x07\\x00#15A- Capítulo 2: Un suceso en la capital -\\x05\\x02",
     "c4203.bin:1086": "\\x07\\x00Aguas subterráneas de Grancel, sector norte...\\x02\\x01Estelle se había adentrado en este canal\\x01para eliminar a una bestia buscada.\\x02\\x01 \\x01Estelle exploraba en busca de su objetivo...\\x02\\x01De pronto, una dama apareció ante ella.\\x02",
     "c4203.bin:1278": "\\x07\\x00«¿Q-qué haces en un lugar así?»\\x02\\x01 \\x01«¿Pues qué va a ser? Pescar, por supuesto.»\\x02\\x01 \\x01Era Noche, una dama miembro del\\x01«Cuerpo de Maestros Pescadores».\\x02",
     "c4203.bin:1427": "\\x07\\x00«¿Q-qué haces en un sitio así...?\\x01  ¿Y si te ataca una bestia?»\\x02\\x01 \\x01Estelle intentaba llevarla de vuelta...\\x02\\x01Pero Noche se negaba en redondo...\\x02\\x01 \\x01Poco a poco ambas empezaron a forcejear...\\x02\\x01En ese momento, del bolsillo de Estelle cayó un «señuelo de plata».\\x02",

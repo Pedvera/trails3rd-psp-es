@@ -37,8 +37,8 @@ SFONT_ISO_PATH = "PSP_GAME/USRDIR/data_3rd/system/sfont.itp"
 # Spanish character -> single-byte ASCII placeholder code
 PLACEHOLDER = {
     "á": "~", "é": "`", "í": "|", "ó": "{", "ú": "}", "ü": "\\", "ñ": "^",
-    "Á": "&", "É": "+", "Í": "<", "Ó": ">", "Ú": "@", "Ü": "$", "Ñ": "=",
-    "¿": "%", "¡": "*",
+    "Á": "&", "É": "<", "Í": ">", "Ó": "@", "Ú": "$", "Ñ": "'",
+    "¿": "_", "¡": "*",
 }
 # Other typographic characters folded to ASCII when building text
 FOLD = {

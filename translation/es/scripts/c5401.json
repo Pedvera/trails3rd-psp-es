@@ -4,13 +4,13 @@
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Eligible dialogue/text included; pending items are menus/system prompts, ruby, chests or empty lines.",
   "strings": {
-    "c5401.bin:750": "#850F#6PFufu, parece que el ruido de fuera\\x01no se oye hasta aquí dentro.\\x02\\x03#853FMejor así,\\x01si no, no cumpliría su función.\\x02",
+    "c5401.bin:750": "#850F#6PJe, je, parece que el ruido de fuera\\x01no se oye hasta aquí dentro.\\x02\\x03#853FMejor así,\\x01si no, no cumpliría su función.\\x02",
     "c5401.bin:2031": "#855F#6P......Por cierto.\\x02\\x03Tampoco es que yo pueda criticar\\x01a los demás, pero──\\x02",
     "c5401.bin:2210": "#854F#6P──No sé quién serás,\\x01pero ¿no crees que ya basta de mirar a escondidas?\\x02",
     "c5401.bin:2312": "\u0007\u0000#20YEpisode 『El Proyecto Llama Fantasma』　～Fin～\u0002",
     "c5401.bin:2473": "\\x07\\x02Has obtenido 30000 mira\\x07\\x00.\\x02",
     "c5401.bin:1147": "#853F#5P──Acceso.\\x02\\x03#854FEjecutor n.º 0.\\x01《El Bufón》 Campanella.\\x02\\x03En nombre del tercer pilar de los 《Apóstoles de la Serpiente》,\\x01sustituyendo a Georg Weissmann,\\x01solicito entrar en la Sala de las Estrellas#4R#.\\x02",
-    "c5401.bin:1816": "#853F#6PEl 『Proyecto#4R# Llama Fantasma』...\\x01por fin comienza.\\x02\\x03Los preparativos están listos...\\x01la escala y la perfección no se comparan\\x01con el 『Proyecto Evangelio』.\\x02\\x03#854FUfufu...\\x01esto promete ser interesante.\\x02",
+    "c5401.bin:1816": "#853F#6PEl 『Proyecto#4R# Llama Fantasma』...\\x01por fin comienza.\\x02\\x03Los preparativos están listos...\\x01la escala y la perfección no se comparan\\x01con el 『Proyecto Evangelio』.\\x02\\x03#854FJe, je...\\x01esto promete ser interesante.\\x02",
     "c5401.bin:2442": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
     "c5401.bin:3927": "Payaso Campanella",
     "c5401.bin:3946": "Cámara de objetivo"

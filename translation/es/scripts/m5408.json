@@ -5,7 +5,7 @@
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
   "strings": {
     "m5408.bin:1484": "#1506F#6P¡Esto es...!\\x02",
-    "m5408.bin:2266": "#1306F#6PEl «Arca Carmesí», Glorioso...\\x02\\x03parece que su color se volvió\\x01negro como un cuervo.\\x02\\x03#261FUfufu, ¿se habrá comido\\x01algo quemado?\\x02",
+    "m5408.bin:2266": "#1306F#6PEl «Arca Carmesí», Glorioso...\\x02\\x03parece que su color se volvió\\x01negro como un cuervo.\\x02\\x03#261FJe, je, ¿se habrá comido\\x01algo quemado?\\x02",
     "m5408.bin:2419": "#1065F#6PEl «Arca Carmesí», Glorioso...\\x02\\x03#1063Fpero en una versión\\x01de color totalmente negro.\\x02",
     "m5408.bin:2525": "#1002F#6PV-vaya, es justo el «Arca Negra»...\\x02",
     "m5408.bin:2568": "#1505F#6PPor lo que se ve, la forma y el tamaño del casco\\x01son casi iguales al original.\\x02\\x03#1502FParece que tendremos que entrar\\x01y explorar el interior.\\x02",

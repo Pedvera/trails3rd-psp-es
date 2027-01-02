@@ -4,7 +4,7 @@
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved.",
   "strings": {
-    "r2201.bin:481": "\\x07\\x00#15A~ Capítulo final: Duelo en la bahía de Azelia ~\\x05\\x02",
+    "r2201.bin:481": "\\x07\\x00#15A- Capítulo final: Duelo en la bahía de Azelia -\\x05\\x02",
     "r2201.bin:594": "\\x07\\x00Ruta marítima de Meve, distrito de Ruan, costa de la bahía de Azelia...\\x02\\x01 \\x01El momento del duelo que había mencionado Noche llegó pronto.\\x02\\x01 \\x01¿Sería casualidad o necesidad?\\x02\\x01Un pequeño yate se acercó a Estelle,\\x01que caminaba por la playa junto al camino marítimo.\\x02",
     "r2201.bin:809": "\\x07\\x00Cuando el yate encalló en la playa,\\x01una figura apareció desde la cubierta...\\x02\\x01 \\x01Un caballero de esmoquin, de pie frente al mar.\\x02\\x01 \\x01Era sin duda el líder del «Cuerpo de Maestros Pescadores»...\\x02\\x01Fischer, llamado el «Barón de la Pesca»\\x01y portador del título del «Gran Maestro Pescador».\\x02",
     "r2201.bin:1147": "#3P¡¡¡!\\x02",
@@ -42,7 +42,7 @@
     "r2201.bin:4498": "#12P#1004F¡E-espera...!\\x01Y-yo no lo voy a hacer, ¿eh?\\x02",
     "r2201.bin:4617": "\\x07\\x00Después de eso, entre ambos hubo una negociación de aproximadamente una hora...\\x02\\x01 \\x01Alegando que el cargo de líder era demasiado pesado,\\x01acabaron conformándose con nombrarla miembro honoraria.\\x02\\x01 \\x01Y la historia de estos duelos se extendió\\x01en un instante entre los pescadores...\\x02\\x01Desde entonces, Estelle pasó a ser llamada entre ellos así.\\x02",
     "r2201.bin:4883": "\\x07\\x00El rey que dominó los duelos de pesca extrema...\\x02\\x01                con el nombre de «Rey de la Pesca Extrema».\\x02",
-    "r2201.bin:4992": "\\x07\\x00#20YEpisodio «La leyenda de la pesca: Estelle» ~ Fin ~\\x02",
+    "r2201.bin:4992": "\\x07\\x00#20YEpisodio «La leyenda de la pesca: Estelle» - Fin -\\x02",
     "r2201.bin:5144": "\\x07\\x025000 miras\\x07\\x00 obtenidas.\\x02",
     "r2201.bin:5113": "Se obtuvo: \\x1f,\\x01\\x07\\x00.\\x02",
     "r2201.bin:5247": "Fischer"
