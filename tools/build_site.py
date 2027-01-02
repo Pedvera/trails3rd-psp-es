@@ -69,6 +69,7 @@ TABLES_META = {
     "t_book12._dt": {"total": 34, "label": "Libro: Gambler Jack y El caballero de la muñeca (vol. 1-2)"},
     "t_book04._dt": {"total": 27, "label": "Libro: óptica cristalina, idioma gatuno y ecología"},
     "t_book10._dt": {"total": 36, "label": "Libro: Jack el Apostador (entregas 2-6)"},
+    "t_book11._dt": {"total": 41, "label": "Libro: Jack el Apostador (entregas 7-11)"},
 }
 def e(value) -> str:
     return html.escape(str(value), quote=True)
