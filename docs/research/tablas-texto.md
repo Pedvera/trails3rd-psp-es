@@ -65,3 +65,9 @@ Estado: `translation/es/tables/t_ittxt.json` con **992 cadenas** (lotes 1-18: ta
 
 Nota: los 34 marcadores de desarrollo/dummy (`■ボツ`, nombres con `▼` y descripciones `番号移動`) se normalizaron a texto legible en español (`Descartado`, nombres descriptivos, `Remisión de número`) sin los símbolos iniciales, para evitar caracteres no codificables por la fuente española; no son texto visible normal del juego.
 
+## `t_magic._dt` — artes y magias (`t_magic-v1`)
+
+Tamaño original: **37.409 bytes**. Cabecera de **405 punteros u16** little-endian (810 bytes) a registros de longitud variable. Cada registro tiene una cabecera binaria de **0x20 bytes**; en `+0x1c` y `+0x1e` lleva dos punteros u16 absolutos al nombre y la descripción, que comienzan en `+0x20` y terminan en NUL (`nombre\0descripción\0`). El resto de la cabecera se conserva crudo (datos de coste, elemento, potencia, etc.). Los registros están almacenados en orden físico distinto al índice de la tabla superior, pero cada uno es contiguo y no tiene relleno al final. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **505** con texto japonés (254 nombres + 251 descripciones; el resto son etiquetas de sistema/ranuras de reserva como `予約` o espacios).
+
+Estado: `translation/es/tables/t_magic.json` con **60 cadenas** (lote 1: r0-r52, etiquetas y artes de ataque básicas), `ai_draft_pending_human_review`, 0 problemas; quedan 445 entradas. Repack de prueba: 37.409 -> 38.067 bytes, dentro del rango u16 (`0xFFFF`).
+

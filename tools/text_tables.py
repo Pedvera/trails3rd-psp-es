@@ -3,7 +3,7 @@
 
 The table handlers keep all binary data untouched and only replace the
 NUL-terminated strings that are referenced by the file's pointer tables.
-Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt and t_ittxt2._dt (names + descriptions).
+Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt and t_magic._dt (names + descriptions).
 """
 from __future__ import annotations
 
@@ -425,6 +425,101 @@ def rebuild_t_ittxt(data: bytes, parsed: dict, translations: dict[str, str]) -> 
     require(len(result) <= 0xFFFF, "t_ittxt: rebuilt file exceeds 16-bit pointer range")
     return result
 
+
+def parse_t_magic(data: bytes, table: str = "t_magic._dt") -> dict:
+    """Arts/spell table: top-level u16 pointer table to fixed-header records.
+
+    Each record has a 0x20-byte binary header; at +0x1c and +0x1e there are
+    absolute u16 offsets to the NUL-terminated name and description strings,
+    which start at +0x20.  All record bytes before the strings are kept raw.
+    """
+    require(len(data) >= 4, "t_magic: file too short")
+    first_ptr = struct.unpack_from("<H", data, 0)[0]
+    require(first_ptr >= 2 and first_ptr % 2 == 0 and first_ptr <= len(data),
+            "t_magic: invalid first pointer")
+    count = first_ptr // 2
+    ptrs = [struct.unpack_from("<H", data, 2 * i)[0] for i in range(count)]
+    require(all(p >= first_ptr and p + 0x20 <= len(data) for p in ptrs), "t_magic: record pointer out of range")
+    require(len(set(ptrs)) == count, "t_magic: duplicate record pointers")
+
+    order = sorted(range(count), key=lambda i: ptrs[i])
+    records: list[dict] = []
+    entries: list[dict] = []
+    for k, idx in enumerate(order):
+        start = ptrs[idx]
+        end = ptrs[order[k + 1]] if k + 1 < count else len(data)
+        require(start + 0x20 <= end, f"t_magic: record {idx} too short")
+        header = data[start:start + 0x20]
+        name_off, desc_off = struct.unpack_from("<HH", header, 0x1c)
+        require(start + 0x20 <= name_off < end and start + 0x20 <= desc_off < end,
+                f"t_magic: record {idx} string pointer outside record")
+        name_end = data.find(b"\0", name_off, end)
+        desc_end = data.find(b"\0", desc_off, end)
+        require(name_end >= 0 and desc_end >= 0, f"t_magic: record {idx} unterminated string")
+        require(name_off == start + 0x20 and desc_off == name_end + 1 and desc_end + 1 == end,
+                f"t_magic: record {idx} unexpected layout")
+        name_raw = data[name_off:name_end]
+        desc_raw = data[desc_off:desc_end]
+        name_text = name_raw.decode("cp932", "replace")
+        desc_text = desc_raw.decode("cp932", "replace")
+        rec_meta = {
+            "index": idx,
+            "start": start,
+            "end": end,
+            "header": header,
+            "name_raw": name_raw,
+            "desc_raw": desc_raw,
+        }
+        if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", name_text):
+            key = f"{table}:r{idx}:name"
+            rec_meta["name_key"] = key
+            entries.append({"key": key, "offset": start, "kind": "name", "text": name_text})
+        if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", desc_text):
+            key = f"{table}:r{idx}:desc"
+            rec_meta["desc_key"] = key
+            entries.append({"key": key, "offset": start, "kind": "description", "text": desc_text})
+        records.append(rec_meta)
+
+    return {
+        "table": table,
+        "format": "t_magic-v1",
+        "entries": entries,
+        "layout": {
+            "header_end": first_ptr,
+            "header": data[:first_ptr],
+            "records": records,
+        },
+    }
+
+
+def rebuild_t_magic(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"t_magic: unknown translation keys: {unknown[:5]}")
+
+    header = bytearray(layout["header"])
+    body = bytearray()
+    for rec in layout["records"]:
+        start = layout["header_end"] + len(body)
+        require(start <= 0xFFFF, "t_magic: record offset overflow")
+        struct.pack_into("<H", header, 2 * rec["index"], start)
+        name_raw = rec["name_raw"]
+        desc_raw = rec["desc_raw"]
+        if "name_key" in rec and rec["name_key"] in translations:
+            name_raw = encode_es_text(translations[rec["name_key"]])
+        if "desc_key" in rec and rec["desc_key"] in translations:
+            desc_raw = encode_es_text(translations[rec["desc_key"]])
+        rec_header = bytearray(rec["header"])
+        name_off = start + 0x20
+        desc_off = name_off + len(name_raw) + 1
+        require(name_off <= 0xFFFF and desc_off <= 0xFFFF, "t_magic: string offset overflow")
+        struct.pack_into("<HH", rec_header, 0x1c, name_off, desc_off)
+        body += bytes(rec_header) + name_raw + b"\0" + desc_raw + b"\0"
+    result = bytes(header) + bytes(body)
+    require(len(result) <= 0xFFFF, "t_magic: rebuilt file exceeds 16-bit pointer range")
+    return result
+
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
@@ -432,6 +527,8 @@ def parse_table(table: str, data: bytes) -> dict:
         return parse_t_cook2(data, table)
     if table == "t_ittxt._dt":
         return parse_t_ittxt(data, table)
+    if table == "t_magic._dt":
+        return parse_t_magic(data, table)
     raise TableError(f"unsupported table: {table}")
 
 
@@ -443,6 +540,8 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
         return rebuild_t_cook2(data, parsed, translations)
     if table == "t_ittxt._dt":
         return rebuild_t_ittxt(data, parsed, translations)
+    if table == "t_magic._dt":
+        return rebuild_t_magic(data, parsed, translations)
     raise TableError(f"unsupported table: {table}")
 
 
