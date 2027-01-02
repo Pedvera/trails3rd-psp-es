@@ -27,6 +27,9 @@ PLACE = {
     "Ü": "U", "Ñ": "'", "¿": "_", "¡": "*",
 }
 FOLD = {
+    "á": "a", "é": "e", "í": "i", "ó": "o", "ú": "u", "ü": "u", "ñ": "n",
+    "Á": "A", "É": "E", "Í": "I", "Ó": "O", "Ú": "U", "Ü": "U", "Ñ": "N",
+    "¿": "?", "¡": "!",
     "«": '"', "»": '"', "“": '"', "”": '"', "’": "'", "—": "-",
     "–": "-", "─": "-", "―": "-", "‐": "-", "‑": "-", "‒": "-",
     "…": "...", "•": "*", "·": ".", "×": "x", "※": "(!)", "│": "-",
@@ -66,9 +69,7 @@ def encode_es_text(value: str) -> bytes:
         if ord(ch) < 128:
             out.append(ord(ch))
             continue
-        rep = PLACE.get(ch)
-        if rep is None:
-            rep = FOLD.get(ch)
+        rep = FOLD.get(ch)
         if rep is not None:
             out += rep.encode("ascii")
             continue
