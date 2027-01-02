@@ -79,6 +79,8 @@
     "m7107.bin:16679": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
     "m7107.bin:638": "Se obtuvo: \\x1f?\\x03\\x07\\x00.\\x02",
     "m7107.bin:699": "El cofre contiene \\x1f?\\x03\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f?\\x03\\x07\\x00.\\x02",
-    "m7107.bin:820": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "m7107.bin:820": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7107.bin:9853": "#1072F#11P...Si eso es todo lo que tienes que decir,\\x01¿por qué no desapareces de una vez?\\x02\\x03No estamos tan aburridos como para escuchar#2R oír#\\x01esas tonterías.\\x02",
+    "m7107.bin:9981": "\\x07\\x05#1591F#6PJe, je...\\x02\\x03Parece que el regalo#4R presente# de mi rey\\x01te ha gustado.\\x02\\x03Sin duda te resulta familiar, ¿verdad?\\x07\\x00\\x02"
   }
 }
