@@ -30,7 +30,7 @@ Reempaquetado (`tools/text_tables.py`):
 - Las traducciones se codifican con el mismo plegado ASCII/placeholders de la fuente española que los scripts (`tools/text_tables.py: encode_es_text`), dejando los caracteres de control como bytes reales.
 - `roundtrip` con traducciones vacías reconstruye el archivo **byte a byte idéntico** al original.
 
-Estado de traducción: `translation/es/tables/t_fish.json` con **48 cadenas** (prompt + 47 frases de la pesca), `ai_draft_pending_human_review`, validado con `tools/check_es_tables.py` (0 problemas). Las 26 descripciones de peces quedan para la siguiente tanda.
+Estado de traducción: `translation/es/tables/t_fish.json` con **74 cadenas** (prompt + 47 frases + 26 descripciones de peces), `ai_draft_pending_human_review`, validado con `tools/check_es_tables.py` (0 problemas). Quedan solo los 4 marcadores `\\u3000\\x02` no traducibles de ranuras vacías.
 
 Pendiente de verificación en PPSSPP: confirmar que las tablas usan la misma fuente `sfont_es.itp` y que el texto en español entra en los cuadros de diálogo; todavía no se insertó `t_fish._dt` en una ISO.
 

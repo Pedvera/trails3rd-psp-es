@@ -1,6 +1,6 @@
 {
   "file": "t_fish._dt",
-  "scope": "Fishing minigame prompt and character lines (48 translated; fish descriptions pending)",
+  "scope": "Fishing table: prompt, 47 fishing lines, and 26 fish descriptions",
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim. Keys are table name plus original string offset.",
   "strings": {
@@ -51,6 +51,32 @@
     "t_fish._dt:9357": "#4P¡PESCADO!!!\\x02",
     "t_fish._dt:9386": "#4PAh, si pudiera\\x01meterme bajo tierra...\\x02\\x03",
     "t_fish._dt:9431": "#4P¡Q-qué humillación...!\\x02",
-    "t_fish._dt:9462": "#4PQu-que vergüenza me da...\\x02"
+    "t_fish._dt:9462": "#4PQu-que vergüenza me da...\\x02",
+    "t_fish._dt:3942": "　Pez mediano y muy cauteloso que\\nvive entre rocas. Al crecer el agua\\ntraga piedras para estabilizarse;\\npor eso contiene gema ámbar.",
+    "t_fish._dt:4077": "　Pez común de río con una mancha\\nnegra ovalada en el costado. Vive\\nen aguas limpias y sirve de cebo\\npara peces grandes de agua dulce.",
+    "t_fish._dt:4216": "　Pez de escamas de siete colores;\\npariente del rock y del yamani que\\nbrilla por el sepith que acumula.\\nPescar uno grande da riqueza.",
+    "t_fish._dt:4359": "　Subespecie de rock que se vuelve\\nnaranja por comer gema carmesí.\\nEs raro en Liberl y los aficionados\\nlo venden a precio elevado.",
+    "t_fish._dt:4492": "　Pez enorme de brillo plateado,\\ndócil, amante de plantas acuáticas.\\nEs de los mayores de agua dulce;\\nalgunos superan los 2 arges.",
+    "t_fish._dt:4629": "　Pececillo común en todo Liberl,\\nfuerte ante cambios de agua y clima.\\nLos pescadores lo aprecian como\\ncebo vivo de agua dulce y salada.",
+    "t_fish._dt:4780": "　Subespecie de samona de cuerpo\\nacerado que vive en el lago Valeria\\ny sus aguas. Machos: gema negra;\\nhembras: gema plateada.",
+    "t_fish._dt:4931": "　Devorador de peces de lagos y\\nlagunas. Los pescadores lo odian\\nporque acaba con peces pequeños.\\nCarne de poco valor; traga objetos.",
+    "t_fish._dt:5078": "　Pez grande y feroz que prefiere\\naguas quietas. Puede respirar aire\\nun rato y arrastrarse por la orilla;\\nsu aspecto de serpiente lo nombra.",
+    "t_fish._dt:5229": "　Pez grande del fondo fangoso,\\nllamado «el travieso del lecho».\\nCaza peces de 1 arge. Se rumora que\\nguarda adornos; ¿será devorador?",
+    "t_fish._dt:5380": "　Pez que exige técnica en cebo,\\nsonda, señal y captura; atrapa a\\nmuchos pescadores. Traga medicinas\\na menudo: «pez farmacia» le dicen.",
+    "t_fish._dt:5531": "　Su aspecto asusta, pero en Oriente\\nes muy apreciado como tónico.\\nRaro pez migratorio que se cría del\\nlago Valeria a la costa del Rubine.",
+    "t_fish._dt:5674": "　Pez de agua dulce con bigotes.\\nTiene el estómago poco desarrollado\\ny come sin parar; por eso aspira\\nlodo y lo escupe todo el día.",
+    "t_fish._dt:5825": "　Pez migratorio típico. Nace y vive\\nen el lago Valeria; madura en mar\\nabierto y remonta en grupo el río\\nRubine hasta su origen para desovar.",
+    "t_fish._dt:5974": "　Cangrejo gigante que, extendido,\\nsupera los 2 arges. Vive en agua\\ndulce, salobre y salada, pero evita\\nla luz; raras veces se lo ve.",
+    "t_fish._dt:6123": "　Pececillo de la bahía de Azelia,\\ncon rayas que lo ocultan en algas.\\nEs apreciado como adorno; su brillo\\nviene de la gema dorada que come.",
+    "t_fish._dt:6266": "　Molusco muy inteligente que vive\\nen parte de la bahía de Azelia. Su\\nvalor en el mercado es casi nulo,\\npero coleccionistas pagan bien.",
+    "t_fish._dt:6417": "　Pez enorme de más de 150 rijes,\\ncon aspecto de bestia. Al picar\\nse agita violentamente y tiñe sus\\nescamas azules de dorado furioso.",
+    "t_fish._dt:6564": "　Pez de agua salada y salobre.\\nEs migratorio: al de menos de 30\\nrijes lo llaman seiv; al de más de\\n60, shivic. Buen cebo de pesca.",
+    "t_fish._dt:6709": "　«El noble azul»: el sueño de todo\\npescador. Su cuerpo color mar es más\\nbello que una joya, y su estela\\nsimboliza un alma libre.",
+    "t_fish._dt:6860": "　Pez que vive en rincones de terreno\\ncomplejo, como bases de rocas. No se\\nvende, pero es divertido pescarlo y\\nsirve de cebo para peces grandes.",
+    "t_fish._dt:7003": "　Pez querido en la pesca de orilla,\\nde color verde oliva intenso. En su\\ncuerpo suele hallarse sepith de gema\\nesmeralda; algunos dicen Greenna.",
+    "t_fish._dt:7146": "　Crustáceo de rocas de la orilla.\\nComo cebo atrae buenos ejemplares,\\nno lo vendas barato: caparazón de\\nmacho y huevos de hembra se venden.",
+    "t_fish._dt:7291": "　Pez de escamas negras y brillantes.\\nDe su cuerpo curtido por las olas se\\nobtiene gema negra a menudo. Es\\nhermafrodita y cambia al madurar.",
+    "t_fish._dt:7440": "　Pez gigante del fondo de la bahía\\nde Azelia. Vive a más de 500 arges\\nde profundidad, aunque a veces sube\\nhasta aguas poco profundas.",
+    "t_fish._dt:7567": "　El amo del lago Valeria, dueño de\\nsus vastas aguas. Se cree que es una\\nvariante del torado, pero su origen\\nes incierto. Caza parientes y crece.\\n"
   }
 }
