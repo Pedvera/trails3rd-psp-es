@@ -107,3 +107,9 @@ Tamaño original: **8.971 bytes**. Cabecera con tabla superior de **225 punteros
 
 Estado: `translation/es/tables/t_town.json` con **414 cadenas** (lotes 1-7: tabla completa), `ai_draft_pending_human_review`, 0 problemas; 0 etiquetas JP restantes. Repack de prueba: 8.971 -> 12.865 bytes.
 
+## `t_title._dt` — títulos y capítulos (`t_title-v1`)
+
+Tamaño original: **884 bytes**. Cabecera de **8 bytes** con cuatro offsets u16 a cuatro secciones. Cada sección contiene una tabla de punteros u16 seguida de cadenas CP932 contiguas terminadas en NUL (punteros absolutos): sección 1 con 11 capítulos/etiquetas, sección 2 con 9 tarjetas de título con relleno de espacios, sección 3 con 35 títulos de puertas/escenas y sección 4 con 9 etiquetas de capa/prólogo. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **53** cadenas japonesas (más ranuras `---`/`Episode` sin tocar). El repack recalcula los cuatro offsets de cabecera y todas las tablas de punteros.
+
+Estado: `translation/es/tables/t_title.json` con **53 cadenas** (tabla completa), `ai_draft_pending_human_review`, 0 problemas. Repack de prueba: 884 -> 1.406 bytes; 0 textos japoneses restantes.
+

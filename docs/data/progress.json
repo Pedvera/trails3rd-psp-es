@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T04:05:16-03:00",
-  "updated_display": "02/01/2027 04:05 (-03:00)",
+  "updated_at": "2027-01-02T04:08:58-03:00",
+  "updated_display": "02/01/2027 04:08 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,11 +83,11 @@
     }
   ],
   "tables": {
-    "translated_strings": 3331,
-    "started_tables": 11,
-    "completed_tables": 11,
+    "translated_strings": 3384,
+    "started_tables": 12,
+    "completed_tables": 12,
     "total_tables": 59,
-    "pending_tables": 48,
+    "pending_tables": 47,
     "tables": [
       {
         "file": "t_chain._dt",
@@ -150,6 +150,13 @@
         "label": "Misiones y puertas",
         "strings": 547,
         "total": 547,
+        "pct": 100.0
+      },
+      {
+        "file": "t_title._dt",
+        "label": "Títulos y capítulos",
+        "strings": 53,
+        "total": 53,
         "pct": 100.0
       },
       {

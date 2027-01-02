@@ -3,7 +3,7 @@
 
 The table handlers keep all binary data untouched and only replace the
 NUL-terminated strings that are referenced by the file's pointer tables.
-Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt, t_quest._dt, t_memo._dt, t_chain._dt and t_town._dt.
+Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt, t_quest._dt, t_memo._dt, t_chain._dt, t_town._dt and t_title._dt.
 """
 from __future__ import annotations
 
@@ -1165,6 +1165,84 @@ def rebuild_t_town(data: bytes, parsed: dict, translations: dict[str, str]) -> b
     require(len(result) <= 0xFFFF, "t_town: rebuilt file exceeds 16-bit pointer range")
     return result
 
+
+def parse_t_title(data: bytes, table: str = "t_title._dt") -> dict:
+    """Chapter/title strings in four pointer-table sections.
+
+    Header: four u16 offsets to sections 1..4.  Each section is a u16 pointer
+    table followed by contiguous NUL-terminated CP932 strings; pointers are
+    absolute file offsets.
+    """
+    require(len(data) >= 8, "t_title: file too short")
+    starts = [struct.unpack_from("<H", data, 2 * i)[0] for i in range(4)]
+    require(starts[0] == 8 and all(starts[i] < starts[i + 1] for i in range(3)), "t_title: invalid section offsets")
+    sections: list[dict] = []
+    entries: list[dict] = []
+    for si, start in enumerate(starts):
+        end = starts[si + 1] if si + 1 < 4 else len(data)
+        require(start + 2 <= end, f"t_title: section {si + 1} too short")
+        first_ptr = struct.unpack_from("<H", data, start)[0]
+        require(first_ptr >= start + 2 and (first_ptr - start) % 2 == 0 and first_ptr <= end,
+                f"t_title: section {si + 1} bad pointer table")
+        count = (first_ptr - start) // 2
+        ptrs = [struct.unpack_from("<H", data, start + 2 * i)[0] for i in range(count)]
+        require(all(first_ptr <= p < end for p in ptrs), f"t_title: section {si + 1} pointer out of range")
+        atoms: list[dict] = []
+        pos = first_ptr
+        target_seen: list[int] = []
+        for p in sorted(set(ptrs)):
+            require(p == pos, f"t_title: section {si + 1} gap/overlap at {p:#x}")
+            nul = data.find(b"\0", p, end)
+            require(nul >= 0, f"t_title: section {si + 1} unterminated string")
+            raw = data[p:nul]
+            text = raw.decode("cp932", "replace")
+            atom = {"start": p, "raw": raw, "text": text}
+            if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", text):
+                key = f"{table}:{p}"
+                atom["key"] = key
+                entries.append({"key": key, "offset": p, "kind": "title", "text": text})
+            atoms.append(atom)
+            pos = nul + 1
+        require(pos == end, f"t_title: section {si + 1} trailing bytes")
+        sections.append({"index": si, "start": start, "end": end, "ptrs": ptrs, "atoms": atoms})
+
+    return {
+        "table": table,
+        "format": "t_title-v1",
+        "entries": entries,
+        "layout": {"header": data[:8], "sections": sections},
+    }
+
+
+def rebuild_t_title(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"t_title: unknown translation keys: {unknown[:5]}")
+
+    header = bytearray(layout["header"])
+    body = bytearray()
+    for sec in layout["sections"]:
+        new_start = len(header) + len(body)
+        require(new_start <= 0xFFFF, "t_title: section offset overflow")
+        struct.pack_into("<H", header, 2 * sec["index"], new_start)
+        table_len = 2 * len(sec["ptrs"])
+        table = bytearray(table_len)
+        atom_blob = bytearray()
+        mapping: dict[int, int] = {}
+        for atom in sec["atoms"]:
+            mapping[atom["start"]] = new_start + table_len + len(atom_blob)
+            raw = atom["raw"]
+            if "key" in atom and atom["key"] in translations:
+                raw = encode_es_text(translations[atom["key"]])
+            atom_blob += raw + b"\0"
+        for i, p in enumerate(sec["ptrs"]):
+            struct.pack_into("<H", table, 2 * i, mapping[p])
+        body += table + atom_blob
+    result = bytes(header) + bytes(body)
+    require(len(result) <= 0xFFFF, "t_title: rebuilt file exceeds 16-bit pointer range")
+    return result
+
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
@@ -1188,6 +1266,8 @@ def parse_table(table: str, data: bytes) -> dict:
         return parse_t_chain(data, table)
     if table == "t_town._dt":
         return parse_t_town(data, table)
+    if table == "t_title._dt":
+        return parse_t_title(data, table)
     raise TableError(f"unsupported table: {table}")
 
 
@@ -1215,6 +1295,8 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
         return rebuild_t_chain(data, parsed, translations)
     if table == "t_town._dt":
         return rebuild_t_town(data, parsed, translations)
+    if table == "t_title._dt":
+        return rebuild_t_title(data, parsed, translations)
     raise TableError(f"unsupported table: {table}")
 
 
