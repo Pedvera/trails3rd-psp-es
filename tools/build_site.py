@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 SCRIPTS_DIR = ROOT / "translation" / "es" / "scripts"
 TABLES_DIR = ROOT / "translation" / "es" / "tables"
+BATTLE_DIR = ROOT / "translation" / "es" / "battle"
 BLOG_DIR = DOCS / "blog"
 DATA_DIR = DOCS / "data"
 
@@ -190,6 +191,28 @@ def load_tables():
         "tables": rows,
     }
 
+
+
+def load_battle():
+    files = []
+    total = 0
+    unique_values = set()
+    for path in sorted(BATTLE_DIR.glob("*.json"), key=lambda p: (0 if p.stem == "battle-text" else 1, p.name)):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        strings = data.get("strings") or {}
+        count = len(strings)
+        total += count
+        unique_values.update(strings.values())
+        files.append({
+            "file": data.get("file") or path.stem,
+            "strings": count,
+            "status": data.get("status", "ai_draft_pending_human_review"),
+        })
+    return {
+        "translated_strings": total,
+        "unique_strings": len(unique_values),
+        "files": files,
+    }
 
 # ---------------------------------------------------------------------------
 # Blog (Markdown muy sencillo con front matter)
@@ -373,6 +396,7 @@ def post_card(p: dict) -> str:
 
 def render_index(progress: dict, posts: list[dict]) -> str:
     p = progress
+    battle = p["battle"]
     latest = "\n".join(post_card(post) for post in posts[:3])
     bars = []
     for idx, item in enumerate(p["by_prefix"]):
@@ -488,7 +512,7 @@ def render_index(progress: dict, posts: list[dict]) -> str:
   <div class="wrap">
     <div class="section-head">
       <h2>Tablas de texto</h2>
-      <p>Además de los guiones, el juego guarda nombres y descripciones de objetos, artes, recetas y tiendas en 59 tablas binarias. Este es el avance de la fase 3, separado del contador de los {fmt_int(CORPUS_TOTAL_SPANS)} spans del guion.</p>
+      <p>Además de los guiones, el juego guarda nombres y descripciones de objetos, artes, recetas y tiendas en tablas binarias. Las 34 tablas con texto visible ya están completas; las 25 restantes son binarias o no tienen texto visible. Este avance va separado del contador de los {fmt_int(CORPUS_TOTAL_SPANS)} spans del guion.</p>
     </div>
     <div class="stats-grid">
       <div class="stat">
@@ -497,11 +521,11 @@ def render_index(progress: dict, posts: list[dict]) -> str:
       </div>
       <div class="stat">
         <div class="stat-num">{tables["started_tables"]} <span class="stat-unit">/ {tables["total_tables"]}</span></div>
-        <p class="stat-label">tablas iniciadas: {tables["completed_tables"]} completas y {tables["pending_tables"]} aún sin empezar.</p>
+        <p class="stat-label">tablas con texto visible completas: {tables["completed_tables"]} de {tables["total_tables"]}; las {tables["pending_tables"]} restantes son binarias o sin texto visible.</p>
       </div>
       <div class="stat">
         <div class="stat-num">{tables["completed_tables"]}</div>
-        <p class="stat-label">tablas completas: pesca y cocina; armas y equipo siguen en curso.</p>
+        <p class="stat-label">tablas completas: objetos, artes, equipo, libros, misión, pesca, cocina, quiz y tiendas, entre otras.</p>
       </div>
     </div>
     <div class="prefix-table" role="table" aria-label="Avance por tabla de texto">
@@ -514,8 +538,35 @@ def render_index(progress: dict, posts: list[dict]) -> str:
 {table_rows_html}
     </div>
     <div class="notes-two">
-      <div><h3>Tablas en curso</h3><p>Las cadenas salen de <code>translation/es/tables/*.json</code>; los totales por tabla se anotan al descifrar cada formato binario. Quedan {tables["pending_tables"]} tablas de <code>data_3rd/text/</code> por abordar.</p></div>
+      <div><h3>Tablas completas</h3><p>Las cadenas salen de <code>translation/es/tables/*.json</code>. Las 25 tablas restantes de <code>data_3rd/text/</code> se revisaron y son binarias o no contienen texto visible.</p></div>
       <div><h3>Separado del guion</h3><p>El porcentaje del guion ({p["pct_spans"]:.1f}%) mide solo los spans de los scripts. Las tablas se muestran aparte para no mezclar dos corpus con formatos y tamaños distintos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-od-id="battle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Textos de batalla</h2>
+      <p>Los nombres de enemigos, técnicas, descripciones y frases de combate viven en archivos binarios aparte de los guiones. Ya están traducidos e integrados en la ISO local de revisión, junto con la copia del bestiario.</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-num">{fmt_int(battle["files"][0]["strings"]) if battle["files"] else 0}</div>
+        <p class="stat-label">cadenas de texto de batalla y bestiario traducidas (borrador pendiente de revisión humana).</p>
+      </div>
+      <div class="stat">
+        <div class="stat-num">{fmt_int(battle["files"][1]["strings"]) if len(battle["files"]) > 1 else 0}</div>
+        <p class="stat-label">frases de combate traducidas, ajustadas al búfer de 64 bytes del juego.</p>
+      </div>
+      <div class="stat">
+        <div class="stat-num">{fmt_int(battle["unique_strings"])}</div>
+        <p class="stat-label">textos únicos reutilizados entre enemigos, ataques y frases.</p>
+      </div>
+    </div>
+    <div class="notes-two">
+      <div><h3>Por código</h3><p>Se parchean los archivos <code>dt*._dt</code>, la copia de runtime <code>dtpack.da2</code>, el paquete embebido en <code>start.dat</code> y el bestiario <code>monsnote.dt2</code>; todo se valida contra las recetas originales.</p></div>
+      <div><h3>Todavía pendiente</h3><p>Quedan la UI nativa dentro del ejecutable, los minijuegos y textos sueltos, y al final las texturas con texto y las cinemáticas.</p></div>
     </div>
   </div>
 </section>
@@ -669,6 +720,7 @@ def main() -> int:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     scripts, progress = load_translations()
     progress["tables"] = load_tables()
+    progress["battle"] = load_battle()
     posts = load_blog_posts()
 
     (DATA_DIR / "progress.json").write_text(json.dumps(progress, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -685,6 +737,8 @@ def main() -> int:
     print(f"  scripts: {progress['translated_scripts']} | cadenas: {progress['translated_strings']} | avance: {progress['pct_spans']}%")
     tables = progress["tables"]
     print(f"  tablas: {tables['translated_strings']} cadenas | {tables['started_tables']}/{tables['total_tables']} iniciadas | {tables['completed_tables']} completas")
+    battle = progress["battle"]
+    print(f"  batalla: {battle['translated_strings']} cadenas ({battle['unique_strings']} únicas) en {len(battle['files'])} archivos")
     print(f"  entradas de bitácora: {len(posts)}")
     print(f"  scripts.json: {(DATA_DIR / 'scripts.json').stat().st_size:,} bytes")
     return 0

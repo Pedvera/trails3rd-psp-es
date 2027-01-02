@@ -721,3 +721,11 @@ Actualizado: 2026-12-30
 3. Llegar a `e1210.bin` dentro de PPSSPP (o con avance rápido) para verificar esa escena en pantalla.
 4. Publicar el proyecto y buscar colaboradores (ver `docs/OUTREACH.md`).
 5. Definir el flujo de traducción JP→ES (glosario, guía de estilo, lotes) y avanzar prólogo + menús.
+
+## Textos de batalla y bestiario (2027-01-02)
+
+- **Traducción**: `translation/es/battle/battle-text.json` (1.840 cadenas; 268 archivos `dt*._dt`, 1.014 textos únicos) y `translation/es/battle/battle-quotes.json` (218 frases de combate, 165 únicas). Incluye nombres de enemigos, técnicas, descripciones de técnicas, frases de combate y descripciones del bestiario; borrador asistido por IA pendiente de revisión humana.
+- **Formato y límites**: las frases de combate caben en el búfer de 64 bytes del juego; las descripciones de monstruos se reajustan a 5 líneas × 22 caracteres; los nombres de técnicas y las líneas de descripción se validaron con el ancho real de `pspfont.dat` (`tools/check_es_battle.py`: 0 problemas).
+- **Inserción**: `tools/battle_es.py` parchea los 268 archivos de texto + 67 de frases, reconstruye `battle2/dtpack.da2`, la copia embebida en `start.dat` (entrada 141) y el bestiario `monsnote/monsnote.dt2` (295 registros; 13 variantes aprobadas de la receta). `tools/extract_jp_battle.py` extrae el corpus japonés solo a `work/` (no se commitea).
+- **ISO de revisión local**: `work/trails3rd_es_review_v9.iso` (1.689.038.848 bytes), verificada: 337 archivos de batalla, 525 registros de `dtpack`, 295 del bestiario, 348 archivos de scripts y 34 tablas.
+- **Pendiente siguiente**: UI nativa restante en `BOOT.BIN`/`EBOOT.BIN` (381 de 489 ranuras), minijuegos y textos sueltos (`psele.txt`, `minigame/*.txt`, `m10.dat`/`m11.dat`, metadatos XMB), y al final texturas con texto + cinemáticas.

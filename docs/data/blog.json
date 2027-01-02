@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2027-01-02-batalla",
+    "title": "Guion y tablas completos; llegan los textos de batalla",
+    "date": "2027-01-02",
+    "date_display": "2 de enero de 2027",
+    "tag": "Hito",
+    "image": "",
+    "image_alt": "",
+    "excerpt": "Los 352 scripts y las 34 tablas con texto visible quedaron completos. Ahora se suman 1.840 cadenas de batalla, 218 frases de combate y las descripciones del bestiario, ya integradas en la ISO local de revisión.",
+    "html": "<p>La traducción cerró una jornada intensa con el <strong>guion completo</strong> —352 scripts y 23.420 cadenas en borrador— y las <strong>34 tablas con texto visible</strong> terminadas, desde objetos y artes hasta libros, misión, pesca, cocina, quiz y tiendas. Las 25 tablas restantes de <code>data_3rd/text/</code> se revisaron y resultaron binarias o sin texto visible.</p>\n<p>El frente que faltaba dentro de los datos de texto ya está traducido: <strong>1.840 cadenas de batalla</strong> (nombres de enemigos, técnicas y descripciones, 1.014 textos únicos), <strong>218 frases de combate</strong> (165 únicas) y las descripciones del bestiario. Las frases respetan el búfer de 64 bytes del juego y las descripciones del bestiario se reajustaron al panel de cinco líneas; las técnicas y sugerencias de texto se validaron contra el ancho real de la fuente.</p>\n<p>Los textos se integraron por código en los archivos <code>dt*._dt</code>, la copia de runtime <code>dtpack.da2</code>, el paquete embebido en <code>start.dat</code> y el bestiario <code>monsnote.dt2</code>. Todo quedó verificado en la ISO local de revisión y documentado con herramientas propias de extracción y validación.</p>\n<p>Sigue todo marcado como <strong>borrador pendiente de revisión humana</strong>. Para los próximos pasos quedan, en este orden: la UI nativa que aún vive dentro del ejecutable (<code>BOOT.BIN</code>), los textos de minijuegos y archivos sueltos, y al final las texturas con texto y las cinemáticas. El tablero del sitio ya muestra el avance de batalla por separado.</p>"
+  },
+  {
     "slug": "2027-01-02-avance",
     "title": "21.663 cadenas: todos los guiones traducidos",
     "date": "2027-01-02",
