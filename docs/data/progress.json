@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T06:58:07-03:00",
-  "updated_display": "02/01/2027 06:58 (-03:00)",
+  "updated_at": "2027-01-02T06:59:50-03:00",
+  "updated_display": "02/01/2027 06:59 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,11 +83,11 @@
     }
   ],
   "tables": {
-    "translated_strings": 4490,
-    "started_tables": 30,
+    "translated_strings": 4496,
+    "started_tables": 31,
     "completed_tables": 30,
     "total_tables": 59,
-    "pending_tables": 29,
+    "pending_tables": 28,
     "tables": [
       {
         "file": "psele.txt",
@@ -298,6 +298,13 @@
         "strings": 65,
         "total": 65,
         "pct": 100.0
+      },
+      {
+        "file": "t_book03._dt",
+        "label": "Libro: Crónica de los Cien Días, economía de Ruan y Liberl News (especial)",
+        "strings": 6,
+        "total": 27,
+        "pct": 22.2
       }
     ]
   }
