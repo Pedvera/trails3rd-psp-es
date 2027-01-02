@@ -105,5 +105,5 @@ Estado: `translation/es/tables/t_chain.json` con **59 cadenas** (tabla completa)
 
 Tamaño original: **8.971 bytes**. Cabecera con tabla superior de **225 punteros u16** (el primero apunta a la subtabla); a continuación una **subtabla de 226 punteros u16** (`0x1C2..0x386`) y dos bloques de cadenas CP932 terminadas en NUL: el bloque 1 (224 destinos de la tabla superior) desde `0x386` y el bloque 2 (226 destinos de la subtabla) desde `0x12F1`. Cada cadena va seguida de NUL y de **bytes crudos de separación/relleno** hasta el siguiente destino; el handler los conserva verbatim y recalcula ambas tablas de punteros. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **414** etiquetas con texto japonés (223 del bloque 1 + 191 del bloque 2).
 
-Estado: `translation/es/tables/t_town.json` con **360 cadenas** (lotes 1-6: lugares, palacios, naves, Liber Ark, torres y puntos de pesca), `ai_draft_pending_human_review`, 0 problemas; quedan 54 entradas. Repack de prueba: 8.971 -> 12.178 bytes.
+Estado: `translation/es/tables/t_town.json` con **414 cadenas** (lotes 1-7: tabla completa), `ai_draft_pending_human_review`, 0 problemas; 0 etiquetas JP restantes. Repack de prueba: 8.971 -> 12.865 bytes.
 
