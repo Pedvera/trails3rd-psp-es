@@ -6,6 +6,8 @@
   "strings": {
     "m7414.bin:939": "\\x07\\x05El cofre está vacío.\\x02",
     "m7414.bin:1072": "\\x07\\x05El cofre está vacío.\\x02",
-    "m7414.bin:1379": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "m7414.bin:1379": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7414.bin:1197": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "m7414.bin:1258": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02"
   }
 }

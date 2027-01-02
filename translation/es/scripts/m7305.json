@@ -5,6 +5,10 @@
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes and placeholders preserved verbatim.",
   "strings": {
     "m7305.bin:913": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "m7305.bin:1227": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "m7305.bin:1227": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7305.bin:731": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "m7305.bin:792": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "m7305.bin:1045": "Se obtuvo: \\x1f\\x01\\x07\\x00.\\x02",
+    "m7305.bin:1106": "El cofre contiene \\x1f\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x01\\x07\\x00.\\x02"
   }
 }
