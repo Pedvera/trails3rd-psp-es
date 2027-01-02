@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T07:24:39-03:00",
-  "updated_display": "02/01/2027 07:24 (-03:00)",
+  "updated_at": "2027-01-02T07:26:48-03:00",
+  "updated_display": "02/01/2027 07:26 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,7 +83,7 @@
     }
   ],
   "tables": {
-    "translated_strings": 4562,
+    "translated_strings": 4568,
     "started_tables": 33,
     "completed_tables": 32,
     "total_tables": 59,
@@ -316,9 +316,9 @@
       {
         "file": "t_book01._dt",
         "label": "Libro: Liberl News (especial y n.º 1-4)",
-        "strings": 14,
+        "strings": 20,
         "total": 33,
-        "pct": 42.4
+        "pct": 60.6
       }
     ]
   }
