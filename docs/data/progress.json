@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T06:11:57-03:00",
-  "updated_display": "02/01/2027 06:11 (-03:00)",
+  "updated_at": "2027-01-02T06:14:45-03:00",
+  "updated_display": "02/01/2027 06:14 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,7 +83,7 @@
     }
   ],
   "tables": {
-    "translated_strings": 4380,
+    "translated_strings": 4387,
     "started_tables": 27,
     "completed_tables": 26,
     "total_tables": 59,
@@ -274,9 +274,9 @@
       {
         "file": "t_book06._dt",
         "label": "Libro: Carnelia (entregas 5-9)",
-        "strings": 21,
+        "strings": 28,
         "total": 35,
-        "pct": 60.0
+        "pct": 80.0
       }
     ]
   }
