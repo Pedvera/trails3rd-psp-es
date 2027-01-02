@@ -5,6 +5,11 @@
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes and placeholders preserved verbatim.",
   "strings": {
     "u4255.bin:504": "\\x07\\x05El cofre está vacío.\\x02",
-    "u4255.bin:811": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "u4255.bin:811": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4255.bin:359": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4255.bin:408": "Contenía un trozo de papel con la receta de \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4255.bin:460": "Se aprendió la receta de \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4255.bin:629": "Se obtuvo: \\x1fｼ\\x01\\x07\\x00.\\x02",
+    "u4255.bin:690": "El cofre contiene \\x1fｼ\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fｼ\\x01\\x07\\x00.\\x02"
   }
 }

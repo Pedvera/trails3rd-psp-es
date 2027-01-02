@@ -4,6 +4,8 @@
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes and placeholders preserved verbatim.",
   "strings": {
-    "u4270.bin:489": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "u4270.bin:489": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4270.bin:307": "Se obtuvo: \\x1fﾒ\\x02\\x07\\x00.\\x02",
+    "u4270.bin:368": "El cofre contiene \\x1fﾒ\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fﾒ\\x02\\x07\\x00.\\x02"
   }
 }

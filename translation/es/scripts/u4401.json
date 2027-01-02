@@ -10,6 +10,20 @@
     "u4401.bin:2078": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "u4401.bin:2392": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "u4401.bin:2706": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "u4401.bin:3020": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "u4401.bin:3020": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "u4401.bin:954": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4401.bin:1015": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4401.bin:1268": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4401.bin:1329": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4401.bin:1582": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4401.bin:1643": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4401.bin:1896": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4401.bin:1957": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4401.bin:2210": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4401.bin:2271": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4401.bin:2524": "Se obtuvo: \\x1fﾐ\\x02\\x07\\x00.\\x02",
+    "u4401.bin:2585": "El cofre contiene \\x1fﾐ\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fﾐ\\x02\\x07\\x00.\\x02",
+    "u4401.bin:2838": "Se obtuvo: \\x1f\\x01\\x07\\x00.\\x02",
+    "u4401.bin:2899": "El cofre contiene \\x1f\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x01\\x07\\x00.\\x02"
   }
 }
