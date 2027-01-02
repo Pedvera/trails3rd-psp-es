@@ -61,5 +61,5 @@ Estado: `translation/es/tables/t_ittxt2.json` con **387 cadenas** (lotes 1-7), 0
 
 Tamaño original: **47.046 bytes**. Cabecera de **783 punteros u16** little-endian (1.566 bytes) a registros de longitud variable. Cada registro se almacena como `prefijo/ID de 4 bytes crudos + u16 offset_nombre + u16 offset_descripción + nombre\0 + descripción\0`; todos los offsets son absolutos u16 desde el inicio del archivo. Los registros están almacenados en orden físico distinto al índice de la tabla superior (por eso la lista de punteros no es monótona), pero cada uno es contiguo y termina en NUL. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **992** (523 nombres + 469 descripciones con texto japonés; el resto son registros dummy/sin japonés como `--`).
 
-Estado: `translation/es/tables/t_ittxt.json` con **56 cadenas** (lote 1: calzado r1-r95), `ai_draft_pending_human_review`, 0 problemas; quedan 936 entradas. Repack de prueba: 47.046 -> 47.692 bytes, todavía dentro del rango de punteros u16 (`0xFFFF`).
+Estado: `translation/es/tables/t_ittxt.json` con **112 cadenas** (lotes 1-2: calzado r1-r95 y libros/periódicos r111-r138), `ai_draft_pending_human_review`, 0 problemas; quedan 880 entradas. Repack de prueba: 47.046 -> 49.117 bytes, todavía dentro del rango de punteros u16 (`0xFFFF`).
 
