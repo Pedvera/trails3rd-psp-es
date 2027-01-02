@@ -1,0 +1,44 @@
+# Tablas de texto (`data_3rd/text/*._dt`)
+
+Inventario local: `work/text_tables_inventory.json` (generado con `tools/text_tables.py extract` y análisis CP932).
+
+## Inventario inicial (59 archivos)
+
+- **41** tienen cadenas japonesas legibles directamente en CP932/Shift-JIS (libros `t_book*`, misiones `t_quest`, magia `t_magic`, textos de objetos `t_ittxt*`, pesca `t_fish`, cocina `t_cook2`, quiz `t_quiz*`, ciudad `t_town`, etc.).
+- **18** no muestran texto japonés legible directo (`t_bgmtbl`, `t_book00`, `t_btrev`, `t_btset2`, `t_chrpos`, `t_crfget`, `t_dropit`, `t_face`, `t_kage`, `t_magqrt`, `t_mg0500`, `t_mmt`, `t_msas`, `t_orb`, `t_quartz`, `t_se`, `t_sltget`, `t_world`). Pueden ser tablas numéricas, tablas con texto referenciado desde otro archivo o formatos pendientes de descifrar.
+
+## `t_fish._dt` — formato descifrado (`t_fish-v1`)
+
+Tamaño original: **9.499 bytes**. Todas las cadenas son CP932 terminadas en NUL y los punteros son **u16 little-endian absolutos** desde el inicio del archivo.
+
+Layout:
+
+1. `0x0000..0x0F66`: **26 registros de pez** de `0x3C` bytes. Cada registro tiene un puntero u16 a su descripción en el offset `+0x0C`.
+2. `0x0F66..0x1E28`: **26 descripciones de pez**, cada una terminada en un único NUL.
+3. `0x1E28..0x1EC8`: bloque binario de punteros:
+   - `+0x00` (`0x1E28`): u16 al texto de selección de caña (`0x1EC8`).
+   - `+0x02` (`0x1E2A`): **79 punteros u16** a las 51 cadenas de frases/prompt de pesca (con repeticiones).
+4. `0x1EC8..0x1EF2`: **1 prompt** (texto de selección de caña) seguido de NUL y dos bytes de relleno cero.
+5. `0x1EF2..0x251B` (EOF): **51 frases** de la pesca (incluye 4 cadenas marcador `\u3000\x02` para ranuras sin usar). Cada cadena lleva NUL + dos bytes de relleno cero (`\0\0\0` en total), incluida la última.
+
+Total de entradas extraídas: **78** (26 descripciones + 1 prompt + 47 frases traducibles + 4 marcadores).
+
+Reempaquetado (`tools/text_tables.py`):
+
+- Reemplaza solo las cadenas indicadas en el JSON de traducción; conserva el bloque de registros y los bytes binarios.
+- Recalcula todos los punteros u16 (descripciones, prompt y 79 entradas de la tabla de frases) y comprueba que no superen `0xFFFF`.
+- Las traducciones se codifican con el mismo plegado ASCII/placeholders de la fuente española que los scripts (`tools/text_tables.py: encode_es_text`), dejando los caracteres de control como bytes reales.
+- `roundtrip` con traducciones vacías reconstruye el archivo **byte a byte idéntico** al original.
+
+Estado de traducción: `translation/es/tables/t_fish.json` con **48 cadenas** (prompt + 47 frases de la pesca), `ai_draft_pending_human_review`, validado con `tools/check_es_tables.py` (0 problemas). Las 26 descripciones de peces quedan para la siguiente tanda.
+
+Pendiente de verificación en PPSSPP: confirmar que las tablas usan la misma fuente `sfont_es.itp` y que el texto en español entra en los cuadros de diálogo; todavía no se insertó `t_fish._dt` en una ISO.
+
+## Comandos
+
+```powershell
+python tools/text_tables.py roundtrip --iso "<ISO>" --table t_fish._dt
+python tools/text_tables.py extract  --iso "<ISO>" --table t_fish._dt --out work/t_fish_entries.json
+python tools/text_tables.py repack   --iso "<ISO>" --table t_fish._dt --json translation/es/tables/t_fish.json --out work/t_fish_es._dt
+python tools/check_es_tables.py --iso "<ISO>" translation/es/tables/t_fish.json
+```
