@@ -120,6 +120,8 @@
     "e1210.bin:10382": "\\x07\\x00Si más adelante no quieres\\x01pasar una vergüenza innecesaria...\\x02\\x03No te lo diré dos veces:\\x01consúltalo con Ries.\\x02",
     "e1210.bin:10743": "\\x07\\x05¿Guardar los datos de partida completa?\\x18\\x02",
     "e1210.bin:10784": "[Sí]\\x01[No]\\x01",
-    "e1210.bin:8293": "Voz de Kevin"
+    "e1210.bin:8293": "Voz de Kevin",
+    "e1210.bin:8305": "\\x07\\x05Eh, bueno...\\x02\\x03¿El alias#2R alias# del 《Caballero Guardián#2R Guardián#》\\x01se puede cambiar más adelante?\\x02",
+    "e1210.bin:5134": "#5P#100P¿Eh, está bien eso?\\x02\\x03Parece que estamos anunciando#6R revelando#\\x01la existencia de los 《Caballeros Guardianes》 al mundo...\\x02"
   }
 }
