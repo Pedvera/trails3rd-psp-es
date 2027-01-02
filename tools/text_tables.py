@@ -272,16 +272,21 @@ def parse_t_cook2(data: bytes, table: str = "t_cook2._dt") -> dict:
         prefix = rec[:name_start]
         name_raw = rec[name_start:prev_nul]
         desc_raw = rec[prev_nul + 1:desc_end]
-        _, name_text = _split_name_prefix(name_raw)
+        if table == "t_ittxt2._dt":
+            name_prefix = name_raw[:4]
+            name_text = name_raw[4:].decode("cp932", "replace") if len(name_raw) >= 4 else ""
+        else:
+            name_prefix, name_text = _split_name_prefix(name_raw)
         desc_text = desc_raw.decode("cp932", "replace")
         rec_meta = {
             "index": idx,
             "start": start,
             "prefix": prefix,
+            "name_prefix": name_prefix,
             "name_raw": name_raw,
             "desc_raw": desc_raw,
         }
-        if name_text:
+        if name_text and re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", name_text):
             key = f"{table}:r{idx}:name"
             rec_meta["name_key"] = key
             entries.append({"key": key, "offset": start, "kind": "name", "text": name_text})
@@ -318,7 +323,7 @@ def rebuild_t_cook2(data: bytes, parsed: dict, translations: dict[str, str]) -> 
         name_raw = rec["name_raw"]
         desc_raw = rec["desc_raw"]
         if "name_key" in rec and rec["name_key"] in translations:
-            name_raw = encode_es_text(translations[rec["name_key"]])
+            name_raw = rec["name_prefix"] + encode_es_text(translations[rec["name_key"]])
         if "desc_key" in rec and rec["desc_key"] in translations:
             desc_raw = encode_es_text(translations[rec["desc_key"]])
         body += rec["prefix"] + name_raw + b"\0" + desc_raw + b"\0"
