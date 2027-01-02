@@ -6,6 +6,8 @@
   "strings": {
     "m7004.bin:1309": "\\x07\\x02#62Isepith de tiempo × 50\\x01\\x07\\x02#60Isepith de espacio × 50\\x01\\x07\\x02#61Isepith de espejismo × 50\\x01\\x07\\x00 obtenidos.\\x02",
     "m7004.bin:1179": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "m7004.bin:1415": "\\x07\\x05El cofre está vacío.\\x02"
+    "m7004.bin:1415": "\\x07\\x05El cofre está vacío.\\x02",
+    "m7004.bin:997": "Se obtuvo: \\x1fｵ\\x01\\x07\\x00.\\x02",
+    "m7004.bin:1058": "El cofre contiene \\x1fｵ\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fｵ\\x01\\x07\\x00.\\x02"
   }
 }

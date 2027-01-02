@@ -1,22 +1,22 @@
 {
-  "updated_at": "2027-01-01T21:39:48-03:00",
-  "updated_display": "01/01/2027 21:39 (-03:00)",
-  "translated_strings": 21361,
+  "updated_at": "2027-01-01T21:44:47-03:00",
+  "updated_display": "01/01/2027 21:44 (-03:00)",
+  "translated_strings": 21416,
   "translated_scripts": 352,
   "total_spans": 23628,
   "total_files": 352,
-  "remaining_spans": 2267,
-  "pct_spans": 90.4,
+  "remaining_spans": 2212,
+  "pct_spans": 90.6,
   "pct_scripts": 100.0,
   "by_prefix": [
     {
       "prefix": "m",
       "label": "Historia principal",
-      "strings": 4733,
+      "strings": 4788,
       "scripts": 115,
       "corpus_spans": 5774,
       "corpus_files": 115,
-      "pct": 82.0
+      "pct": 82.9
     },
     {
       "prefix": "t",

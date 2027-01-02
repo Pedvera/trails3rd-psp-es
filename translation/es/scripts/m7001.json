@@ -140,6 +140,11 @@
     "m7001.bin:21676": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "m7001.bin:21990": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "m7001.bin:22156": "\\x07\\x05El cofre está vacío.\\x02",
-    "m7001.bin:9401": "#1065F#6PNo, la voz de hace un rato hablaba de la\\x01《Piedra Direccional》 como objeto.\\x02\\x03Probablemente sea otra entidad.\\x02\\x03#1063FY además, aparte de eso,\\x01parece que también hay un 『Aquel#2R aquel#』.\\x02\\x03No sé si es el hombre vestido de negro de entonces\\x01o alguien distinto.\\x02"
+    "m7001.bin:9401": "#1065F#6PNo, la voz de hace un rato hablaba de la\\x01《Piedra Direccional》 como objeto.\\x02\\x03Probablemente sea otra entidad.\\x02\\x03#1063FY además, aparte de eso,\\x01parece que también hay un 『Aquel#2R aquel#』.\\x02\\x03No sé si es el hombre vestido de negro de entonces\\x01o alguien distinto.\\x02",
+    "m7001.bin:5390": "Se recibió: \\x1f\\x0f\\x02\\x07\\x00.\\x02",
+    "m7001.bin:21494": "Se obtuvo: \\x1f�\\x02\\x07\\x00.\\x02",
+    "m7001.bin:21555": "El cofre contiene \\x1f�\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x02\\x07\\x00.\\x02",
+    "m7001.bin:21808": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "m7001.bin:21869": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02"
   }
 }
