@@ -243,11 +243,19 @@ def load_plain():
         mini_pages += 1 + len(pages)
     xmb_dir = ROOT / "translation" / "es" / "plain" / "xmb"
     xmb_files = len(list(xmb_dir.glob("*.txt"))) if xmb_dir.exists() else 0
+    casino_dir = ROOT / "translation" / "es" / "casino"
+    casino_files = sorted(casino_dir.glob("*.json")) if casino_dir.exists() else []
+    casino_records = sum(
+        len((json.loads(path.read_text(encoding="utf-8")).get("records") or {}))
+        for path in casino_files
+    )
     return {
         "psele_lines": psele_lines,
         "minigame_files": len(mini_files),
         "minigame_pages": mini_pages,
         "xmb_files": xmb_files,
+        "casino_files": len(casino_files),
+        "casino_records": casino_records,
     }
 
 # ---------------------------------------------------------------------------
@@ -639,13 +647,13 @@ def render_index(progress: dict, posts: list[dict]) -> str:
 <section class="section" data-od-id="plain">
   <div class="wrap">
     <div class="section-head">
-      <h2>Textos sueltos y minijuegos</h2>
-      <p>Además de los guiones, las tablas y la batalla, el juego guarda ayudas de casino, descripciones de selección de personajes y metadatos XMB en archivos de texto plano. Ya están traducidos e integrados, incluidas sus copias empaquetadas.</p>
+      <h2>Textos sueltos, minijuegos y casino</h2>
+      <p>Además de los guiones, las tablas y la batalla, el juego guarda ayudas de casino, diálogos de blackjack, descripciones de selección de personajes y metadatos XMB en archivos aparte. Ya están traducidos e integrados, incluidas sus copias empaquetadas.</p>
     </div>
     <div class="stats-grid">
       <div class="stat">
         <div class="stat-num">{plain["minigame_files"]} <span class="stat-unit">archivos</span></div>
-        <p class="stat-label">ayudas de ruleta, blackjack y póker ({plain["minigame_pages"]} páginas) traducidas y validadas.</p>
+        <p class="stat-label">ayudas de ruleta, blackjack y póker ({plain["minigame_pages"]} páginas) y {plain["casino_records"]} registros de diálogo de casino (Jack y Hal).</p>
       </div>
       <div class="stat">
         <div class="stat-num">{plain["psele_lines"]}</div>
@@ -657,8 +665,8 @@ def render_index(progress: dict, posts: list[dict]) -> str:
       </div>
     </div>
     <div class="notes-two">
-      <div><h3>Copias sincronizadas</h3><p>Se actualizan los archivos sueltos y sus copias en <code>map5/dt0001.dat</code>, <code>map5/dt0002.dat</code>, <code>_m10.dat</code> y <code>_m11.dat</code>.</p></div>
-      <div><h3>Aún pendiente</h3><p>Los diálogos binarios de casino <code>m10.dat</code> y <code>m11.dat</code>, y al final las texturas con texto y las cinemáticas.</p></div>
+      <div><h3>Copias sincronizadas</h3><p>Se actualizan los archivos sueltos, los diálogos de casino <code>m10.dat</code>/<code>m11.dat</code> y sus copias en <code>map5/dt0001.dat</code>, <code>map5/dt0002.dat</code>, <code>_m10.dat</code> y <code>_m11.dat</code>.</p></div>
+      <div><h3>Aún pendiente</h3><p>Por código ya no queda texto pendiente: la última fase son las texturas con texto (título, tarjetas de capítulo, botones) y las cinemáticas.</p></div>
     </div>
   </div>
 </section>
@@ -836,7 +844,7 @@ def main() -> int:
     ui_native = progress["ui_native"]
     print(f"  UI nativa: {ui_native['translated_fields']}/{ui_native['total_fields']} ranuras (+{ui_native['extra_slots']} extra)")
     plain = progress["plain"]
-    print(f"  textos sueltos: psele {plain['psele_lines']} líneas | minijuegos {plain['minigame_files']} archivos/{plain['minigame_pages']} páginas | XMB {plain['xmb_files']}")
+    print(f"  textos sueltos: psele {plain['psele_lines']} líneas | minijuegos {plain['minigame_files']} archivos/{plain['minigame_pages']} páginas | casino {plain['casino_records']} registros | XMB {plain['xmb_files']}")
     print(f"  entradas de bitácora: {len(posts)}")
     print(f"  scripts.json: {(DATA_DIR / 'scripts.json').stat().st_size:,} bytes")
     return 0

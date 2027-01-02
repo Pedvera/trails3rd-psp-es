@@ -1,0 +1,143 @@
+{
+  "file": "m11.dat",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Diálogos de casino (blackjack, crupier Hal) y aviso de rendición. Borrador asistido por IA pendiente de revisión humana. Las secuencias de control y las etiquetas # conservan el formato original.",
+  "records": {
+    "0xf2": {
+      "name": "Hal",
+      "body": "#0C#1913F¿No vas a pedir\ncarta?\u0002\u0003#1915FJe, je, si era un\nfarol, te felicito."
+    },
+    "0x152": {
+      "name": "Hal",
+      "body": "#0C#1911FJe, je, ¿seguro que\nesa carta te conviene?\u0002\u0003#1910FBueno, vale.\nYo también pido."
+    },
+    "0x1be": {
+      "name": "Hal",
+      "body": "#0C#1915FJe, je, así que te\nplantas aquí.\u0002\u0003#1910FParece que estás\nmuy seguro, ¿no?"
+    },
+    "0x218": {
+      "name": "Hal",
+      "body": "#0C#1915F¿Seguro que quieres\npedir tanto?\u0002\u0003#1916FJe, je, ¿no será\nque te pasaste?"
+    },
+    "0x27c": {
+      "name": "Hal",
+      "body": "#0C#1916FJe, je, ¿te has\npasado por codicioso?\u0002\u0003#1915FBueno, no importa.\nPronto lo sabremos."
+    },
+    "0x2ee": {
+      "name": "Hal",
+      "body": "#0C#1913FVaya, qué\nvaliente eres.\u0002\u0003#1910FEse arrojo\nno me disgusta."
+    },
+    "0x34e": {
+      "name": "Hal",
+      "body": "#0C#1910FJe, je, ¿estás\nlisto?\u0002\u0003#1910FEntonces\nempecemos ya."
+    },
+    "0x3b2": {
+      "name": "Hal",
+      "body": "#1913F#0C¿Eh? ¿Quieres abandonar?\n...Bueno, me da igual."
+    },
+    "0x3fa": {
+      "name": "Hal",
+      "body": "#1914F#0C¿Así que te rindes...?\nQué aburrido eres."
+    },
+    "0x442": {
+      "name": "Hal",
+      "body": "#1912F#0C¿Dejar la partida a medias?\n¿Lo dices en serio?"
+    },
+    "0x488": {
+      "name": "Hal",
+      "body": "#0C#1910FJe, je, tú ganas.\nEnhorabuena."
+    },
+    "0x4c6": {
+      "name": "Hal",
+      "body": "#0C#1911FJe, je, qué bien.\nNo lo haces nada mal."
+    },
+    "0x506": {
+      "name": "Hal",
+      "body": "#0C#1917F—Blackjack.\u0002\u0003#1917FJe, je, lo siento,\npero gano yo."
+    },
+    "0x55a": {
+      "name": "Hal",
+      "body": "#0C#1914FVaya, no esperaba\nque fueran siete cartas.\u0002\u0003#1916FAsí no hay forma\nde ganar."
+    },
+    "0x5c2": {
+      "name": "Hal",
+      "body": "#0C#1910FJe, je, perdona.\nParece que gano yo."
+    },
+    "0x60a": {
+      "name": "Hal",
+      "body": "#0C#1910FJe, je, empate.\u0002\u0003#1910FNada mal."
+    },
+    "0x654": {
+      "name": "Hal",
+      "body": "#0C#1913FVaya, ¿te pasaste?\u0002\u0003#1915FJe, je, parece que\ncalculaste mal."
+    },
+    "0x6ac": {
+      "name": "Hal",
+      "body": "#0C#1914F¿Yo pierdo?\u0002\u0003#1916FUf, ¿me habré\nprecipitado?"
+    },
+    "0x6fe": {
+      "name": "Hal",
+      "body": "#0C#1911FJe, je, qué pena.\n¿Creías que ibas a ganar?"
+    },
+    "0x740": {
+      "name": "Hal",
+      "body": "#0C#1913FVaya, empate con\nsiete cartas...\u0002\u0003#1911FJe, je, qué cosa\ntan rara, ¿no?"
+    },
+    "0x7ac": {
+      "name": "Hal",
+      "body": "#0C#1916FVaya, parece que\nlos dos nos pasamos.\u0002\u0003#1910FJe, je, nos hemos\nsalvado por poco."
+    },
+    "0x80c": {
+      "name": "Hal",
+      "body": "#0C#1915FBueno, parece que\nla partida terminó.\u0002\u0003#1916FJe, je... juegas bien,\nme has vencido."
+    },
+    "0x870": {
+      "name": "Hal",
+      "body": "#0C#1915FBueno, parece que\nla partida terminó.\u0002\u0003#1910FJe, je, enhorabuena.\nTú ganas."
+    },
+    "0x8dc": {
+      "name": "Hal",
+      "body": "#0C#1913F¿Eh...? ¿Ya\nterminamos?\u0002\u0003Pensé que podríamos\ndisfrutar un poco más...\u0002\u0003#1916FBueno, da igual.\nFin de la partida."
+    },
+    "0x97a": {
+      "name": "Hal",
+      "body": "#0C#1910FBueno, la partida\nterminó.\u0002\u0003#1910FLo siento, pero\nesta vez gano yo."
+    },
+    "0x9d6": {
+      "name": "Hal",
+      "body": "#0C#1911FJe, je, la próxima\ngano yo."
+    },
+    "0xa10": {
+      "name": "Hal",
+      "body": "#0C#1910FJe, je, pasemos\na la siguiente."
+    },
+    "0xa50": {
+      "name": "Hal",
+      "body": "#0C#1915FJe, je, esta vez\nno perderé."
+    },
+    "0xa84": {
+      "name": "Hal",
+      "body": "#0C#1916FUf, no esperaba\nque fueras tan tenaz.\u0002\u0003#1911FJe, je, así\nno puedo perder."
+    },
+    "0xafe": {
+      "name": "Hal",
+      "body": "#0C#1910FVamos, decidamos\nesto de una vez."
+    },
+    "0xb40": {
+      "name": "Hal",
+      "body": "#1916F#0CYa veo... entonces\ndejémoslo aquí."
+    },
+    "0xb82": {
+      "name": "Hal",
+      "body": "#1911F#0CJe, je, así me\ngusta.\u0002\u0003#1910FVamos, sigamos\ncon la partida."
+    },
+    "0xbce": {
+      "name": "Hal",
+      "body": "#1914F#0C...Uf, ¿qué\nle ves de divertido?"
+    },
+    "0xc02": {
+      "name": "",
+      "body": "#5CRendirse?"
+    }
+  }
+}

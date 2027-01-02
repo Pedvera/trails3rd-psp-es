@@ -746,3 +746,11 @@ Actualizado: 2026-12-30
 - **Metadatos XMB**: `savefile/detail.txt`, `dtitle.txt` y `title.txt` traducidos en UTF-8 y parcheados también en `map5/dt0002.dat`.
 - **ISO de revisión local**: `work/trails3rd_es_review_v11.iso` (1.690.611.712 bytes); verificación del builder: 348 archivos, 34 tablas, 337 de batalla, 14 de texto plano.
 - **Pendiente**: diálogos binarios de casino `m10.dat`/`m11.dat` (~113 y ~423 bloques con punteros); al final texturas con texto y cinemáticas.
+
+## Diálogos de casino (m10.dat y m11.dat) (2027-01-02)
+
+- **Traducción**: `translation/es/casino/m10.json` (32 registros de texto: 28 diálogos del crupier Jack + 4 avisos) y `m11.json` (34 registros: 33 diálogos de la crupier Hal + 1 aviso de rendición). Borrador asistido por IA pendiente de revisión humana.
+- **Formato**: cada archivo tiene una tabla de punteros u16 (113 y 121 entradas) y registros únicos; los registros de texto llevan cabecera de 11 bytes, nombre terminado en NUL, cuerpo con etiquetas `#...` y bytes de control `0x02/0x03`, más un sufijo de 0/1 bytes. `tools/casino_es.py` reconstruye los registros de texto, reubica la tabla de punteros preservando duplicados y actualiza las copias en `_m10.dat`/`_m11.dat` junto con las ayudas de póker/blackjack.
+- **Validación**: mismas etiquetas y bytes de control por registro; nombres y cuerpos codificados con los placeholders de la fuente parcheada; texto verificado por lectura tras reconstruir; 4 archivos reemplazados (m10, m11 y sus dos paquetes).
+- **ISO de revisión local**: `work/trails3rd_es_review_v12.iso` (1.690.630.144 bytes); verificación del builder: 739 archivos, 34 tablas, 337 de batalla, 14 de texto plano, 4 de casino.
+- **Pendiente**: al final, texturas con texto (p. ej. pantalla de título y tarjetas de capítulo como la de «第零話 星杯騎士», que no sale de `t_title._dt`) y cinemáticas.

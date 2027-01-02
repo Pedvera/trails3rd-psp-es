@@ -22,6 +22,17 @@
     "html": "<p>Quedó cerrado el aviso que aparece al obtener un objeto después de una batalla: además del sufijo «en tu bolsa», se tradujeron las etiquetas del banner de resultado que aún estaban en inglés (<code>Item</code> → <code>Objeto</code>, <code>Craft</code> → <code>Tecnica</code>, <code>SCraft</code> → <code>S-Tec.</code>, <code>Lv</code> → <code>Nv.</code>, <code>Next</code> → <code>Sig.</code>). Con esto, la UI nativa suma <strong>489 ranuras del mapa principal + 14 auxiliares</strong>, todas verificadas.</p>\n<p>También entraron los <strong>textos sueltos por código</strong>:</p>\n<ul><li><strong>Ayudas de minijuegos</strong>: ruleta, blackjack y póker, en seis archivos y 81 páginas, con sus copias sincronizadas en los paquetes <code>_m10.dat</code> y <code>_m11.dat</code>.</li><li><strong>Selección de personajes</strong>: las 16 descripciones se acortaron para caber mejor en el panel y se actualizan tanto en <code>text/psele.txt</code> como en <code>map5/dt0001.dat</code>.</li><li><strong>Metadatos XMB</strong>: título del juego, título de partida y descripción en español, también reflejados en <code>map5/dt0002.dat</code>.</li></ul>\n<p>El tablero suma una sección de <strong>Textos sueltos y minijuegos</strong>. Quedan los diálogos binarios de casino (<code>m10.dat</code>/<code>m11.dat</code>) y, al final, las texturas con texto y las cinemáticas. Todo sigue como borrador pendiente de revisión humana.</p>"
   },
   {
+    "slug": "2027-01-02-casino",
+    "title": "Casino en español: diálogos de blackjack y fin de los textos por código",
+    "date": "2027-01-02",
+    "date_display": "2 de enero de 2027",
+    "tag": "Hito",
+    "image": "",
+    "image_alt": "",
+    "excerpt": "Los 66 registros de diálogo de Jack y Hal en m10.dat y m11.dat ya están en español. Con esto no queda texto pendiente por código: solo restan texturas con texto y cinemáticas.",
+    "html": "<p>El casino quedó cerrado. Se tradujeron los <strong>32 registros de texto de <code>m10.dat</code></strong> (diálogos del crupier Jack y avisos de selección) y los <strong>34 de <code>m11.dat</code></strong> (diálogos de Hal y el aviso de rendición). Cada registro conserva sus etiquetas de color y sus códigos de control; la tabla de punteros se reconstruyó con las nuevas longitudes y las copias empaquetadas en <code>_m10.dat</code> y <code>_m11.dat</code> quedaron sincronizadas junto con las ayudas de póker y blackjack.</p>\n<p>Con los guiones, las tablas, la batalla, la UI nativa, la selección de personajes, las ayudas de minijuegos, los metadatos XMB y ahora el casino, <strong>no queda texto pendiente por código</strong>. La fase que sigue es la última: <strong>texturas con texto</strong> (pantalla de título, tarjetas de capítulo como la de «第零話 星杯騎士», botones y pestañas) y <strong>cinemáticas</strong>. Después, la revisión humana de todos los borradores y el empaquetado final del parche.</p>\n<p>El tablero suma los diálogos de casino dentro de <strong>Textos sueltos, minijuegos y casino</strong>. Todo sigue marcado como borrador asistido por IA pendiente de revisión humana.</p>"
+  },
+  {
     "slug": "2027-01-02-batalla",
     "title": "Guion y tablas completos; llegan los textos de batalla",
     "date": "2027-01-02",
