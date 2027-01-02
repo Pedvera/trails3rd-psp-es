@@ -152,3 +152,5 @@ Estado `t_book04._dt`: `translation/es/tables/t_book04.json` con **27 cadenas** 
 Estado `t_book10._dt`: `translation/es/tables/t_book10.json` con **36 cadenas** (lotes 1-5: tabla completa), 0 problemas; 0 textos JP restantes. Repack de prueba: 10.159 -> 10.106 bytes.
 
 Estado `t_book11._dt`: `translation/es/tables/t_book11.json` con **41 cadenas** (lotes 1-5: tabla completa), 0 problemas; 0 textos JP restantes. Repack de prueba: 12.334 -> 12.767 bytes.
+
+Estado `t_book05._dt`: `translation/es/tables/t_book05.json` con **6 cadenas** (lote 1: entrada 0, poema), 0 problemas; quedan 27 entradas. Repack de prueba: 13.243 -> 13.144 bytes.
