@@ -3,7 +3,7 @@
 
 The table handlers keep all binary data untouched and only replace the
 NUL-terminated strings that are referenced by the file's pointer tables.
-Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt and t_magic._dt (names + descriptions).
+Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt and t_name._dt.
 """
 from __future__ import annotations
 
@@ -610,6 +610,107 @@ def rebuild_t_ittxt2(data: bytes, parsed: dict, translations: dict[str, str]) ->
     require(len(result) <= 0xFFFF, "t_ittxt2: rebuilt file exceeds 16-bit pointer range")
     return result
 
+
+def parse_t_name(data: bytes, table: str = "t_name._dt") -> dict:
+    """Character/display name table.
+
+    The top-level u16 table has 116 entries and the first pointer equals the
+    header size (0xe8).  Block 0 is a 2-byte alias pointer to a subrecord.
+    Blocks 1..115 contain one or more subrecords: 0x20-byte raw header +
+    2-byte raw name ID (may contain NUL) + NUL-terminated CP932 display name.
+    """
+    require(len(data) >= 4, "t_name: file too short")
+    first_ptr = struct.unpack_from("<H", data, 0)[0]
+    require(first_ptr >= 4 and first_ptr % 2 == 0 and first_ptr <= len(data),
+            "t_name: invalid header size")
+    count = first_ptr // 2
+    ptrs = [struct.unpack_from("<H", data, 2 * i)[0] for i in range(count)]
+    require(ptrs[0] == first_ptr, "t_name: first pointer mismatch")
+    require(all(ptrs[i] < ptrs[i + 1] for i in range(count - 1)), "t_name: pointers not increasing")
+    require(ptrs[-1] < len(data), "t_name: pointer beyond file")
+    require(ptrs[1] - ptrs[0] == 2, "t_name: unexpected block 0 size")
+
+    blocks: list[dict] = []
+    entries: list[dict] = []
+    sub_offsets: dict[int, int] = {}
+    for idx in range(count):
+        start = ptrs[idx]
+        end = ptrs[idx + 1] if idx + 1 < count else len(data)
+        if idx == 0:
+            blocks.append({"index": 0, "start": start, "end": end, "alias": struct.unpack_from("<H", data, start)[0]})
+            continue
+        subs: list[dict] = []
+        pos = start
+        while pos < end:
+            require(pos + 0x22 <= end, f"t_name: block {idx} truncated subrecord")
+            header = data[pos:pos + 0x20]
+            sid = data[pos + 0x20:pos + 0x22]
+            name_start = pos + 0x22
+            name_end = data.find(b"\0", name_start, end)
+            require(name_end >= 0, f"t_name: block {idx} unterminated name")
+            raw = data[name_start:name_end]
+            text = raw.decode("cp932", "replace")
+            sub = {"start": pos, "header": header, "sid": sid, "raw": raw}
+            if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", text):
+                key = f"{table}:{pos}"
+                sub["key"] = key
+                sub_offsets[pos] = len(entries)
+                entries.append({"key": key, "offset": pos, "kind": "name", "text": text})
+            subs.append(sub)
+            pos = name_end + 1
+        require(pos == end, f"t_name: block {idx} does not end on subrecord boundary")
+        blocks.append({"index": idx, "start": start, "end": end, "subs": subs})
+
+    require(blocks[0]["alias"] in {s["start"] for b in blocks[1:] for s in b["subs"]},
+            "t_name: block 0 alias target not found")
+
+    return {
+        "table": table,
+        "format": "t_name-v1",
+        "entries": entries,
+        "layout": {
+            "header_end": first_ptr,
+            "header": data[:first_ptr],
+            "blocks": blocks,
+            "block0_alias": blocks[0]["alias"],
+        },
+    }
+
+
+def rebuild_t_name(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"t_name: unknown translation keys: {unknown[:5]}")
+
+    header = bytearray(layout["header"])
+    body = bytearray(b"\0\0")  # block 0 placeholder
+    new_offsets: dict[int, int] = {}
+    base = layout["header_end"]
+    for block in layout["blocks"]:
+        idx = block["index"]
+        if idx == 0:
+            continue
+        new_block_start = base + len(body)
+        require(new_block_start <= 0xFFFF, "t_name: block offset overflow")
+        require(block["start"] == (block["subs"][0]["start"] if block["subs"] else block["start"]), "t_name: inconsistent block")
+        struct.pack_into("<H", header, 2 * idx, new_block_start)
+        # block start equals first subrecord start in parsed original
+        for sub in block["subs"]:
+            new_sub_start = base + len(body)
+            require(new_sub_start <= 0xFFFF, "t_name: subrecord offset overflow")
+            new_offsets[sub["start"]] = new_sub_start
+            raw = sub["raw"]
+            if "key" in sub and sub["key"] in translations:
+                raw = encode_es_text(translations[sub["key"]])
+            body += sub["header"] + sub["sid"] + raw + b"\0"
+    alias_new = new_offsets[layout["block0_alias"]]
+    require(alias_new <= 0xFFFF, "t_name: alias offset overflow")
+    struct.pack_into("<H", body, 0, alias_new)
+    result = bytes(header) + bytes(body)
+    require(len(result) <= 0xFFFF, "t_name: rebuilt file exceeds 16-bit pointer range")
+    return result
+
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
@@ -621,6 +722,8 @@ def parse_table(table: str, data: bytes) -> dict:
         return parse_t_ittxt(data, table)
     if table == "t_magic._dt":
         return parse_t_magic(data, table)
+    if table == "t_name._dt":
+        return parse_t_name(data, table)
     raise TableError(f"unsupported table: {table}")
 
 
@@ -636,6 +739,8 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
         return rebuild_t_ittxt(data, parsed, translations)
     if table == "t_magic._dt":
         return rebuild_t_magic(data, parsed, translations)
+    if table == "t_name._dt":
+        return rebuild_t_name(data, parsed, translations)
     raise TableError(f"unsupported table: {table}")
 
 

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T02:59:09-03:00",
-  "updated_display": "02/01/2027 02:59 (-03:00)",
+  "updated_at": "2027-01-02T03:05:02-03:00",
+  "updated_display": "02/01/2027 03:05 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,11 +83,11 @@
     }
   ],
   "tables": {
-    "translated_strings": 2082,
-    "started_tables": 5,
-    "completed_tables": 5,
+    "translated_strings": 2178,
+    "started_tables": 6,
+    "completed_tables": 6,
     "total_tables": 59,
-    "pending_tables": 54,
+    "pending_tables": 53,
     "tables": [
       {
         "file": "t_cook2._dt",
@@ -122,6 +122,13 @@
         "label": "Artes y magias",
         "strings": 505,
         "total": 505,
+        "pct": 100.0
+      },
+      {
+        "file": "t_name._dt",
+        "label": "Nombres de personajes",
+        "strings": 96,
+        "total": 96,
         "pct": 100.0
       }
     ]

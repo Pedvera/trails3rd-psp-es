@@ -71,3 +71,9 @@ Tamaño original: **37.409 bytes**. Cabecera de **405 punteros u16** little-endi
 
 Estado: `translation/es/tables/t_magic.json` con **505 cadenas** (lotes 1-9: tabla completa), `ai_draft_pending_human_review`, 0 problemas; 0 entradas JP restantes. Repack de prueba: 37.409 -> 49.108 bytes, dentro del rango u16 (`0xFFFF`).
 
+## `t_name._dt` — nombres de personajes (`t_name-v1`)
+
+Tamaño original: **5.320 bytes**. Cabecera de **116 punteros u16** little-endian; el primer puntero coincide con el tamaño de cabecera (`0xE8`). El bloque 0 (`0xE8..0xEA`) es un alias u16 de 2 bytes que apunta a un subregistro (el nombre en blanco). Los bloques 1-115 contienen uno o varios subregistros: cabecera binaria cruda de **0x20 bytes** + **ID de nombre de 2 bytes** (puede contener un byte NUL, por lo que no se puede buscar el NUL del nombre desde el inicio) + nombre visible CP932 terminado en NUL. La mayoría de bloques tiene un subregistro; el bloque 114 contiene dos (`姫クローゼ` y `ヨシュア`) y el 115 dos nombres en blanco. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **96** nombres con texto japonés (71 textos únicos); 19 marcadores `--------` y 2 espacios se conservan crudos. El repack recalcula los punteros superiores, el alias del bloque 0 y respeta cabeceras e IDs.
+
+Estado: `translation/es/tables/t_name.json` con **96 cadenas** (tabla completa), `ai_draft_pending_human_review`, 0 problemas. Repack de prueba: 5.320 -> 5.239 bytes; 0 nombres japoneses restantes.
+
