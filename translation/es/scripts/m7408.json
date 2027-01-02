@@ -486,10 +486,10 @@
     "m7408.bin:14990": "【Sí】\\x01【No (avanzar)】\\x01",
     "m7408.bin:15058": "\\x07\\x05　　　　　　　　　　　 ～　【Atención】　～　　　　　　　　　　\\x01　(※Si sobrescribes una partida, al no poder volver atrás\\x01　　　el progreso del juego podría volverse difícil.\\x01　　　Se recomienda guardar en una ranura nueva aparte de los demás datos.)\\x06\\x18\\x02",
     "m7408.bin:15296": "【Guardar】\\x01【Salir】\\x01",
-    "m7408.bin:36273": "#1078F#5P¡Sí...!\\x01hermanas#2R compañeras# también!\\x02",
-    "m7408.bin:11583": "\\x07\\x02#60W#25AMi nombre es 《Voluntad#4R Anima#》...\\x01¡Si soy el núcleo y la razón que rige el mundo!\\x02",
-    "m7408.bin:43523": "#1007F#6PEso digo yo.\\x02\\x03#1006FParece que tienes mucho trabajo,\\x01pero no te exijas demasiado, ¿eh?\\x02\\x03Como nosotras#6R bracers#, tú también\\x01dependes de tu salud.\\x02",
-    "m7408.bin:56256": "#1078F#12PBueno, nos hemos esforzado\\x01ambos.\\x02\\x03#1075FLa próxima vez que nos veamos, seremos enemigos...\\x02\\x03#1840FNo te pases demasiado de travieso\\x01como para llamar la atención de los Caballeros#6R nosotros#.\\x02",
-    "m7408.bin:8767": "#1063F#11PYa...\\x01conozco tu verdadera identidad.\\x02\\x03#1065FHace medio año, una existencia que fue\\x01copiada en el 《País de las Sombras》...\\x02\\x03Es el núcleo y la razón\\x01que sostiene#3R rige# este mundo de forma autónoma...\\x02\\x03#1069FEs mi 《Estigma》 mismo,\\x01que encarna el concepto de hermana...!\\x02"
+    "m7408.bin:36273": "#1078F#5P¡Sí...!\\x01hermanas#2R# también!\\x02",
+    "m7408.bin:11583": "\\x07\\x02#60W#25AMi nombre es 《Voluntad#4R#》...\\x01¡Si soy el núcleo y la razón que rige el mundo!\\x02",
+    "m7408.bin:43523": "#1007F#6PEso digo yo.\\x02\\x03#1006FParece que tienes mucho trabajo,\\x01pero no te exijas demasiado, ¿eh?\\x02\\x03Como nosotras#6R#, tú también\\x01dependes de tu salud.\\x02",
+    "m7408.bin:56256": "#1078F#12PBueno, nos hemos esforzado\\x01ambos.\\x02\\x03#1075FLa próxima vez que nos veamos, seremos enemigos...\\x02\\x03#1840FNo te pases demasiado de travieso\\x01como para llamar la atención de los Caballeros#6R#.\\x02",
+    "m7408.bin:8767": "#1063F#11PYa...\\x01conozco tu verdadera identidad.\\x02\\x03#1065FHace medio año, una existencia que fue\\x01copiada en el 《País de las Sombras》...\\x02\\x03Es el núcleo y la razón\\x01que sostiene#3R# este mundo de forma autónoma...\\x02\\x03#1069FEs mi 《Estigma》 mismo,\\x01que encarna el concepto de hermana...!\\x02"
   }
 }

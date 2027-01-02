@@ -202,9 +202,9 @@
     "u5102.bin:32870": "【Sí】\\x01【No】\\x01",
     "u5102.bin:34495": "\\x07\\x05　　　Gremio de Bracers\\x01【Campo de entrenamiento de Le Locle】\\x02",
     "u5102.bin:21975": "Se obtuvo: \\x1f]\\x03\\x07\\x00.\\x02",
-    "u5102.bin:9451": "#5P──Retírate.\\x01Bestia calamitosa#3R calamitosa# que traicionas a la diosa.\\x02",
-    "u5102.bin:19255": "#1072F#6P#3SRedúcete#2R ceniza#\\x01y desaparece en la oscuridad#4R tinieblas# de la ignorancia!!\\x02",
-    "u5102.bin:19137": "#1065F#6P¡Sin poder cumplir tus plegarias#4R rezos# ni tu arrepentimiento!\\x02\\x01¡Con mil espinas#2R espinas# grabaré la desesperación en tu cuerpo!\\x02",
-    "u5102.bin:24003": "#1449F#12PRey de las Sombras...!\\x01Deja ya esas tonterías#4R sandeces#...!\\x02\\x03No sé qué es lo que hay,\\x01pero no permitiré que confundas a Kevin...!\\x02"
+    "u5102.bin:9451": "#5P──Retírate.\\x01Bestia calamitosa#3R# que traicionas a la diosa.\\x02",
+    "u5102.bin:19255": "#1072F#6P#3SRedúcete#2R#\\x01y desaparece en la oscuridad#4R# de la ignorancia!!\\x02",
+    "u5102.bin:19137": "#1065F#6P¡Sin poder cumplir tus plegarias#4R# ni tu arrepentimiento!\\x02\\x01¡Con mil espinas#2R# grabaré la desesperación en tu cuerpo!\\x02",
+    "u5102.bin:24003": "#1449F#12PRey de las Sombras...!\\x01Deja ya esas tonterías#4R#...!\\x02\\x03No sé qué es lo que hay,\\x01pero no permitiré que confundas a Kevin...!\\x02"
   }
 }

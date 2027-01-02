@@ -532,12 +532,12 @@
     "u7000_1.bin:9282": "\\x07\\x02#56Isepith de tierra ×50\\x01\\x07\\x02#57Isepith de agua ×50\\x01\\x07\\x02#58Isepith de fuego ×50\\x01\\x07\\x02#59Isepith de viento ×50\\x01\\x07\\x02#62Isepith de tiempo ×50\\x01\\x07\\x02#60Isepith de espacio ×50\\x01\\x07\\x02#61Isepith de ilusión ×50\\x01\\x07\\x00Los obtuve como\\x01fragmentos de cuarzo roto.\\x02",
     "u7000_1.bin:13039": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
     "u7000_1.bin:16765": "\\x07\\x05※Ya puedes usar el 『Cuaderno de la Copa Estelar』.\\x01　En este cuaderno puedes consultar los sucesos de la historia\\x01　y explicaciones detalladas sobre el orbment.\\x02\\x03※Cómo abrir el Cuaderno de la Copa Estelar: en la pantalla de campamento,\\x01　usa 『Cuaderno de la Copa Estelar』 desde la categoría [Libros]\\x01　de la pestaña [Items], o pulsa #4C『△ + dirección izquierda』#5C para verlo.\\x02",
-    "u7000_1.bin:36654": "#062F#5PEl 《País de las Sombras#6R Phantasma#》...\\x02\\x03Ese chico de negro\\x01lo dijo así, ¿verdad?\\x02",
-    "u7000_1.bin:29115": "#176F#12PYa veo...\\x02\\x03#175FEs una historia difícil#3R increíble# de creer así de golpe,\\x01pero parece que no queda otra que aceptarla...\\x02",
-    "u7000_1.bin:14139": "#1060F#6PAh, lo intentaré.\\x02\\x03Por más hechizos#4R artes# que tengas,\\x01necesitarás magia de curación.\\x02",
-    "u7000_1.bin:6856": "\\x07\\x05Kevin sacó un orbment táctico del bolsillo.\\x02\\x03Todos los circuitos de cristal#8R cuarzo# que tenía insertados están hechos añicos.\\x02",
-    "u7000_1.bin:12401": "\\x07\\x05#2S#40W            Desea la contraparte...\\x01#800W \\x01#40WEntonces os daré poder según la ley#4R verdad# que conocéis...\\x02",
-    "u7000_1.bin:14008": "#1446F#6P...\\x02\\x03#1448FJusto hay un pedazo\\x01de cuarzo#4R sepith# roto hace un momento...\\x02\\x03¿Probamos a completar lo necesario?\\x02",
+    "u7000_1.bin:36654": "#062F#5PEl 《País de las Sombras#6R#》...\\x02\\x03Ese chico de negro\\x01lo dijo así, ¿verdad?\\x02",
+    "u7000_1.bin:29115": "#176F#12PYa veo...\\x02\\x03#175FEs una historia difícil#3R# de creer así de golpe,\\x01pero parece que no queda otra que aceptarla...\\x02",
+    "u7000_1.bin:14139": "#1060F#6PAh, lo intentaré.\\x02\\x03Por más hechizos#4R# que tengas,\\x01necesitarás magia de curación.\\x02",
+    "u7000_1.bin:6856": "\\x07\\x05Kevin sacó un orbment táctico del bolsillo.\\x02\\x03Todos los circuitos de cristal#8R# que tenía insertados están hechos añicos.\\x02",
+    "u7000_1.bin:12401": "\\x07\\x05#2S#40W            Desea la contraparte...\\x01#800W \\x01#40WEntonces os daré poder según la ley#4R# que conocéis...\\x02",
+    "u7000_1.bin:14008": "#1446F#6P...\\x02\\x03#1448FJusto hay un pedazo\\x01de cuarzo#4R# roto hace un momento...\\x02\\x03¿Probamos a completar lo necesario?\\x02",
     "u7000_1.bin:15947": "Se recibió: \\x1f\\x0a\\x02\\x07\\x00.\\x02"
   }
 }

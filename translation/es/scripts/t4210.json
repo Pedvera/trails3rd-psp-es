@@ -98,7 +98,7 @@
     "t4210.bin:8193": "#173F#6P#15A(...Ya veo.\\x01  Hay una sola forma...)\\x05\\x02",
     "t4210.bin:8292": "Capitana Julia",
     "t4210.bin:8303": "#178F#6P¡Arzobispo, espere!\\x02",
-    "t4210.bin:2798": "#220F#4PMmm... ¿Una misión de escolta?\\x02\\x03Dicho sea de paso,\\x01creo que desde hace tiempo te ofrecías\\x01como escolta de Klaudia.\\x02\\x03Aunque ya sepas#2R conozcas#\\x01que no es un rango de escolta.\\x02",
-    "t4210.bin:6548": "#175F(Yo solo quería proteger\\x01  a Su Alteza, pero...)\\x02\\x03(Últimamente\\x01  apenas#2R apenas# cumplo con la escolta...)\\x02\\x03#175F(¿Será que......\\x01  ......no hay más remedio...?)\\x02"
+    "t4210.bin:2798": "#220F#4PMmm... ¿Una misión de escolta?\\x02\\x03Dicho sea de paso,\\x01creo que desde hace tiempo te ofrecías\\x01como escolta de Klaudia.\\x02\\x03Aunque ya sepas#2R#\\x01que no es un rango de escolta.\\x02",
+    "t4210.bin:6548": "#175F(Yo solo quería proteger\\x01  a Su Alteza, pero...)\\x02\\x03(Últimamente\\x01  apenas#2R# cumplo con la escolta...)\\x02\\x03#175F(¿Será que......\\x01  ......no hay más remedio...?)\\x02"
   }
 }

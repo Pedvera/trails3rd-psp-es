@@ -178,9 +178,9 @@
     "t4121.bin:18768": "#1645F#2P...Sí.\\x02",
     "t4121.bin:18793": "#1650F#5PGracias por su ayuda.\\x02",
     "t4121.bin:19011": "#843F#12P...Bueno, para ella será\\x01un buen aprendizaje.\\x02",
-    "t4121.bin:10645": "#764F#6P──Ya veo.\\x02\\x03#760FAsí que ya se marcha#6R vuelve#\\x01a la República de Calvard.\\x02",
-    "t4121.bin:15353": "#1640F#1PScherazard Harvey.\\x01...Bracer#6R bracer#.\\x02\\x03Todavía soy bracer júnior,\\x01pero puedes confiar en mi habilidad.\\x02",
-    "t4121.bin:15641": "#1640F#1PAh, no hace falta que te presentes.\\x01Dime pronto el encargo.\\x02\\x03Solo hay dos bracers en la sucursal#8R aquí#\\x01de la capital.\\x02\\x03#1640FEstamos ocupados,\\x01así que sé breve.\\x02",
-    "t4121.bin:5932": "#1645FAh, ya basta.\\x01Tu presentación es larga.\\x02\\x03#1640FPero, senpai...\\x01dame la llave de la cloaca.\\x02\\x03Creo que había monstruos\\x01en la cloaca del distrito oeste.\\x02\\x03Los mataré#3R acabaré# en un momento...\\x02"
+    "t4121.bin:10645": "#764F#6P──Ya veo.\\x02\\x03#760FAsí que ya se marcha#6R#\\x01a la República de Calvard.\\x02",
+    "t4121.bin:15353": "#1640F#1PScherazard Harvey.\\x01...Bracer#6R#.\\x02\\x03Todavía soy bracer júnior,\\x01pero puedes confiar en mi habilidad.\\x02",
+    "t4121.bin:15641": "#1640F#1PAh, no hace falta que te presentes.\\x01Dime pronto el encargo.\\x02\\x03Solo hay dos bracers en la sucursal#8R#\\x01de la capital.\\x02\\x03#1640FEstamos ocupados,\\x01así que sé breve.\\x02",
+    "t4121.bin:5932": "#1645FAh, ya basta.\\x01Tu presentación es larga.\\x02\\x03#1640FPero, senpai...\\x01dame la llave de la cloaca.\\x02\\x03Creo que había monstruos\\x01en la cloaca del distrito oeste.\\x02\\x03Los mataré#3R# en un momento...\\x02"
   }
 }

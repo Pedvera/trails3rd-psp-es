@@ -143,8 +143,8 @@
     "p0310.bin:18985": "\\x07\\x05Quê va, aunque no los derribe,\\x01puedo seguir distrayéndolos.\\x02\\x03Cuando llegue el momento, me retiraré\\x01y los alcanzaré.\\x02",
     "p0310.bin:19196": "\\x07\\x05Je, ¡tú también!\\x02",
     "p0310.bin:3184": "Se obtuvo: \\x1fS\\x03\\x07\\x00.\\x02",
-    "p0310.bin:11668": "#271F#5P#3S¡Entendido#4R captado#!\\x02",
-    "p0310.bin:10399": "#1541F#11PJe...\\x01Es como un caleidoscopio#7R caleidoscopio#.\\x02",
-    "p0310.bin:10879": "#1164F#11P¡Supera con creces\\x01la velocidad máxima#8R 3600 CE/h# del Arseille...!\\x02"
+    "p0310.bin:11668": "#271F#5P#3S¡Entendido#4R#!\\x02",
+    "p0310.bin:10399": "#1541F#11PJe...\\x01Es como un caleidoscopio#7R#.\\x02",
+    "p0310.bin:10879": "#1164F#11P¡Supera con creces\\x01la velocidad máxima#8R# del Arseille...!\\x02"
   }
 }

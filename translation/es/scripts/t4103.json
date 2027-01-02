@@ -221,7 +221,7 @@
     "t4103.bin:27060": "#277F#6P...Entendido.\\x02",
     "t4103.bin:27387": "#15A#6P¿Oh...?\\x05\\x02",
     "t4103.bin:27424": "#6P...Habrá sido mi imaginación, sí.\\x02",
-    "t4103.bin:13237": "#3PEl contratante#6R cliente# te espera.\\x01Tráelo rápido.\\x02",
-    "t4103.bin:26594": "#272F#6PNo sé qué ocurre,\\x01pero parece que tienes algún problema.\\x02\\x03#277FEn momentos así,\\x01mantener la calma hace que\\x01sea más difícil#2R complicado# que te descubran.\\x02\\x03Si quieres, te acompañaré\\x01hasta algún lugar seguro.\\x02"
+    "t4103.bin:13237": "#3PEl contratante#6R# te espera.\\x01Tráelo rápido.\\x02",
+    "t4103.bin:26594": "#272F#6PNo sé qué ocurre,\\x01pero parece que tienes algún problema.\\x02\\x03#277FEn momentos así,\\x01mantener la calma hace que\\x01sea más difícil#2R# que te descubran.\\x02\\x03Si quieres, te acompañaré\\x01hasta algún lugar seguro.\\x02"
   }
 }

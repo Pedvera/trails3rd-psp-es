@@ -63,6 +63,6 @@
     "t3119.bin:10709": "\\x07\\x02#1SElemento: Motor de combustión interna\\x01Máquina motriz que obtiene energía quemando combustible\\x01de forma explosiva en su interior. Tiene peor eficiencia\\x01económica que el motor orbment, con problemas de ruido y gases, por lo que casi no se produjo.\\x01\\x01«Unidad de motor de combustión interna»\\x01Cantidad: 1 unidad\\x01Responsable: jefe de mantenimiento Gustav\\x02",
     "t3119.bin:10944": "\\x07\\x02#1SElemento: Gasolina\\x01Producto obtenido al separar y refinar hidrocarburos\\x01líquidos de origen natural (petróleo). Se usa como\\x01combustible de motores de combustión interna y disolvente industrial.\\x01\\x01Reservas: 40 tanques medianos\\x01Lugar de almacenamiento: fábrica de producción de orbments\\x02",
     "t3119.bin:11146": "\\x07\\x02#1SElemento: Vehículo de transporte\\x01Vehículos de diversos tipos propulsados por un motor orbment.\\x01Como su marcha es incómoda y lenta, rara vez se usan para\\x01transportar pasajeros; su uso principal es el transporte de carga a corta y media distancia.\\x01\\x01«Orbment de propulsión para vehículo de transporte»\\x01Cantidad: desconocida\\x01Lugar de almacenamiento: entrada de carga de la fábrica subterránea\\x02",
-    "t3119.bin:3390": "#1455F#6P#3S¡Comienza el proyecto#5R proyecto# 《Overgear》!#2S\\x02"
+    "t3119.bin:3390": "#1455F#6P#3S¡Comienza el proyecto#5R# 《Overgear》!#2S\\x02"
   }
 }

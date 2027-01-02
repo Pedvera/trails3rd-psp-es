@@ -133,11 +133,11 @@
     "m7309.bin:12801": "\\x07\\x05¿Registrar 『Lanza Sagrada Ul』 como S-Break?\\x18\\x02",
     "m7309.bin:12887": "【Sí】\\x01【No】\\x01",
     "m7309.bin:22866": "【Guardar】\\x01【Continuar al siguiente episodio】\\x01",
-    "m7309.bin:13603": "\\x07\\x02#1157F#6PPerro#2R perro#...¡Bien!\\x02\\x03#1154F¿Crees que con un poder superficial\\x01podrás superar a este 《Rostro Pálido》...?\\x07\\x00\\x02",
-    "m7309.bin:2977": "#1933F#5PLa 《Puerta del Purgatorio》...\\x02\\x03#1936F『Dicha puerta es torcida#3R deforme# y firme.\\x01  Es el umbral que separa vivos y muertos...』\\x02",
-    "m7309.bin:13249": "#1065F#5PEsto es lo que mi 《Estigma》\\x01tenía originalmente como otra cara#2R faz#...\\x02\\x03#1063FUn aspecto luminoso que hasta ahora\\x01nunca había podido ver.\\x02",
-    "m7309.bin:4998": "#1844F#11PAh, seguramente sea así.\\x02\\x03#1843FEn ese sentido...\\x01ciertamente soy, como dices,\\x01ni más ni menos que un perro#2R perro#.\\x02\\x03#1076F...Y creía que con eso bastaba.\\x02",
-    "m7309.bin:6935": "\\x07\\x02#1155F#6PEn pocas palabras, tu 《Estigma》\\x01nació de la desesperación y la culpa.\\x02\\x03Entonces, basta con convertirte en un ser\\x01que no esté atado a emociones tan bajas.\\x02\\x03Es decir, en un 《Superhombre》 que pueda controlarse a sí mismo sin depender#2R apoyarse#\\x01en nada.\\x07\\x00\\x02",
-    "m7309.bin:4751": "\\x07\\x02#1151F#6PFufu, los del Ministerio de lo Sagrado\\x01hacen las cosas con mucho cuidado...\\x02\\x03#1154FProbablemente el guion quedó listo\\x01justo después de que manifestaras el 《Estigma》.\\x02\\x03El 《Poste de Sal》 y el 《Caballero Guardián》...\\x02\\x03#1150FCon estos dos, para no\\x01dejar escapar#2R escapar# a mí ni por casualidad...\\x07\\x00\\x02"
+    "m7309.bin:13603": "\\x07\\x02#1157F#6PPerro#2R#...¡Bien!\\x02\\x03#1154F¿Crees que con un poder superficial\\x01podrás superar a este 《Rostro Pálido》...?\\x07\\x00\\x02",
+    "m7309.bin:2977": "#1933F#5PLa 《Puerta del Purgatorio》...\\x02\\x03#1936F『Dicha puerta es torcida#3R# y firme.\\x01  Es el umbral que separa vivos y muertos...』\\x02",
+    "m7309.bin:13249": "#1065F#5PEsto es lo que mi 《Estigma》\\x01tenía originalmente como otra cara#2R#...\\x02\\x03#1063FUn aspecto luminoso que hasta ahora\\x01nunca había podido ver.\\x02",
+    "m7309.bin:4998": "#1844F#11PAh, seguramente sea así.\\x02\\x03#1843FEn ese sentido...\\x01ciertamente soy, como dices,\\x01ni más ni menos que un perro#2R#.\\x02\\x03#1076F...Y creía que con eso bastaba.\\x02",
+    "m7309.bin:6935": "\\x07\\x02#1155F#6PEn pocas palabras, tu 《Estigma》\\x01nació de la desesperación y la culpa.\\x02\\x03Entonces, basta con convertirte en un ser\\x01que no esté atado a emociones tan bajas.\\x02\\x03Es decir, en un 《Superhombre》 que pueda controlarse a sí mismo sin depender#2R#\\x01en nada.\\x07\\x00\\x02",
+    "m7309.bin:4751": "\\x07\\x02#1151F#6PFufu, los del Ministerio de lo Sagrado\\x01hacen las cosas con mucho cuidado...\\x02\\x03#1154FProbablemente el guion quedó listo\\x01justo después de que manifestaras el 《Estigma》.\\x02\\x03El 《Poste de Sal》 y el 《Caballero Guardián》...\\x02\\x03#1150FCon estos dos, para no\\x01dejar escapar#2R# a mí ni por casualidad...\\x07\\x00\\x02"
   }
 }
