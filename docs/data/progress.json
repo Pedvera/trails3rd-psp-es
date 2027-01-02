@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T06:57:01-03:00",
-  "updated_display": "02/01/2027 06:57 (-03:00)",
+  "updated_at": "2027-01-02T06:58:07-03:00",
+  "updated_display": "02/01/2027 06:58 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,9 +83,9 @@
     }
   ],
   "tables": {
-    "translated_strings": 4483,
+    "translated_strings": 4490,
     "started_tables": 30,
-    "completed_tables": 29,
+    "completed_tables": 30,
     "total_tables": 59,
     "pending_tables": 29,
     "tables": [
@@ -129,6 +129,13 @@
         "label": "Libro: Liberl News 4-7 y especial",
         "strings": 30,
         "total": 30,
+        "pct": 100.0
+      },
+      {
+        "file": "t_book09._dt",
+        "label": "Libro: Liberl News 8-11 y Jack el Apostador (entrega 1)",
+        "strings": 34,
+        "total": 34,
         "pct": 100.0
       },
       {
@@ -291,13 +298,6 @@
         "strings": 65,
         "total": 65,
         "pct": 100.0
-      },
-      {
-        "file": "t_book09._dt",
-        "label": "Libro: Liberl News 8-11 y Jack el Apostador (entrega 1)",
-        "strings": 27,
-        "total": 34,
-        "pct": 79.4
       }
     ]
   }
