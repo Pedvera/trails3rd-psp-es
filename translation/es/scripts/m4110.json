@@ -59,6 +59,8 @@
     "m4110.bin:7002": "\\x07\\x02#40WEn lugar del «Rey», el «Caballero Negro» anuncia──\\x01#500W \\x01#40W       Lo que sigue es la Arca Negra.\\x01#500W \\x01#40W       Acompañado de los vástagos de la aldea caída,\\x01      pueden tocar el disco de caracteres.\\x07\\x00\\x02",
     "m4110.bin:7246": "\\x07\\x02#40WEn lugar del «Rey», el «Caballero Negro» anuncia──\\x01#500W \\x01#40W       Lo que sigue es la Arca Negra.\\x01#500W \\x01#40W       Acompañado de los vástagos de la aldea caída,\\x01      pueden tocar el disco de caracteres.\\x07\\x00\\x02",
     "m4110.bin:7482": "\\x07\\x05El monumento de obsidiana no tiene nada grabado.\\x02",
-    "m4110.bin:8304": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "m4110.bin:8304": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m4110.bin:8122": "Se obtuvo: \\x1f�\\x02\\x07\\x00.\\x02",
+    "m4110.bin:8183": "El cofre contiene \\x1f�\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x02\\x07\\x00.\\x02"
   }
 }
