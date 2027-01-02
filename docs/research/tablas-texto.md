@@ -130,4 +130,4 @@ Estado `t_quiz02._dt`: `translation/es/tables/t_quiz02.json` con **162 cadenas**
 
 Estado `t_quiz03._dt`: `translation/es/tables/t_quiz03.json` con **186 cadenas** (lotes 1-3: tabla completa), 0 problemas; 0 textos JP restantes. Repack de prueba: 5.828 -> 7.643 bytes.
 
-Estado `t_quiz04._dt`: `translation/es/tables/t_quiz04.json` con **116 cadenas** (lotes 1-2: registros 0-23), 0 problemas; quedan 38 entradas. Repack de prueba: 6.597 -> 7.780 bytes.
+Estado `t_quiz04._dt`: `translation/es/tables/t_quiz04.json` con **154 cadenas** (lotes 1-3: tabla completa), 0 problemas; 0 textos JP restantes. Repack de prueba: 6.597 -> 8.186 bytes.
