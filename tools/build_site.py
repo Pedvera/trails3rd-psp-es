@@ -74,6 +74,7 @@ TABLES_META = {
     "t_book06._dt": {"total": 35, "label": "Libro: Carnelia (entregas 5-9)"},
     "t_book07._dt": {"total": 32, "label": "Libro: Carnelia (10-final) y Liberl News 1-3"},
     "t_book08._dt": {"total": 30, "label": "Libro: Liberl News 4-7 y especial"},
+    "t_book09._dt": {"total": 34, "label": "Libro: Liberl News 8-11 y Jack el Apostador (entrega 1)"},
 }
 def e(value) -> str:
     return html.escape(str(value), quote=True)

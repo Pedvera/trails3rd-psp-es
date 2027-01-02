@@ -1,0 +1,14 @@
+{
+  "file": "t_book09._dt",
+  "scope": "Book 9 (batch 1: entry 4 - Jack el Apostador entrega 1; 6 strings)",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft. Format t_book-v1; keys table:e<entry>:title and table:e<entry>:p<page>. Pages keep 12 content lines (\\x01) and original page-number line; layout controls preserved.",
+  "strings": {
+    "t_book09._dt:e4:title": "Jack el Apostador, 1.ª entrega",
+    "t_book09._dt:e4:p0": "\\x07\\x10Entrega 1: La muchacha\\x01\\x01――República de Calvard.\\x01En este país hay una ciudad que los inmigrantes\\x01llegados de Oriente construyeron a semejanza de su\\x01tierra natal, añorándola. Llamado «barrio\\x01oriental», siempre rebosa de vida y bullicio.\\x01\\x01La avenida la recorre un viejo autobús orbal;\\x01se alinean puestos de cocina oriental con especias\\x01y vendedores de voz viva reciben al viajero.\\x01Los rostros de la avenida son muy variados.\\x01　　　　　　　　　　 １／５",
+    "t_book09._dt:e4:p1": "Cruce de culturas de Oriente y Occidente――\\x01sin duda, es un lugar que hace honor a ese nombre.\\x01\\x01 En las afueras del norte de esa ciudad se alza\\x01una taberna destartalada. Antaño debió de tener\\x01un elegante estilo oriental, pero hoy sus paredes\\x01blancas se caen a trozos y todas las puertas\\x01encajan mal. Tal tienda, tales clientes.\\x01Era guarida de forajidos y matones.\\x01\\x01«Je, je... Qué pena, gano yo otra vez.»\\x01\\x01　　　　　　　　　　 ２／５",
+    "t_book09._dt:e4:p2": "Una voz ronca resuena en el local polvoriento.\\x01\\x01 Su dueño era Jack.\\x01Tendría treinta y pocos años, de complexión media,\\x01un hombre hecho y derecho. Su camisa de cuello,\\x01con el cuello ajado y mustio como un alga, era\\x01aun así su única prenda buena.\\x01En cambio, sus accesorios tenían todos un valor\\x01obvio a primera vista, impropios de él como sus\\x01ojos de brillo azulado. Comparado con los matones\\x01harapientos de alrededor, desentonaba un poco.\\x01\\x01　　　　　　　　　　 ３／５",
+    "t_book09._dt:e4:p3": "Jack siempre jugaba aquí contra forajidos,\\x01bebía, a veces se peleaba y volvía a beber;\\x01así pasaba los días.\\x01\\x01 Hoy también ocupaba su sitio en la taberna,\\x01bebiendo desde primera hora de la tarde.\\x01Como siempre...\\x01Otro día igual al de ayer iba a empezar.\\x01\\x01――Esa tarde familiar.\\x01La puerta sonó como un lamento\\x01y trajo a la taberna un nuevo cliente.\\x01　　　　　　　　　　 ４／５",
+    "t_book09._dt:e4:p4": "\\x01Quien entró era... una muchacha desconocida.\\x01\\x01\\x01\\x01\\x01\\x01\\x01\\x01\\x01\\x01\\x01　　　　　　　　　　 ５／５"
+  }
+}
