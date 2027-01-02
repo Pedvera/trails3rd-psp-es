@@ -14,6 +14,10 @@
     "m3110.bin:1517": "Se obtuvo: \\x1f\\x01\\x02\\x07\\x00.\\x02",
     "m3110.bin:1578": "El cofre contiene \\x1f\\x01\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x01\\x02\\x07\\x00.\\x02",
     "m3110.bin:1699": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "m3110.bin:2013": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "m3110.bin:2013": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3110.bin:1203": "Se obtuvo: \\x1f､\\x01\\x07\\x00.\\x02",
+    "m3110.bin:1264": "El cofre contiene \\x1f､\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f､\\x01\\x07\\x00.\\x02",
+    "m3110.bin:1831": "Se obtuvo: \\x1f�\\x02\\x07\\x00.\\x02",
+    "m3110.bin:1892": "El cofre contiene \\x1f�\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x02\\x07\\x00.\\x02"
   }
 }
