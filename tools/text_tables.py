@@ -520,11 +520,103 @@ def rebuild_t_magic(data: bytes, parsed: dict, translations: dict[str, str]) -> 
     require(len(result) <= 0xFFFF, "t_magic: rebuilt file exceeds 16-bit pointer range")
     return result
 
+
+def parse_t_ittxt2(data: bytes, table: str = "t_ittxt2._dt") -> dict:
+    """Equipment table with fixed 8-byte record header.
+
+    Layout: top-level u16 pointer table to records; each record is
+    4-byte item ID + 4-byte raw control/icon prefix (may contain NUL bytes)
+    + NUL-terminated name + NUL-terminated description.  The 8-byte header is
+    kept raw and only the visible CP932 strings are translated.
+    """
+    require(len(data) >= 4, "t_ittxt2: file too short")
+    first_ptr = struct.unpack_from("<H", data, 0)[0]
+    require(first_ptr >= 2 and first_ptr % 2 == 0 and first_ptr <= len(data),
+            "t_ittxt2: invalid first pointer")
+    count = first_ptr // 2
+    ptrs = [struct.unpack_from("<H", data, 2 * i)[0] for i in range(count)]
+    require(all(p >= first_ptr and p + 8 <= len(data) for p in ptrs), "t_ittxt2: record pointer out of range")
+    require(len(set(ptrs)) == count, "t_ittxt2: duplicate record pointers")
+
+    order = sorted(range(count), key=lambda i: ptrs[i])
+    records: list[dict] = []
+    entries: list[dict] = []
+    for k, idx in enumerate(order):
+        start = ptrs[idx]
+        end = ptrs[order[k + 1]] if k + 1 < count else len(data)
+        require(start + 8 <= end, f"t_ittxt2: record {idx} too short")
+        header = data[start:start + 8]
+        name_off = start + 8
+        name_end = data.find(b"\0", name_off, end)
+        require(name_end >= 0, f"t_ittxt2: record {idx} unterminated name")
+        desc_off = name_end + 1
+        desc_end = data.find(b"\0", desc_off, end)
+        require(desc_end >= 0, f"t_ittxt2: record {idx} unterminated description")
+        require(desc_end + 1 == end, f"t_ittxt2: record {idx} unexpected trailing bytes")
+        name_raw = data[name_off:name_end]
+        desc_raw = data[desc_off:desc_end]
+        name_text = name_raw.decode("cp932", "replace")
+        desc_text = desc_raw.decode("cp932", "replace")
+        rec_meta = {
+            "index": idx,
+            "start": start,
+            "end": end,
+            "header": header,
+            "name_raw": name_raw,
+            "desc_raw": desc_raw,
+        }
+        if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", name_text):
+            key = f"{table}:r{idx}:name"
+            rec_meta["name_key"] = key
+            entries.append({"key": key, "offset": start, "kind": "name", "text": name_text})
+        if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", desc_text):
+            key = f"{table}:r{idx}:desc"
+            rec_meta["desc_key"] = key
+            entries.append({"key": key, "offset": start, "kind": "description", "text": desc_text})
+        records.append(rec_meta)
+
+    return {
+        "table": table,
+        "format": "t_ittxt2-v2",
+        "entries": entries,
+        "layout": {
+            "header_end": first_ptr,
+            "header": data[:first_ptr],
+            "records": records,
+        },
+    }
+
+
+def rebuild_t_ittxt2(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"t_ittxt2: unknown translation keys: {unknown[:5]}")
+
+    header = bytearray(layout["header"])
+    body = bytearray()
+    for rec in layout["records"]:
+        start = layout["header_end"] + len(body)
+        require(start <= 0xFFFF, "t_ittxt2: record offset overflow")
+        struct.pack_into("<H", header, 2 * rec["index"], start)
+        name_raw = rec["name_raw"]
+        desc_raw = rec["desc_raw"]
+        if "name_key" in rec and rec["name_key"] in translations:
+            name_raw = encode_es_text(translations[rec["name_key"]])
+        if "desc_key" in rec and rec["desc_key"] in translations:
+            desc_raw = encode_es_text(translations[rec["desc_key"]])
+        body += rec["header"] + name_raw + b"\0" + desc_raw + b"\0"
+    result = bytes(header) + bytes(body)
+    require(len(result) <= 0xFFFF, "t_ittxt2: rebuilt file exceeds 16-bit pointer range")
+    return result
+
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
-    if table in ("t_cook2._dt", "t_ittxt2._dt"):
+    if table == "t_cook2._dt":
         return parse_t_cook2(data, table)
+    if table == "t_ittxt2._dt":
+        return parse_t_ittxt2(data, table)
     if table == "t_ittxt._dt":
         return parse_t_ittxt(data, table)
     if table == "t_magic._dt":
@@ -536,8 +628,10 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
     parsed = parse_table(table, data)
     if table == "t_fish._dt":
         return rebuild_t_fish(data, parsed, translations)
-    if table in ("t_cook2._dt", "t_ittxt2._dt"):
+    if table == "t_cook2._dt":
         return rebuild_t_cook2(data, parsed, translations)
+    if table == "t_ittxt2._dt":
+        return rebuild_t_ittxt2(data, parsed, translations)
     if table == "t_ittxt._dt":
         return rebuild_t_ittxt(data, parsed, translations)
     if table == "t_magic._dt":

@@ -1,8 +1,8 @@
 {
   "file": "t_ittxt2._dt",
-  "scope": "Weapon and equipment text (all 387/388 real entries translated; only r328:name pending prefix ambiguity)",
+  "scope": "Weapon and equipment text (all 388/388 real entries translated)",
   "status": "ai_draft_pending_human_review",
-  "notes": "Spanish neutral draft translated directly from Japanese. Icon/control prefixes of names preserved as raw bytes by the tool; stat headers and literal \\n line breaks preserved. Keys are table:r<record>:name/desc.",
+  "notes": "Spanish neutral draft translated directly from Japanese. Record layout: 4-byte item ID + 4-byte raw control/icon prefix (fixed 8-byte header, prefix may contain NUL bytes) + name\\0description\\0. Stat headers and literal \\n line breaks preserved. Keys are table:r<record>:name/desc.",
   "strings": {
     "t_ittxt2._dt:r0:name": "Arma de práctica",
     "t_ittxt2._dt:r0:desc": "No esperes mucho ataque, pero ¿mejor que nada?",
@@ -390,6 +390,7 @@
     "t_ittxt2._dt:r634:name": "Jörmungandr",
     "t_ittxt2._dt:r634:desc": "【DEF+1600 ADF+300 SPD-5 DEX+50 AGL-50 MOV-1】\\n　Búnker móvil para artilleros usado en la gran guerra antigua.",
     "t_ittxt2._dt:r635:name": "Aura de Gabriel",
-    "t_ittxt2._dt:r635:desc": "【DEF+1100 ATS+25 ADF+25 Solo mujeres】\\n　Ropa milagrosa que aparece en las Escrituras. Otorga la protección de un poder mágico desbordante."
+    "t_ittxt2._dt:r635:desc": "【DEF+1100 ATS+25 ADF+25 Solo mujeres】\\n　Ropa milagrosa que aparece en las Escrituras. Otorga la protección de un poder mágico desbordante.",
+    "t_ittxt2._dt:r328:name": "Tetramonstruo"
   }
 }

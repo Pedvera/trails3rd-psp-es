@@ -53,9 +53,9 @@ Estado: `translation/es/tables/t_cook2.json` con **123 cadenas** (todas las entr
 
 ## `t_ittxt2._dt` — formato de registros (`records-v1`)
 
-Tamaño original: **37.036 bytes**. Cabecera de **651 punteros u16** (1.302 bytes) a registros de longitud variable; cada registro termina en `nombre\0descripción\0`. Comparte el parser/repacker de `t_cook2._dt`: `t_ittxt2._dt` usa el mismo formato de registros con nombre+descripción al final y prefijos de icono/control en el nombre. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **388** (189 nombres con texto japonés + 199 descripciones; el resto son registros dummy `NON_ITEM`/`NO_ITEM`). Los nombres llevan un prefijo fijo de 4 bytes de icono/control que el handler conserva como bytes crudos.
+Tamaño original: **37.036 bytes**. Cabecera de **651 punteros u16** (1.302 bytes) a registros de longitud variable. Cada registro tiene una **cabecera fija de 8 bytes** formada por 4 bytes de ID de objeto + 4 bytes de prefijo de icono/control (que pueden contener bytes NUL) y a continuación `nombre\0descripción\0` en CP932. El parser/repacker propio `t_ittxt2-v2` conserva la cabecera de 8 bytes cruda y recalcula solo los punteros superiores; `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **388** (189 nombres con texto japonés + 199 descripciones; el resto son registros dummy `NON_ITEM`/`NO_ITEM`). Nota: la versión anterior del parser localizaba el prefijo con `rfind` de NUL y fallaba con prefijos que contenían NUL (`r142:name`, `r328:name`); el parser v2 usa la cabecera fija de 8 bytes.
 
-Estado: `translation/es/tables/t_ittxt2.json` con **387 cadenas** (lotes 1-7), 0 problemas; queda solo `r328:name` (prefijo de icono de 3 bytes, ambiguo con el inicio del nombre), sin traducir y documentado para revisión.
+Estado: `translation/es/tables/t_ittxt2.json` con **388 cadenas** (lotes 1-8: tabla completa), `ai_draft_pending_human_review`, 0 problemas. Repack de prueba: 37.036 -> 41.378 bytes.
 
 ## `t_ittxt._dt` — formato de registros con punteros internos (`t_ittxt-v1`)
 

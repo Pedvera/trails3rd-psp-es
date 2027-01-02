@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T02:41:15-03:00",
-  "updated_display": "02/01/2027 02:41 (-03:00)",
+  "updated_at": "2027-01-02T02:44:29-03:00",
+  "updated_display": "02/01/2027 02:44 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,9 +83,9 @@
     }
   ],
   "tables": {
-    "translated_strings": 1808,
+    "translated_strings": 1809,
     "started_tables": 5,
-    "completed_tables": 3,
+    "completed_tables": 4,
     "total_tables": 59,
     "pending_tables": 54,
     "tables": [
@@ -113,9 +113,9 @@
       {
         "file": "t_ittxt2._dt",
         "label": "Armas y equipo",
-        "strings": 387,
+        "strings": 388,
         "total": 388,
-        "pct": 99.7
+        "pct": 100.0
       },
       {
         "file": "t_magic._dt",
