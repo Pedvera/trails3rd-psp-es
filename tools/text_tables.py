@@ -3,7 +3,7 @@
 
 The table handlers keep all binary data untouched and only replace the
 NUL-terminated strings that are referenced by the file's pointer tables.
-Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt, t_quest._dt and t_memo._dt.
+Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt, t_quest._dt, t_memo._dt and t_chain._dt.
 """
 from __future__ import annotations
 
@@ -947,6 +947,118 @@ def rebuild_t_memo(data: bytes, parsed: dict, translations: dict[str, str]) -> b
     require(len(result) <= 0xFFFF, "t_memo: rebuilt file exceeds 16-bit pointer range")
     return result
 
+
+def _parse_chain_block(data: bytes, start: int, end: int) -> list[dict]:
+    recs: list[dict] = []
+    pos = start
+    while pos < end:
+        require(pos + 8 <= end, "t_chain: truncated record")
+        header = data[pos:pos + 8]
+        str_start = pos + 8
+        str_end = data.find(b"\0", str_start, end)
+        require(str_end >= 0, "t_chain: unterminated string")
+        raw = data[str_start:str_end]
+        recs.append({
+            "start": pos,
+            "end": str_end + 1,
+            "header": header,
+            "raw": raw,
+            "text": raw.decode("cp932", "replace"),
+        })
+        pos = str_end + 1
+    require(pos == end, "t_chain: block does not end on record boundary")
+    return recs
+
+
+def parse_t_chain(data: bytes, table: str = "t_chain._dt") -> dict:
+    """Battle/chain voice phrases.
+
+    Layout: 0x38-byte header, then 40 u64 pointers (0x38..0x178), 40 records
+    (8-byte raw header + NUL string), a second table of 20 u16 pointers
+    (address stored in header u16 at offset 6), and 20 further records.
+    """
+    require(len(data) >= 0x178, "t_chain: file too short")
+    table1_start = struct.unpack_from("<H", data, 4)[0]
+    require(table1_start == 0x38, "t_chain: unexpected table1 offset")
+    table2_start = struct.unpack_from("<H", data, 6)[0]
+    require(0x178 <= table2_start < len(data), "t_chain: invalid table2 offset")
+    t1 = [struct.unpack_from("<II", data, table1_start + 8 * i) for i in range(40)]
+    require(all(hi == 0 for _, hi in t1), "t_chain: unexpected high pointer bits")
+    ptr1 = [lo for lo, _ in t1]
+    first2 = struct.unpack_from("<H", data, table2_start)[0]
+    require((first2 - table2_start) % 2 == 0, "t_chain: misaligned table2")
+    count2 = (first2 - table2_start) // 2
+    ptr2 = [struct.unpack_from("<H", data, table2_start + 2 * i)[0] for i in range(count2)]
+    require(ptr1[0] == 0x178, "t_chain: block1 start mismatch")
+    block1 = _parse_chain_block(data, 0x178, table2_start)
+    block2 = _parse_chain_block(data, first2, len(data))
+    require(len(block1) == 40 and len(block2) == count2, "t_chain: record count mismatch")
+    require(set(ptr1) == {r["start"] for r in block1}, "t_chain: table1 does not match block1")
+    require(set(ptr2) == {r["start"] for r in block2}, "t_chain: table2 does not match block2")
+
+    entries: list[dict] = []
+    for block in (block1, block2):
+        for rec in block:
+            if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", rec["text"]):
+                key = f"{table}:{rec['start']}"
+                rec["key"] = key
+                entries.append({"key": key, "offset": rec["start"], "kind": "phrase", "text": rec["text"]})
+
+    return {
+        "table": table,
+        "format": "t_chain-v1",
+        "entries": entries,
+        "layout": {
+            "header": data[:0x38],
+            "table1_start": table1_start,
+            "table2_start": table2_start,
+            "ptr1": ptr1,
+            "ptr2": ptr2,
+            "block1": block1,
+            "block2": block2,
+        },
+    }
+
+
+def rebuild_t_chain(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"t_chain: unknown translation keys: {unknown[:5]}")
+
+    def emit_block(block: list[dict], start: int, body: bytearray) -> dict[int, int]:
+        mapping: dict[int, int] = {}
+        for rec in block:
+            new_start = start + len(body)
+            require(new_start <= 0xFFFF, "t_chain: record offset overflow")
+            mapping[rec["start"]] = new_start
+            raw = rec["raw"]
+            if "key" in rec and rec["key"] in translations:
+                raw = encode_es_text(translations[rec["key"]])
+            body += rec["header"] + raw + b"\0"
+        return mapping
+
+    body1 = bytearray()
+    map1 = emit_block(layout["block1"], layout["table1_start"] + 40 * 8, body1)
+    new_table1_start = layout["table1_start"]
+    new_table2_start = new_table1_start + 40 * 8 + len(body1)
+    require(new_table2_start <= 0xFFFF, "t_chain: table2 offset overflow")
+    body2 = bytearray()
+    map2 = emit_block(layout["block2"], new_table2_start + len(layout["block2"]) * 2, body2)
+    require(new_table2_start + len(layout["block2"]) * 2 + len(body2) <= 0xFFFF, "t_chain: file overflow")
+
+    header = bytearray(layout["header"])
+    struct.pack_into("<H", header, 6, new_table2_start)
+    table1 = bytearray()
+    for old_ptr in layout["ptr1"]:
+        table1 += struct.pack("<II", map1[old_ptr], 0)
+    table2 = bytearray()
+    for old_ptr in layout["ptr2"]:
+        table2 += struct.pack("<H", map2[old_ptr])
+    result = bytes(header) + bytes(table1) + bytes(body1) + bytes(table2) + bytes(body2)
+    require(len(result) <= 0xFFFF, "t_chain: rebuilt file exceeds 16-bit pointer range")
+    return result
+
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
@@ -966,6 +1078,8 @@ def parse_table(table: str, data: bytes) -> dict:
         return parse_t_quest(data, table)
     if table == "t_memo._dt":
         return parse_t_memo(data, table)
+    if table == "t_chain._dt":
+        return parse_t_chain(data, table)
     raise TableError(f"unsupported table: {table}")
 
 
@@ -989,6 +1103,8 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
         return rebuild_t_quest(data, parsed, translations)
     if table == "t_memo._dt":
         return rebuild_t_memo(data, parsed, translations)
+    if table == "t_chain._dt":
+        return rebuild_t_chain(data, parsed, translations)
     raise TableError(f"unsupported table: {table}")
 
 

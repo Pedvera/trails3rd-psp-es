@@ -95,3 +95,9 @@ Tamaño original: **1.858 bytes**. Cabecera de **93 punteros u16** little-endian
 
 Estado: `translation/es/tables/t_memo.json` con **68 cadenas** (tabla completa), `ai_draft_pending_human_review`, 0 problemas. Repack de prueba: 1.858 -> 2.295 bytes; 0 etiquetas japonesas restantes.
 
+## `t_chain._dt` — frases de combate/cadena (`t_chain-v1`)
+
+Tamaño original: **1.667 bytes**. Cabecera de **0x38 bytes**; le sigue una tabla de **40 punteros u64** (u32 + 4 bytes en cero) en `0x38..0x178` y **40 registros** contiguos de `cabecera cruda de 8 bytes + frase CP932 terminada en NUL`. La cabecera contiene en `+6` un u16 con la dirección de una segunda tabla de **20 punteros u16**, seguida de **20 registros** más con el mismo formato. El orden de los punteros no coincide con el orden físico de los registros. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **59** frases japonesas (un registro `ＯＫ！` se mantiene crudo). El repack recalcula ambas tablas, el puntero de cabecera `+6` y conserva las cabeceras de 8 bytes.
+
+Estado: `translation/es/tables/t_chain.json` con **59 cadenas** (tabla completa), `ai_draft_pending_human_review`, 0 problemas. Repack de prueba: 1.667 -> 1.653 bytes; 0 frases japonesas restantes.
+
