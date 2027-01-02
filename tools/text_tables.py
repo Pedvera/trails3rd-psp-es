@@ -3,7 +3,7 @@
 
 The table handlers keep all binary data untouched and only replace the
 NUL-terminated strings that are referenced by the file's pointer tables.
-Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt and t_world2._dt.
+Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt and t_quest._dt.
 """
 from __future__ import annotations
 
@@ -780,6 +780,107 @@ def rebuild_t_world2(data: bytes, parsed: dict, translations: dict[str, str]) ->
     require(len(result) <= 0xFFFF, "t_world2: rebuilt file exceeds 16-bit pointer range")
     return result
 
+
+def parse_t_quest(data: bytes, table: str = "t_quest._dt") -> dict:
+    """Quest/door index records.
+
+    Top-level u16 pointer table to records.  Each record: 0x12-byte raw header
+    + 18 absolute u16 pointers to text fragments/strings stored after the
+    table.  Most targets are NUL-terminated CP932 strings; some are short raw
+    prefix fragments without NUL (e.g. a leading space shared with the next
+    string).  Rebuilding preserves fragment order and updates every pointer.
+    """
+    require(len(data) >= 4, "t_quest: file too short")
+    first_ptr = struct.unpack_from("<H", data, 0)[0]
+    require(first_ptr >= 2 and first_ptr % 2 == 0 and first_ptr <= len(data),
+            "t_quest: invalid first pointer")
+    count = first_ptr // 2
+    ptrs = [struct.unpack_from("<H", data, 2 * i)[0] for i in range(count)]
+    require(all(ptrs[i] < ptrs[i + 1] for i in range(count - 1)), "t_quest: pointers not increasing")
+    require(ptrs[0] == first_ptr and ptrs[-1] < len(data), "t_quest: pointer table mismatch")
+
+    records: list[dict] = []
+    entries: list[dict] = []
+    for idx, start in enumerate(ptrs):
+        end = ptrs[idx + 1] if idx + 1 < count else len(data)
+        require(start + 0x36 <= end, f"t_quest: record {idx} too short")
+        header = data[start:start + 0x12]
+        slots = [struct.unpack_from("<H", data, start + 0x12 + 2 * j)[0] for j in range(18)]
+        require(all(start + 0x36 <= v < end for v in slots), f"t_quest: record {idx} slot out of range")
+        targets = sorted(set(slots))
+        require(targets[0] == start + 0x36, f"t_quest: record {idx} unexpected text start")
+        atoms: list[dict] = []
+        for k, t in enumerate(targets):
+            nt = targets[k + 1] if k + 1 < len(targets) else end
+            seg = data[t:nt]
+            if seg.endswith(b"\0"):
+                raw = seg[:-1]
+                text = raw.decode("cp932", "replace")
+                atom = {"start": t, "raw": raw, "terminated": True}
+                if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", text):
+                    key = f"{table}:{t}"
+                    atom["key"] = key
+                    entries.append({"key": key, "offset": t, "kind": "text", "text": text})
+            else:
+                require(b"\0" not in seg, f"t_quest: record {idx} malformed fragment")
+                atom = {"start": t, "raw": seg, "terminated": False}
+            atoms.append(atom)
+        records.append({
+            "index": idx,
+            "start": start,
+            "end": end,
+            "header": header,
+            "slots": slots,
+            "atoms": atoms,
+        })
+
+    return {
+        "table": table,
+        "format": "t_quest-v1",
+        "entries": entries,
+        "layout": {
+            "header_end": first_ptr,
+            "header": data[:first_ptr],
+            "records": records,
+        },
+    }
+
+
+def rebuild_t_quest(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"t_quest: unknown translation keys: {unknown[:5]}")
+
+    outer = bytearray(layout["header"])
+    body = bytearray()
+    for rec in layout["records"]:
+        new_start = layout["header_end"] + len(body)
+        require(new_start <= 0xFFFF, "t_quest: record offset overflow")
+        struct.pack_into("<H", outer, 2 * rec["index"], new_start)
+        rec_body = bytearray(rec["header"]) + bytearray(0x24)
+        base = new_start + 0x12 + 0x24
+        new_starts: dict[int, int] = {}
+        atom_blob = bytearray()
+        for atom in rec["atoms"]:
+            new_t = base + len(atom_blob)
+            require(new_t <= 0xFFFF, "t_quest: text offset overflow")
+            new_starts[atom["start"]] = new_t
+            if atom["terminated"]:
+                raw = atom["raw"]
+                if "key" in atom and atom["key"] in translations:
+                    raw = encode_es_text(translations[atom["key"]])
+                atom_blob += raw + b"\0"
+            else:
+                atom_blob += atom["raw"]
+        require(base + len(atom_blob) <= 0xFFFF, "t_quest: record text overflow")
+        for j, old_ptr in enumerate(rec["slots"]):
+            struct.pack_into("<H", rec_body, 0x12 + 2 * j, new_starts[old_ptr])
+        body += rec_body + atom_blob
+    result = bytes(outer) + bytes(body)
+    require(len(result) <= 0xFFFF, "t_quest: rebuilt file exceeds 16-bit pointer range")
+    return result
+
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
@@ -795,6 +896,8 @@ def parse_table(table: str, data: bytes) -> dict:
         return parse_t_name(data, table)
     if table == "t_world2._dt":
         return parse_t_world2(data, table)
+    if table == "t_quest._dt":
+        return parse_t_quest(data, table)
     raise TableError(f"unsupported table: {table}")
 
 
@@ -814,6 +917,8 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
         return rebuild_t_name(data, parsed, translations)
     if table == "t_world2._dt":
         return rebuild_t_world2(data, parsed, translations)
+    if table == "t_quest._dt":
+        return rebuild_t_quest(data, parsed, translations)
     raise TableError(f"unsupported table: {table}")
 
 
