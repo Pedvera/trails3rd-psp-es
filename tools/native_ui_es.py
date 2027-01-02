@@ -45,6 +45,15 @@ UI_ES = {
     "0x26353d": "Vi", "0x263540": "Tm", "0x263543": "Es", "0x263546": "Il",
     # --- equip / quartz ---
     "0x260bb8": "Quitar equipo.",
+    "0x260bcc": "[Atrib.:#%dI%s Valor:",
+    "0x260bf0": "Ning.]\n",
+    "0x260bec": "]\n",
+    "0x260bf8": "[#%dI%s: ",
+    "0x260c04": "]",
+    "0x2658c8": "Quitar cuarzo",
+    "0x26cfcc": "Quitar cuarzo",
+    "0x259368": "Quitar cuarzos",
+    "0x25937c": "Cambiar cuarzos",
     "0x260c08": "Puede colocar cuarzos.",
     "0x260c24": "Puede equipar armas.",
     "0x260c3c": "Puede equipar ropa.",
@@ -132,9 +141,11 @@ def patch_boot(boot: bytes) -> bytes:
         if f is not None:
             a, b = f["psp_start"], f["psp_end"]
         else:
-            # extra 3-byte element slots
-            if 0x263534 <= off <= 0x263546 and off % 3 == 2:
-                a, b = off, off + 3
+            extra = {0x263534:3, 0x263537:3, 0x26353a:3, 0x26353d:3,
+                     0x263540:3, 0x263543:3, 0x263546:3,
+                     0x260bec:4, 0x260bf8:12, 0x260c04:3}
+            if off in extra:
+                a, b = off, off + extra[off]
             else:
                 raise ValueError(f"offset {off_s} not in native-ui recipe")
         payload = text.encode("ascii")
