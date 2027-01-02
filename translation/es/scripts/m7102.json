@@ -35,6 +35,11 @@
     "m7102.bin:9781": "\\x07\\x05El cofre está vacío.\\x02",
     "m7102.bin:9906": "Se obtuvo: \\x1fi\\x01\\x07\\x00.\\x02",
     "m7102.bin:9967": "El cofre contiene \\x1fi\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fi\\x01\\x07\\x00.\\x02",
-    "m7102.bin:10088": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "m7102.bin:10088": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m7102.bin:4438": "#176F#6P...Como de costumbre,\\x01no parece un simple monstruo.\\x02\\x03#178FComo en los cuentos populares,\\x01un duendecillo#5R gremlin# que engaña a la gente...\\x02\\x03Quizá sea algo de ese estilo.\\x02",
+    "m7102.bin:4606": "#272F#6P...Como de costumbre,\\x01no parece un simple monstruo.\\x02\\x03#270FComo en los cuentos populares,\\x01un duendecillo#5R gremlin# que engaña a la gente...\\x02\\x03Quizá sea algo de ese estilo.\\x02",
+    "m7102.bin:4948": "#416F#6PNo sé...\\x01pero no parece un simple monstruo.\\x02\\x03#212FComo en los cuentos,\\x01un duendecillo#5R gremlin# travieso...\\x02\\x03Puede que sea algo así.\\x02",
+    "m7102.bin:4264": "#1505F#6P...Como de costumbre,\\x01no parece un simple monstruo.\\x02\\x03#1502FComo en los cuentos,\\x01un duendecillo#5R gremlin# travieso...\\x02\\x03Quizá sea algo de ese estilo.\\x02",
+    "m7102.bin:4774": "#1167F#6PComo esperaba...\\x01no parece un simple monstruo.\\x02\\x03#1162FComo en los cuentos,\\x01un duendecillo#5R gremlin# travieso...\\x02\\x03Quizá sea algo de ese estilo.\\x02"
   }
 }
