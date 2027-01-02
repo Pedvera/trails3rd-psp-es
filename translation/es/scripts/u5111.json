@@ -28,6 +28,14 @@
     "u5111.bin:1507": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "u5111.bin:1821": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "u5111.bin:2089": "\\x07\\x05El cofre está vacío.\\x02",
-    "u5111.bin:1011": "Se obtuvo: \\x1fﾙ\\x02\\x07\\x00.\\x02"
+    "u5111.bin:1011": "Se obtuvo: \\x1fﾙ\\x02\\x07\\x00.\\x02",
+    "u5111.bin:1072": "El cofre contiene \\x1fﾙ\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fﾙ\\x02\\x07\\x00.\\x02",
+    "u5111.bin:1325": "Se obtuvo: \\x1f�\\x02\\x07\\x00.\\x02",
+    "u5111.bin:1386": "El cofre contiene \\x1f�\\x02\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x02\\x07\\x00.\\x02",
+    "u5111.bin:1639": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u5111.bin:1700": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "u5111.bin:1944": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "u5111.bin:1993": "Contenía un trozo de papel con la receta de \\x1f�\\x01\\x07\\x00.\\x02",
+    "u5111.bin:2045": "Se aprendió la receta de \\x1f�\\x01\\x07\\x00.\\x02"
   }
 }
