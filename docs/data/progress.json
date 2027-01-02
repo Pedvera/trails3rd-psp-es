@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T05:14:57-03:00",
-  "updated_display": "02/01/2027 05:14 (-03:00)",
+  "updated_at": "2027-01-02T05:17:48-03:00",
+  "updated_display": "02/01/2027 05:17 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,9 +83,9 @@
     }
   ],
   "tables": {
-    "translated_strings": 4242,
+    "translated_strings": 4249,
     "started_tables": 23,
-    "completed_tables": 22,
+    "completed_tables": 23,
     "total_tables": 59,
     "pending_tables": 36,
     "tables": [
@@ -94,6 +94,13 @@
         "label": "Selección de personajes",
         "strings": 16,
         "total": 16,
+        "pct": 100.0
+      },
+      {
+        "file": "t_book04._dt",
+        "label": "Libro: óptica cristalina, idioma gatuno y ecología",
+        "strings": 27,
+        "total": 27,
         "pct": 100.0
       },
       {
@@ -242,13 +249,6 @@
         "strings": 65,
         "total": 65,
         "pct": 100.0
-      },
-      {
-        "file": "t_book04._dt",
-        "label": "Libro: óptica cristalina, idioma gatuno y ecología",
-        "strings": 20,
-        "total": 27,
-        "pct": 74.1
       }
     ]
   }
