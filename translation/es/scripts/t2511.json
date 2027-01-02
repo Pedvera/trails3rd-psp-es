@@ -264,6 +264,7 @@
     "t2511.bin:25331": "#047F(Parece que alguien se está cambiando.)\\x02\\x03#040F(...Mejor volvamos más tarde.)\\x02",
     "t2511.bin:25591": "#047F(Parece que ahora no se puede entrar.)\\x02\\x03#040F(...Mejor volvamos más tarde.)\\x02",
     "t2511.bin:25702": "#047F(Parece que alguien se está cambiando.)\\x02\\x03#040F(...Mejor volvamos más tarde.)\\x02",
-    "t2511.bin:25520": "\u0007\u0005　　　\u0001　　EN\u0001　　CUR-\u0001　　SO\u0001　　...\u0001　　　\u0002"
+    "t2511.bin:25520": "\u0007\u0005　　　\u0001　　EN\u0001　　CUR-\u0001　　SO\u0001　　...\u0001　　　\u0002",
+    "t2511.bin:25231": "Se obtuvo: \\x1fZ\\x03\\x07\\x00.\\x02"
   }
 }

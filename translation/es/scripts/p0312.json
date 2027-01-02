@@ -24,6 +24,8 @@
     "p0312.bin:3159": "\\x07\\x02#1SYa está desbloqueada.\\x02",
     "p0312.bin:3450": "\\x07\\x05　　　 Sala de máquinas\\x01※Prohibido el paso a personas no autorizadas\\x02",
     "p0312.bin:747": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "p0312.bin:913": "\\x07\\x05El cofre está vacío.\\x02"
+    "p0312.bin:913": "\\x07\\x05El cofre está vacío.\\x02",
+    "p0312.bin:565": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
+    "p0312.bin:626": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02"
   }
 }
