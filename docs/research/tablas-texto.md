@@ -123,5 +123,5 @@ Estado: `translation/es/tables/psele.json` con **16 cadenas** (tabla completa), 
 
 Los cuatro archivos (`t_quiz01..04._dt`, ~5,7-6,6 KB cada uno) comparten formato: cabecera de **32 punteros u16** little-endian a registros. Cada registro ocupa una cabecera cruda de **4 bytes** + **6 punteros u16 internos** + 6 cadenas CP932 contiguas terminadas en NUL: pregunta, 4 opciones de respuesta y explicación. `roundtrip` sin traducciones es byte-idéntico en los cuatro archivos. Entradas extraídas: 192 ranuras por archivo, con 190/162/186/154 cadenas japonesas respectivamente (692 en total).
 
-Estado: `translation/es/tables/t_quiz01.json` con **60 cadenas** (lote 1: registros 0-9), `ai_draft_pending_human_review`, 0 problemas; quedan 130 entradas de `t_quiz01` (y los otros tres quiz completos). Repack de prueba: 5.702 -> 6.039 bytes.
+Estado: `translation/es/tables/t_quiz01.json` con **120 cadenas** (lotes 1-2: registros 0-19), `ai_draft_pending_human_review`, 0 problemas; quedan 70 entradas de `t_quiz01` (y los otros tres quiz completos). Repack de prueba: 5.702 -> 6.571 bytes.
 
