@@ -72,7 +72,9 @@ def encode_es_text(value: str) -> bytes:
         if ord(ch) < 128:
             out.append(ord(ch))
             continue
-        rep = FOLD.get(ch)
+        rep = PLACE.get(ch)
+        if rep is None:
+            rep = FOLD.get(ch)
         if rep is not None:
             out += rep.encode("ascii")
             continue
