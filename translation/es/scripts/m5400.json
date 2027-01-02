@@ -116,6 +116,7 @@
     "m5400.bin:3048": "\\x07\\x05El cofre está vacío.\\x02",
     "m5400.bin:3209": "\\x07\\x05El cofre está vacío.\\x02",
     "m5400.bin:3516": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "m5400.bin:15245": "Se obtuvo: \\x1f7\\x03\\x07\\x00.\\x02"
+    "m5400.bin:15245": "Se obtuvo: \\x1f7\\x03\\x07\\x00.\\x02",
+    "m5400.bin:6164": "#1222F#6P...Hum, así es.\\x02\\x03Parece que este lugar también,\\x01como la capital, imita uno real...\\x02\\x03#1223FDe repente nos rodearon máquinas de patrulla#6R Vögel#\\x01y nos lanzaron descargas...\\x02\\x03Cuando desperté, estaba aquí dentro...\\x02"
   }
 }
