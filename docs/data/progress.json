@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T07:29:44-03:00",
-  "updated_display": "02/01/2027 07:29 (-03:00)",
+  "updated_at": "2027-01-02T07:32:49-03:00",
+  "updated_display": "02/01/2027 07:32 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,9 +83,9 @@
     }
   ],
   "tables": {
-    "translated_strings": 4574,
+    "translated_strings": 4581,
     "started_tables": 33,
-    "completed_tables": 32,
+    "completed_tables": 33,
     "total_tables": 59,
     "pending_tables": 26,
     "tables": [
@@ -94,6 +94,13 @@
         "label": "Selección de personajes",
         "strings": 16,
         "total": 16,
+        "pct": 100.0
+      },
+      {
+        "file": "t_book01._dt",
+        "label": "Libro: Liberl News (especial y n.º 1-4)",
+        "strings": 33,
+        "total": 33,
         "pct": 100.0
       },
       {
@@ -312,13 +319,6 @@
         "strings": 65,
         "total": 65,
         "pct": 100.0
-      },
-      {
-        "file": "t_book01._dt",
-        "label": "Libro: Liberl News (especial y n.º 1-4)",
-        "strings": 26,
-        "total": 33,
-        "pct": 78.8
       }
     ]
   }
