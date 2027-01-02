@@ -48,3 +48,7 @@ Investigación a partir de capturas de la UI de combate. Todo se verificó con l
 2. Editar `btlmenu.itp` (CCPI 1006) y reempacar `systex.pkc` + `start.dat`.
 3. Agregar validador de ancho (64/45) para `t_magic` y condensar las 193 descripciones largas; plegar placeholders a ASCII en textos de UI nativa.
 4. Extraer y traducir los campos de texto de `battle/dat/dt*. _dt` + `dtpack.da2` + `monsnote.dt2` con los parser/repackers existentes.
+
+## Actualización 2027-01-02: UI nativa integrada
+
+Las 489 ranuras de `patcher/recipes/native-ui-recipe.json` quedaron traducidas en `tools/native_ui_es.py` (más 9 ranuras auxiliares), validadas contra el tamaño de ranura, printf y etiquetas de control. El builder las aplica en `BOOT.BIN` y `EBOOT.BIN`. Siguen pendientes las texturas con texto (`btlmenu.itp`, `c_icon1.itp`, pestañas y pantalla de título) y los minijuegos/textos sueltos.

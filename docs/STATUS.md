@@ -729,3 +729,11 @@ Actualizado: 2026-12-30
 - **Inserción**: `tools/battle_es.py` parchea los 268 archivos de texto + 67 de frases, reconstruye `battle2/dtpack.da2`, la copia embebida en `start.dat` (entrada 141) y el bestiario `monsnote/monsnote.dt2` (295 registros; 13 variantes aprobadas de la receta). `tools/extract_jp_battle.py` extrae el corpus japonés solo a `work/` (no se commitea).
 - **ISO de revisión local**: `work/trails3rd_es_review_v9.iso` (1.689.038.848 bytes), verificada: 337 archivos de batalla, 525 registros de `dtpack`, 295 del bestiario, 348 archivos de scripts y 34 tablas.
 - **Pendiente siguiente**: UI nativa restante en `BOOT.BIN`/`EBOOT.BIN` (381 de 489 ranuras), minijuegos y textos sueltos (`psele.txt`, `minigame/*.txt`, `m10.dat`/`m11.dat`, metadatos XMB), y al final texturas con texto + cinemáticas.
+
+## UI nativa del ejecutable completada (2027-01-02)
+
+- **Traducción**: las 489 ranuras fijas de `patcher/recipes/native-ui-recipe.json` están en `tools/native_ui_es.py` (más 9 ranuras auxiliares: etiquetas de elemento y formato). Cubre descripciones de dificultad, herencia de datos, cuadernos/secciones, compras/ventas, alquimia y mejora de cuarzos, guardado/carga, mensajes de batalla/sistema, pesca, puertas y zonas de Phantasma, nombres y avisos.
+- **Validación**: cada texto es ASCII, cabe en su ranura original y conserva exactamente las secuencias printf (`%s`, `%d`, anchos), etiquetas de control (`#2C`, `#0C`, `#12C`, `#%dM`, etc.) y saltos de línea. `python tools/native_ui_es.py --iso <ISO> --output <bin>` parchea las 498 entradas sin errores; en la ISO v10 las 489 ranuras del mapa no tienen bytes altos (0 texto japonés restante).
+- **ISO de revisión local**: `work/trails3rd_es_review_v10.iso` (1.689.038.848 bytes), con `BOOT.BIN` y `EBOOT.BIN` idénticos al ELF parcheado; verificación del builder: scripts 444, bancos 3, archivos 348, tablas 34, batalla 337.
+- **Sitio actualizado**: sección «UI nativa del ejecutable» (489/489 + 9 extra), nueva entrada en la bitácora y regeneración de `docs/`.
+- **Siguiente**: minijuegos y textos sueltos (`psele.txt`, `minigame/*.txt`, `m10.dat`/`m11.dat`, metadatos XMB); al final, texturas con texto y cinemáticas.

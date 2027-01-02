@@ -214,6 +214,19 @@ def load_battle():
         "files": files,
     }
 
+
+def load_ui_native():
+    import native_ui_es as nu
+
+    recipe = json.loads((ROOT / "patcher" / "recipes" / "native-ui-recipe.json").read_text(encoding="utf-8"))
+    fields = {f["psp_start"] for f in recipe["fields"]}
+    keys = {int(k, 16) for k in nu.UI_ES}
+    return {
+        "translated_fields": len(fields & keys),
+        "total_fields": len(fields),
+        "extra_slots": len(keys - fields),
+    }
+
 # ---------------------------------------------------------------------------
 # Blog (Markdown muy sencillo con front matter)
 # ---------------------------------------------------------------------------
@@ -397,6 +410,7 @@ def post_card(p: dict) -> str:
 def render_index(progress: dict, posts: list[dict]) -> str:
     p = progress
     battle = p["battle"]
+    ui_native = p["ui_native"]
     latest = "\n".join(post_card(post) for post in posts[:3])
     bars = []
     for idx, item in enumerate(p["by_prefix"]):
@@ -566,7 +580,34 @@ def render_index(progress: dict, posts: list[dict]) -> str:
     </div>
     <div class="notes-two">
       <div><h3>Por código</h3><p>Se parchean los archivos <code>dt*._dt</code>, la copia de runtime <code>dtpack.da2</code>, el paquete embebido en <code>start.dat</code> y el bestiario <code>monsnote.dt2</code>; todo se valida contra las recetas originales.</p></div>
-      <div><h3>Todavía pendiente</h3><p>Quedan la UI nativa dentro del ejecutable, los minijuegos y textos sueltos, y al final las texturas con texto y las cinemáticas.</p></div>
+      <div><h3>Todavía pendiente</h3><p>Quedan los minijuegos y textos sueltos, y al final las texturas con texto y las cinemáticas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-ice" data-od-id="ui-native">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>UI nativa del ejecutable</h2>
+      <p>Los textos fijos que el juego guarda dentro de <code>BOOT.BIN</code> y <code>EBOOT.BIN</code> (menús de herencia, avisos, compras, alquimia, guardado, pesca, puertas y mensajes de sistema) ya están en español y se aplican por código.</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-num">{ui_native["translated_fields"]} <span class="stat-unit">/ {ui_native["total_fields"]}</span></div>
+        <p class="stat-label">ranuras fijas del ejecutable traducidas, con formato y etiquetas de control preservados.</p>
+      </div>
+      <div class="stat">
+        <div class="stat-num">{ui_native["extra_slots"]}</div>
+        <p class="stat-label">ranuras auxiliares extra (etiquetas de elemento y formato) parcheadas además del mapa principal.</p>
+      </div>
+      <div class="stat">
+        <div class="stat-num">0</div>
+        <p class="stat-label">ranuras fijas con texto japonés restante en el ejecutable parcheado.</p>
+      </div>
+    </div>
+    <div class="notes-two">
+      <div><h3>Por código</h3><p><code>tools/native_ui_es.py</code> valida que cada texto quepa en su ranura original y conserva los códigos <code>%s</code>, <code>%d</code>, colores y saltos de línea.</p></div>
+      <div><h3>Al final</h3><p>Las pestañas, botones e iconos con texto horneado en texturas y las cinemáticas quedan para la última etapa.</p></div>
     </div>
   </div>
 </section>
@@ -721,6 +762,7 @@ def main() -> int:
     scripts, progress = load_translations()
     progress["tables"] = load_tables()
     progress["battle"] = load_battle()
+    progress["ui_native"] = load_ui_native()
     posts = load_blog_posts()
 
     (DATA_DIR / "progress.json").write_text(json.dumps(progress, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -739,6 +781,8 @@ def main() -> int:
     print(f"  tablas: {tables['translated_strings']} cadenas | {tables['started_tables']}/{tables['total_tables']} iniciadas | {tables['completed_tables']} completas")
     battle = progress["battle"]
     print(f"  batalla: {battle['translated_strings']} cadenas ({battle['unique_strings']} únicas) en {len(battle['files'])} archivos")
+    ui_native = progress["ui_native"]
+    print(f"  UI nativa: {ui_native['translated_fields']}/{ui_native['total_fields']} ranuras (+{ui_native['extra_slots']} extra)")
     print(f"  entradas de bitácora: {len(posts)}")
     print(f"  scripts.json: {(DATA_DIR / 'scripts.json').stat().st_size:,} bytes")
     return 0
