@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T03:17:26-03:00",
-  "updated_display": "02/01/2027 03:17 (-03:00)",
+  "updated_at": "2027-01-02T03:20:31-03:00",
+  "updated_display": "02/01/2027 03:20 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,7 +83,7 @@
     }
   ],
   "tables": {
-    "translated_strings": 2418,
+    "translated_strings": 2474,
     "started_tables": 8,
     "completed_tables": 7,
     "total_tables": 59,
@@ -141,9 +141,9 @@
       {
         "file": "t_quest._dt",
         "label": "Misiones y puertas",
-        "strings": 175,
+        "strings": 231,
         "total": 547,
-        "pct": 32.0
+        "pct": 42.2
       }
     ]
   }
