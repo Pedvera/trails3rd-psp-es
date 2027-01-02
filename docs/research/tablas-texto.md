@@ -126,4 +126,4 @@ Los cuatro archivos (`t_quiz01..04._dt`, ~5,7-6,6 KB cada uno) comparten formato
 Estado: `translation/es/tables/t_quiz01.json` con **190 cadenas** (lotes 1-3: tabla completa), `ai_draft_pending_human_review`, 0 problemas; 0 textos JP restantes. Repack de prueba: 5.702 -> 7.287 bytes.
 
 
-Estado `t_quiz02._dt`: `translation/es/tables/t_quiz02.json` con **60 cadenas** (lote 1: registros 0-13), 0 problemas; quedan 102 entradas. Repack de prueba: 5.924 -> 6.457 bytes.
+Estado `t_quiz02._dt`: `translation/es/tables/t_quiz02.json` con **116 cadenas** (lotes 1-2: registros 0-23), 0 problemas; quedan 46 entradas. Repack de prueba: 5.924 -> 7.108 bytes.
