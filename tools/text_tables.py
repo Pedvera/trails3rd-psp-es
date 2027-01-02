@@ -3,7 +3,7 @@
 
 The table handlers keep all binary data untouched and only replace the
 NUL-terminated strings that are referenced by the file's pointer tables.
-Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt, t_quest._dt, t_memo._dt and t_chain._dt.
+Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt, t_quest._dt, t_memo._dt, t_chain._dt and t_town._dt.
 """
 from __future__ import annotations
 
@@ -1059,6 +1059,112 @@ def rebuild_t_chain(data: bytes, parsed: dict, translations: dict[str, str]) -> 
     require(len(result) <= 0xFFFF, "t_chain: rebuilt file exceeds 16-bit pointer range")
     return result
 
+
+def _parse_town_block(data: bytes, targets: list[int], end: int) -> list[dict]:
+    starts = sorted(set(targets))
+    atoms: list[dict] = []
+    for i, t in enumerate(starts):
+        nt = starts[i + 1] if i + 1 < len(starts) else end
+        require(t < nt <= len(data), "t_town: invalid string bounds")
+        nul = data.find(b"\0", t, nt)
+        require(nul >= 0, "t_town: unterminated string")
+        raw = data[t:nul]
+        gap = data[nul + 1:nt]
+        atoms.append({"start": t, "raw": raw, "gap": gap, "text": raw.decode("cp932", "replace")})
+    return atoms
+
+
+def parse_t_town(data: bytes, table: str = "t_town._dt") -> dict:
+    """City/town location labels.
+
+    Header: top-level u16 pointer table (0..0x1c2); pointer 0 points to a
+    226-entry u16 subtable (0x1c2..0x386).  After that come block 1 strings
+    (224 targets from the top table) and block 2 strings (226 targets from the
+    subtable).  Each string is NUL-terminated and followed by raw gap/padding
+    bytes up to the next string target; gap bytes are preserved verbatim.
+    """
+    require(len(data) >= 0x386, "t_town: file too short")
+    header_end = struct.unpack_from("<H", data, 0)[0]
+    require(header_end >= 2 and header_end % 2 == 0, "t_town: invalid header size")
+    top_count = header_end // 2
+    top = [struct.unpack_from("<H", data, 2 * i)[0] for i in range(top_count)]
+    sub_start = top[0]
+    require(sub_start == header_end, "t_town: subtable offset mismatch")
+    block1_start = 0x386
+    require(block1_start > sub_start, "t_town: invalid blocks")
+    sub_count = (block1_start - sub_start) // 2
+    sub = [struct.unpack_from("<H", data, sub_start + 2 * i)[0] for i in range(sub_count)]
+    block1_targets = top[1:]
+    require(all(block1_start <= t < len(data) for t in block1_targets), "t_town: block1 target out of range")
+    require(all(block1_start <= t < len(data) for t in sub), "t_town: block2 target out of range")
+    block2_start = min(sub)
+    block1 = _parse_town_block(data, block1_targets, block2_start)
+    block2 = _parse_town_block(data, sub, len(data))
+
+    entries: list[dict] = []
+    for block in (block1, block2):
+        for atom in block:
+            if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", atom["text"]):
+                key = f"{table}:{atom['start']}"
+                atom["key"] = key
+                entries.append({"key": key, "offset": atom["start"], "kind": "place_label", "text": atom["text"]})
+
+    return {
+        "table": table,
+        "format": "t_town-v1",
+        "entries": entries,
+        "layout": {
+            "header": data[:header_end],
+            "top": top,
+            "subtable": bytearray(data[sub_start:block1_start]),
+            "sub_start": sub_start,
+            "block1": block1,
+            "block2": block2,
+        },
+    }
+
+
+def rebuild_t_town(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"t_town: unknown translation keys: {unknown[:5]}")
+
+    header = bytearray(layout["header"])
+    subtable = bytearray(layout["subtable"])
+    block1_start = layout["sub_start"] + len(subtable)
+
+    def emit(block: list[dict], start: int) -> tuple[bytearray, dict[int, int]]:
+        blob = bytearray()
+        mapping: dict[int, int] = {}
+        for atom in block:
+            new_start = start + len(blob)
+            require(new_start <= 0xFFFF, "t_town: offset overflow")
+            mapping[atom["start"]] = new_start
+            raw = atom["raw"]
+            if "key" in atom and atom["key"] in translations:
+                raw = encode_es_text(translations[atom["key"]])
+            blob += raw + b"\0" + atom["gap"]
+        return blob, mapping
+
+    blob1, map1 = emit(layout["block1"], block1_start)
+    for idx in range(1, len(layout["top"])):
+        struct.pack_into("<H", header, 2 * idx, map1[layout["top"][idx]])
+    block2_start = block1_start + len(blob1)
+    blob2, map2 = emit(layout["block2"], block2_start)
+    for idx, old in enumerate(layout["top"]):
+        if idx == 0:
+            continue
+    # rebuild subtable entries preserving original order
+    sub_count = len(subtable) // 2
+    # original target order is the order stored in the subtable; decode from parsed atoms by original positions
+    old_sub_values = [struct.unpack_from("<H", layout["subtable"], 2 * i)[0] for i in range(sub_count)]
+    for i, old_target in enumerate(old_sub_values):
+        struct.pack_into("<H", subtable, 2 * i, map2[old_target])
+    result = bytes(header) + bytes(subtable) + bytes(blob1) + bytes(blob2)
+    require(len(result) <= 0xFFFF, "t_town: rebuilt file exceeds 16-bit pointer range")
+    return result
+
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
@@ -1080,6 +1186,8 @@ def parse_table(table: str, data: bytes) -> dict:
         return parse_t_memo(data, table)
     if table == "t_chain._dt":
         return parse_t_chain(data, table)
+    if table == "t_town._dt":
+        return parse_t_town(data, table)
     raise TableError(f"unsupported table: {table}")
 
 
@@ -1105,6 +1213,8 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
         return rebuild_t_memo(data, parsed, translations)
     if table == "t_chain._dt":
         return rebuild_t_chain(data, parsed, translations)
+    if table == "t_town._dt":
+        return rebuild_t_town(data, parsed, translations)
     raise TableError(f"unsupported table: {table}")
 
 

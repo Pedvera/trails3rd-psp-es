@@ -101,3 +101,9 @@ Tamaño original: **1.667 bytes**. Cabecera de **0x38 bytes**; le sigue una tabl
 
 Estado: `translation/es/tables/t_chain.json` con **59 cadenas** (tabla completa), `ai_draft_pending_human_review`, 0 problemas. Repack de prueba: 1.667 -> 1.653 bytes; 0 frases japonesas restantes.
 
+## `t_town._dt` — lugares y tiendas (`t_town-v1`)
+
+Tamaño original: **8.971 bytes**. Cabecera con tabla superior de **225 punteros u16** (el primero apunta a la subtabla); a continuación una **subtabla de 226 punteros u16** (`0x1C2..0x386`) y dos bloques de cadenas CP932 terminadas en NUL: el bloque 1 (224 destinos de la tabla superior) desde `0x386` y el bloque 2 (226 destinos de la subtabla) desde `0x12F1`. Cada cadena va seguida de NUL y de **bytes crudos de separación/relleno** hasta el siguiente destino; el handler los conserva verbatim y recalcula ambas tablas de punteros. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **414** etiquetas con texto japonés (223 del bloque 1 + 191 del bloque 2).
+
+Estado: `translation/es/tables/t_town.json` con **60 cadenas** (lote 1: Rolent/Bose y alrededores), `ai_draft_pending_human_review`, 0 problemas; quedan 354 entradas. Repack de prueba: 8.971 -> 9.349 bytes.
+

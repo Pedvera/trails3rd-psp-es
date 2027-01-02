@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T03:45:39-03:00",
-  "updated_display": "02/01/2027 03:45 (-03:00)",
+  "updated_at": "2027-01-02T03:48:15-03:00",
+  "updated_display": "02/01/2027 03:48 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,11 +83,11 @@
     }
   ],
   "tables": {
-    "translated_strings": 2917,
-    "started_tables": 10,
+    "translated_strings": 2977,
+    "started_tables": 11,
     "completed_tables": 10,
     "total_tables": 59,
-    "pending_tables": 49,
+    "pending_tables": 48,
     "tables": [
       {
         "file": "t_chain._dt",
@@ -158,6 +158,13 @@
         "strings": 65,
         "total": 65,
         "pct": 100.0
+      },
+      {
+        "file": "t_town._dt",
+        "label": "Lugares y tiendas",
+        "strings": 60,
+        "total": 414,
+        "pct": 14.5
       }
     ]
   }
