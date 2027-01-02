@@ -3,7 +3,7 @@
 
 The table handlers keep all binary data untouched and only replace the
 NUL-terminated strings that are referenced by the file's pointer tables.
-Currently supported: t_fish._dt and t_cook2._dt (names + descriptions).
+Currently supported: t_fish._dt, t_cook2._dt and t_ittxt2._dt (names + descriptions).
 """
 from __future__ import annotations
 
@@ -330,7 +330,7 @@ def rebuild_t_cook2(data: bytes, parsed: dict, translations: dict[str, str]) -> 
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
-    if table == "t_cook2._dt":
+    if table in ("t_cook2._dt", "t_ittxt2._dt"):
         return parse_t_cook2(data, table)
     raise TableError(f"unsupported table: {table}")
 
@@ -339,7 +339,7 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
     parsed = parse_table(table, data)
     if table == "t_fish._dt":
         return rebuild_t_fish(data, parsed, translations)
-    if table == "t_cook2._dt":
+    if table in ("t_cook2._dt", "t_ittxt2._dt"):
         return rebuild_t_cook2(data, parsed, translations)
     raise TableError(f"unsupported table: {table}")
 
