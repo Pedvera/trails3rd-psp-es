@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T05:26:13-03:00",
-  "updated_display": "02/01/2027 05:26 (-03:00)",
+  "updated_at": "2027-01-02T05:29:15-03:00",
+  "updated_display": "02/01/2027 05:29 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,7 +83,7 @@
     }
   ],
   "tables": {
-    "translated_strings": 4272,
+    "translated_strings": 4278,
     "started_tables": 24,
     "completed_tables": 23,
     "total_tables": 59,
@@ -253,9 +253,9 @@
       {
         "file": "t_book10._dt",
         "label": "Libro: Jack el Apostador (entregas 2-6)",
-        "strings": 23,
+        "strings": 29,
         "total": 36,
-        "pct": 63.9
+        "pct": 80.6
       }
     ]
   }
