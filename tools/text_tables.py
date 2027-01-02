@@ -3,7 +3,7 @@
 
 The table handlers keep all binary data untouched and only replace the
 NUL-terminated strings that are referenced by the file's pointer tables.
-Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt, t_quest._dt, t_memo._dt, t_chain._dt, t_town._dt, t_title._dt, psele.txt and t_quizNN._dt.
+Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt, t_quest._dt, t_memo._dt, t_chain._dt, t_town._dt, t_title._dt, psele.txt, t_quizNN._dt and t_bookNN._dt.
 """
 from __future__ import annotations
 
@@ -1360,6 +1360,95 @@ def rebuild_t_quiz(data: bytes, parsed: dict, translations: dict[str, str]) -> b
     require(len(result) <= 0xFFFF, "t_quiz: rebuilt file exceeds 16-bit pointer range")
     return result
 
+
+RUBY_RE = re.compile(r"#[0-9]+R[^#]*#")
+
+
+def strip_ruby(text: str) -> str:
+    return RUBY_RE.sub("", text)
+
+
+def parse_t_book(data: bytes, table: str) -> dict:
+    """Book files: 5 (title_start, body_start) u16 pairs, then 5 entries.
+
+    Each entry is a NUL-terminated CP932 title followed by a NUL-terminated
+    body. Bodies are split into game pages by the 0x02 0x03 separator; each
+    page keeps its 0x01 line breaks and layout tokens. Ruby annotations
+    (#<n>R<reading>#) are stripped from the translatable text (raw bytes are
+    kept verbatim for untranslated entries).
+    """
+    require(len(data) >= 20, "t_book: file too short")
+    pairs = [struct.unpack_from("<HH", data, 4 * i) for i in range(5)]
+    require(pairs[0][0] == 20, "t_book: first title must start after header")
+    require(all(s < b for s, b in pairs), "t_book: invalid title/body offsets")
+    for i in range(4):
+        require(pairs[i][1] <= pairs[i + 1][0], "t_book: overlapping records")
+    records: list[dict] = []
+    entries: list[dict] = []
+    for idx, (title_start, body_start) in enumerate(pairs):
+        body_end = pairs[idx + 1][0] if idx + 1 < 5 else len(data)
+        require(body_start > title_start and body_end > body_start, f"t_book: record {idx} empty")
+        require(data[body_start - 1] == 0, f"t_book: record {idx} title not terminated")
+        require(data[body_end - 1] == 0, f"t_book: record {idx} body not terminated")
+        title_raw = data[title_start:body_start - 1]
+        require(0 not in title_raw, f"t_book: record {idx} embedded NUL in title")
+        body_raw = data[body_start:body_end - 1]
+        require(0 not in body_raw, f"t_book: record {idx} embedded NUL in body")
+        segments = body_raw.split(b"\x02\x03")
+        title_text = strip_ruby(title_raw.decode("cp932"))
+        title_key = f"{table}:e{idx}:title"
+        entries.append({"key": title_key, "offset": title_start, "kind": "title", "text": title_text})
+        seg_items = []
+        for j, seg_raw in enumerate(segments):
+            seg_text = strip_ruby(seg_raw.decode("cp932"))
+            key = f"{table}:e{idx}:p{j}"
+            entries.append({"key": key, "offset": body_start, "kind": f"p{j}", "text": seg_text})
+            seg_items.append({"key": key, "raw": seg_raw, "text": seg_text})
+        records.append({
+            "index": idx,
+            "title_start": title_start,
+            "body_start": body_start,
+            "body_end": body_end,
+            "title_raw": title_raw,
+            "title_text": title_text,
+            "segments": seg_items,
+        })
+    return {
+        "table": table,
+        "format": "t_book-v1",
+        "entries": entries,
+        "layout": {"header": data[:20], "records": records},
+    }
+
+
+def rebuild_t_book(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"t_book: unknown translation keys: {unknown[:5]}")
+    out = bytearray(20)
+    for rec in layout["records"]:
+        idx = rec["index"]
+        title_key = f"{parsed['table']}:e{idx}:title"
+        title = data[rec["title_start"]:rec["body_start"] - 1]
+        if title_key in translations:
+            title = encode_es_text(translations[title_key])
+        title_start = len(out)
+        out += title + b"\x00"
+        body_start = len(out)
+        for j, seg in enumerate(rec["segments"]):
+            raw = seg["raw"]
+            if seg["key"] in translations:
+                raw = encode_es_text(translations[seg["key"]])
+            out += raw
+            if j + 1 < len(rec["segments"]):
+                out += b"\x02\x03"
+        out += b"\x00"
+        require(title_start <= 0xFFFF and body_start <= 0xFFFF, "t_book: offset overflow")
+        struct.pack_into("<HH", out, 4 * idx, title_start, body_start)
+    return bytes(out)
+
+
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
@@ -1389,6 +1478,8 @@ def parse_table(table: str, data: bytes) -> dict:
         return parse_psele(data, table)
     if re.fullmatch(r"t_quiz\d\d\._dt", table):
         return parse_t_quiz(data, table)
+    if re.fullmatch(r"t_book\d\d\._dt", table):
+        return parse_t_book(data, table)
     raise TableError(f"unsupported table: {table}")
 
 
@@ -1422,6 +1513,8 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
         return rebuild_psele(data, parsed, translations)
     if re.fullmatch(r"t_quiz\d\d\._dt", table):
         return rebuild_t_quiz(data, parsed, translations)
+    if re.fullmatch(r"t_book\d\d\._dt", table):
+        return rebuild_t_book(data, parsed, translations)
     raise TableError(f"unsupported table: {table}")
 
 
