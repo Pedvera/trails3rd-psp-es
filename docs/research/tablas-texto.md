@@ -56,3 +56,10 @@ Estado: `translation/es/tables/t_cook2.json` con **123 cadenas** (todas las entr
 Tamaño original: **37.036 bytes**. Cabecera de **651 punteros u16** (1.302 bytes) a registros de longitud variable; cada registro termina en `nombre\0descripción\0`. Comparte el parser/repacker de `t_cook2._dt`: `t_ittxt2._dt` usa el mismo formato de registros con nombre+descripción al final y prefijos de icono/control en el nombre. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **388** (189 nombres con texto japonés + 199 descripciones; el resto son registros dummy `NON_ITEM`/`NO_ITEM`). Los nombres llevan un prefijo fijo de 4 bytes de icono/control que el handler conserva como bytes crudos.
 
 Estado: `translation/es/tables/t_ittxt2.json` con **387 cadenas** (lotes 1-7), 0 problemas; queda solo `r328:name` (prefijo de icono de 3 bytes, ambiguo con el inicio del nombre), sin traducir y documentado para revisión.
+
+## `t_ittxt._dt` — formato de registros con punteros internos (`t_ittxt-v1`)
+
+Tamaño original: **47.046 bytes**. Cabecera de **783 punteros u16** little-endian (1.566 bytes) a registros de longitud variable. Cada registro se almacena como `prefijo/ID de 4 bytes crudos + u16 offset_nombre + u16 offset_descripción + nombre\0 + descripción\0`; todos los offsets son absolutos u16 desde el inicio del archivo. Los registros están almacenados en orden físico distinto al índice de la tabla superior (por eso la lista de punteros no es monótona), pero cada uno es contiguo y termina en NUL. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **992** (523 nombres + 469 descripciones con texto japonés; el resto son registros dummy/sin japonés como `--`).
+
+Estado: `translation/es/tables/t_ittxt.json` con **56 cadenas** (lote 1: calzado r1-r95), `ai_draft_pending_human_review`, 0 problemas; quedan 936 entradas. Repack de prueba: 47.046 -> 47.692 bytes, todavía dentro del rango de punteros u16 (`0xFFFF`).
+
