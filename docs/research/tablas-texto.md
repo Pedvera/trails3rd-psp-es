@@ -87,5 +87,5 @@ Estado: `translation/es/tables/t_world2.json` con **65 cadenas** (tabla completa
 
 Tamaño original: **34.929 bytes**. Cabecera de **67 punteros u16** little-endian a registros. Cada registro tiene una **cabecera cruda de 0x12 bytes**, seguida de **18 punteros u16 internos** a textos situados tras la tabla. La mayoría de destinos son cadenas CP932 terminadas en NUL; otros son **fragmentos crudos sin NUL** (por ejemplo un espacio inicial) que se comparten como prefijo con la cadena siguiente (`ptr` al espacio y `ptr+1` a la cadena). El handler `t_quest-v1` modela los destinos únicos como átomos ordenados, conserva los fragmentos crudos y recalcula todos los punteros internos y superiores; `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **547** cadenas con texto japonés.
 
-Estado: `translation/es/tables/t_quest.json` con **458 cadenas** (lotes 1-8: puertas, registro de exploración y capas estelares), `ai_draft_pending_human_review`, 0 problemas; quedan 89 entradas. Repack de prueba: 34.929 -> 42.003 bytes.
+Estado: `translation/es/tables/t_quest.json` con **515 cadenas** (lotes 1-9: puertas, registro de exploración y capas estelares), `ai_draft_pending_human_review`, 0 problemas; quedan 32 entradas. Repack de prueba: 34.929 -> 42.913 bytes.
 
