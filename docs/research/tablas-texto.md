@@ -140,3 +140,5 @@ Tamaño original: **5,8-16,0 KB** por libro. `t_book00._dt` (972 bytes) es una t
 Estado `t_book13._dt`: `translation/es/tables/t_book13.json` con **22 cadenas** (títulos y 17 páginas de los vol. 3-7), 0 problemas; 0 textos JP restantes. Repack de prueba: 5.809 -> 5.850 bytes.
 
 Estado `t_book15._dt`: `translation/es/tables/t_book15.json` con **23 cadenas** (títulos y 18 páginas de los vol. 13-17), 0 problemas; 0 textos JP restantes. Repack de prueba: 6.149 -> 6.100 bytes.
+
+Estado `t_book14._dt`: `translation/es/tables/t_book14.json` con **25 cadenas** (títulos y 20 páginas de los vol. 8-12), 0 problemas; 0 textos JP restantes. Repack de prueba: 6.716 -> 6.510 bytes.

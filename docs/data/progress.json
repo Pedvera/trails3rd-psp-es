@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T04:54:26-03:00",
-  "updated_display": "02/01/2027 04:54 (-03:00)",
+  "updated_at": "2027-01-02T04:57:13-03:00",
+  "updated_display": "02/01/2027 04:57 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,11 +83,11 @@
     }
   ],
   "tables": {
-    "translated_strings": 4137,
-    "started_tables": 19,
-    "completed_tables": 19,
+    "translated_strings": 4162,
+    "started_tables": 20,
+    "completed_tables": 20,
     "total_tables": 59,
-    "pending_tables": 40,
+    "pending_tables": 39,
     "tables": [
       {
         "file": "psele.txt",
@@ -101,6 +101,13 @@
         "label": "Libro: El caballero de la muñeca (vol. 3-7)",
         "strings": 22,
         "total": 22,
+        "pct": 100.0
+      },
+      {
+        "file": "t_book14._dt",
+        "label": "Libro: El caballero de la muñeca (vol. 8-12)",
+        "strings": 25,
+        "total": 25,
         "pct": 100.0
       },
       {
