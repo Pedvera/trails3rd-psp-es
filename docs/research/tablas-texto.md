@@ -174,4 +174,4 @@ Estado `t_book01._dt`: `translation/es/tables/t_book01.json` con **33 cadenas** 
 
 Tamaño original: **2.872 bytes**. Cabecera con **52 punteros u16** little-endian (el primero marca el tamaño de cabecera, 0x68; tres ranuras sin uso valen 0). Cada registro apunta a un bloque con **14 bytes de cabecera cruda**, puntero u16 `data_ptr`, puntero u16 `name_ptr`, nombre CP932 terminado en NUL y una matriz opcional de tokens u16 crudos. Los punteros de registro no están ordenados por ID; el repacker reconstruye el cuerpo en orden de offset y recalcula todos los punteros u16 (límite 65.535 bytes). `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **48** nombres.
 
-Estado `t_shop._dt`: `translation/es/tables/t_shop.json` con **48 cadenas** (tabla completa), 0 problemas; 0 textos JP restantes. Repack de prueba: 2.872 -> 2.992 bytes.
+Estado `t_shop._dt`: `translation/es/tables/t_shop.json` con **48 cadenas** (tabla completa), 0 problemas; 0 textos JP restantes. Repack de prueba: 2.872 -> 2.988 bytes.
