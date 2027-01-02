@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T03:35:32-03:00",
-  "updated_display": "02/01/2027 03:35 (-03:00)",
+  "updated_at": "2027-01-02T03:38:19-03:00",
+  "updated_display": "02/01/2027 03:38 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,9 +83,9 @@
     }
   ],
   "tables": {
-    "translated_strings": 2758,
+    "translated_strings": 2790,
     "started_tables": 8,
-    "completed_tables": 7,
+    "completed_tables": 8,
     "total_tables": 59,
     "pending_tables": 51,
     "tables": [
@@ -132,18 +132,18 @@
         "pct": 100.0
       },
       {
+        "file": "t_quest._dt",
+        "label": "Misiones y puertas",
+        "strings": 547,
+        "total": 547,
+        "pct": 100.0
+      },
+      {
         "file": "t_world2._dt",
         "label": "Lugares del mapa",
         "strings": 65,
         "total": 65,
         "pct": 100.0
-      },
-      {
-        "file": "t_quest._dt",
-        "label": "Misiones y puertas",
-        "strings": 515,
-        "total": 547,
-        "pct": 94.1
       }
     ]
   }
