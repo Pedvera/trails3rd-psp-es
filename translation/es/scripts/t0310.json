@@ -4,6 +4,9 @@
   "status": "ai_draft_pending_human_review",
   "notes": "Spanish neutral draft translated directly from Japanese. Control codes preserved verbatim; page/line breaks preserved. Fullwidth menu/UI, chest placeholder and empty lines left untranslated.",
   "strings": {
-    "t0310.bin:928": "#1675F#12P...Gracias por todo.\\x02"
+    "t0310.bin:928": "#1675F#12P...Gracias por todo.\\x02",
+    "t0310.bin:1186": "Joshua",
+    "t0310.bin:1195": "Carta",
+    "t0310.bin:1200": "Cámara de objetivo"
   }
 }

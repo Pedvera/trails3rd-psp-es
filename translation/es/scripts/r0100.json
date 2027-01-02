@@ -8,6 +8,11 @@
     "r0100.bin:887": "#295FJoshua no puede moverse, ¿verdad?\\x01Y además parece que lo está pasando mal......\\x02\\x03#290FSí, después de todo\\x01¡tengo que atrapar un insecto\\x01para animarlo!\\x02",
     "r0100.bin:1061": "#293F¡Ah, el de antes!\\x02\\x03#294F¡¡Espera!!\\x02",
     "r0100.bin:1252": "\u0007\u0005Norte: ciudad de Rolent　　　 49 selge\u0001Sur: puerta de Grüne　 259 selge\u0002",
-    "r0100.bin:1368": "\u0007\u0005Oeste: casa de Bright\u0002"
+    "r0100.bin:1368": "\u0007\u0005Oeste: casa de Bright\u0002",
+    "r0100.bin:1433": "Insecto",
+    "r0100.bin:1436": "Cámara de objetivo",
+    "r0100.bin:1455": "Hacia Rolent",
+    "r0100.bin:1468": "Hacia la casa de los Bright",
+    "r0100.bin:1483": "Hacia la Puerta Grüne"
   }
 }

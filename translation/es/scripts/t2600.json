@@ -61,6 +61,11 @@
     "t2600.bin:3800": "#3PTener que repetir tercero otra vez.\\x01Ay, qué desastre...\\x02",
     "t2600.bin:3860": "#3PCuando era de primer año,\\x01estaba lleno de esperanza...\\x02",
     "t2600.bin:3916": "#043F#4PE-este...\\x02\\x03#540F(¿Q-qué debería decir para\\x01  consolarlo...?)\\x02",
-    "t2600.bin:4026": "\\x07\\x05La puerta está cerrada con llave.\\x02"
+    "t2600.bin:4026": "\\x07\\x05La puerta está cerrada con llave.\\x02",
+    "t2600.bin:4107": "Anton",
+    "t2600.bin:4116": "Rix",
+    "t2600.bin:4125": "Mick",
+    "t2600.bin:4132": "Cámara de objetivo",
+    "t2600.bin:4151": "Academia Real: callejón"
   }
 }

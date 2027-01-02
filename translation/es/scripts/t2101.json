@@ -32,6 +32,15 @@
     "t2101.bin:4286": "\\x18\\x07\\x0c.........Tengo que ir.\\x02",
     "t2101.bin:4325": "\\x18\\x07\\x0cComo antiguo oficial de inteligencia...\\x02",
     "t2101.bin:4358": "\\x18\\x07\\x0cComo el responsable de haber\\x01arruinado sus vidas............\\x02",
-    "t2101.bin:4574": "\\x07\\x05La puerta está cerrada con llave.\\x02"
+    "t2101.bin:4574": "\\x07\\x05La puerta está cerrada con llave.\\x02",
+    "t2101.bin:4680": "Milano",
+    "t2101.bin:4687": "Secretaria Canone",
+    "t2101.bin:4700": "Alcalde Norman",
+    "t2101.bin:4713": "Bote",
+    "t2101.bin:4720": "Cámara de objetivo",
+    "t2101.bin:4739": "Hart",
+    "t2101.bin:4746": "Harg",
+    "t2101.bin:4753": "Hacia la carretera Aina",
+    "t2101.bin:4768": "Ruan: distrito norte"
   }
 }

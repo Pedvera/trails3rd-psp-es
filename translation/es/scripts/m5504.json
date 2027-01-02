@@ -27,6 +27,12 @@
     "m5504.bin:3921": "Se obtuvo: \\x1f[\\x03\\x07\\x00.\\x02",
     "m5504.bin:6081": "Se obtuvo: \\x1f\\x1b\\x04\\x07\\x00.\\x02",
     "m5504.bin:6142": "El cofre contiene \\x1f\\x1b\\x04\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f\\x1b\\x04\\x07\\x00.\\x02",
-    "m5504.bin:6263": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "m5504.bin:6263": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m5504.bin:6363": "Scherazard",
+    "m5504.bin:6376": "Se le Fors",
+    "m5504.bin:6393": "Se le Fors",
+    "m5504.bin:6410": "Se le Fors",
+    "m5504.bin:6427": "Se le Fors",
+    "m5504.bin:6444": "Piedra sellada 10"
   }
 }

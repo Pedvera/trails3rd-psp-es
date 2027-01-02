@@ -1,0 +1,12 @@
+{
+  "file": "t4150.bin",
+  "scope": "NPC/speaker name table spans",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft; script string-table names translated.",
+  "strings": {
+    "t4150.bin:1871": "Grancel: distrito norte",
+    "t4150.bin:1894": "Hacia la calle Kirsche",
+    "t4150.bin:1911": "Grancel: distrito este",
+    "t4150.bin:1934": "Grancel: distrito oeste"
+  }
+}

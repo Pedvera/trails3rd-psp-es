@@ -42,6 +42,9 @@
     "m3102.bin:707": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "m3102.bin:839": "Se obtuvo: \\x1fI\\x01\\x07\\x00.\\x02",
     "m3102.bin:900": "El cofre contiene \\x1fI\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fI\\x01\\x07\\x00.\\x02",
-    "m3102.bin:1021": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02"
+    "m3102.bin:1021": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
+    "m3102.bin:9156": "Lancha de patrulla",
+    "m3102.bin:9163": "Sombra de la lancha de patrulla",
+    "m3102.bin:9174": "Para reflector"
   }
 }

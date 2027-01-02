@@ -6,6 +6,8 @@
   "strings": {
     "p9001.bin:1827": "\\x07\\x05\\x18#2S#40WAquí concedo fragmentos de memoria y bendiciones...\\x02",
     "p9001.bin:1937": "\\x07\\x05#2S#40W    Has superado la prueba.  \\x01#500W \\x01#40WAquí concedo fragmentos de memoria y bendiciones...\\x07\\x00\\x02",
-    "p9001.bin:2094": "\\x07\\x05#40W  Supera mi prueba...\\x01#500W \\x01#40W    Y entonces te daré  \\x01 fragmentos de memoria y bendiciones.\\x07\\x00\\x02"
+    "p9001.bin:2094": "\\x07\\x05#40W  Supera mi prueba...\\x01#500W \\x01#40W    Y entonces te daré  \\x01 fragmentos de memoria y bendiciones.\\x07\\x00\\x02",
+    "p9001.bin:9506": "Bestia guardiana",
+    "p9001.bin:9513": "Cámara de evento"
   }
 }

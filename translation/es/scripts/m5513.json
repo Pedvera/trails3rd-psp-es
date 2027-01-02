@@ -43,6 +43,10 @@
     "m5513.bin:904": "Se obtuvo: \\x1f_\\x01\\x07\\x00.\\x02",
     "m5513.bin:965": "El cofre contiene \\x1f_\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f_\\x01\\x07\\x00.\\x02",
     "m5513.bin:1086": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
-    "m5513.bin:5130": "Se obtuvo: \\x1f\\\\x03\\x07\\x00.\\x02"
+    "m5513.bin:5130": "Se obtuvo: \\x1f\\\\x03\\x07\\x00.\\x02",
+    "m5513.bin:8771": "Agate",
+    "m5513.bin:8780": "Bestia Mez",
+    "m5513.bin:8795": "Bestia Mez",
+    "m5513.bin:8810": "Piedra sellada 11"
   }
 }

@@ -38,6 +38,11 @@
     "r2202.bin:3784": "\\x07\\x05Sur: Ciudad de Ruan\\x01Norte: Aldea de Manoria  312 selge\\x02",
     "r2202.bin:3863": "#1001FAquí parece que se podría pescar algo.\\x02",
     "r2202.bin:3960": "\\x07\\x05¿Quieres pescar?\\x07\\x00\\x02",
-    "r2202.bin:3999": "Pescar\\x01Salir\\x01"
+    "r2202.bin:3999": "Pescar\\x01Salir\\x01",
+    "r2202.bin:4137": "Kram",
+    "r2202.bin:4144": "Cámara de objetivo",
+    "r2202.bin:4163": "Hacia Ruan",
+    "r2202.bin:4176": "Sendero del bosque Vista",
+    "r2202.bin:4189": "Hacia la aldea Manoria"
   }
 }

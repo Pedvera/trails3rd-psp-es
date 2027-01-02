@@ -1,0 +1,10 @@
+{
+  "file": "t2105.bin",
+  "scope": "NPC/speaker name table spans",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft; script string-table names translated.",
+  "strings": {
+    "t2105.bin:406": "Hacia la carretera Aina",
+    "t2105.bin:421": "Ruan: distrito norte"
+  }
+}

@@ -18,6 +18,11 @@
     "u4138.bin:5245": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "u4138.bin:5559": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "u4138.bin:5377": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
-    "u4138.bin:5438": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02"
+    "u4138.bin:5438": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "u4138.bin:5657": "Hoja oscura",
+    "u4138.bin:5672": "Hoja oscura",
+    "u4138.bin:5687": "Hoja oscura",
+    "u4138.bin:5702": "Hoja oscura",
+    "u4138.bin:5717": "Piedra sellada 3"
   }
 }

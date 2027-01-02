@@ -46,6 +46,9 @@
     "m7101.bin:8332": "Se obtuvo: \\x1fｴ\\x01\\x07\\x00.\\x02",
     "m7101.bin:8393": "El cofre contiene \\x1fｴ\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1fｴ\\x01\\x07\\x00.\\x02",
     "m7101.bin:8646": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
-    "m7101.bin:8707": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02"
+    "m7101.bin:8707": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "m7101.bin:9582": "Valgem",
+    "m7101.bin:9595": "Demonio de terciopelo",
+    "m7101.bin:9612": "Demonio de terciopelo"
   }
 }

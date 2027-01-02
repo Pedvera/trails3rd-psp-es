@@ -22,6 +22,12 @@
     "e0811.bin:9606": "\\x06\\x07\\x02Menú \\\"Satisfacción\\\"\\x07\\x00: receta aprendida.\\x02",
     "e0811.bin:9666": "\\x07\\x023500 miras\\x07\\x00 obtenidas.\\x02",
     "e0811.bin:1081": "\\x07\\x02#50A──Después de todo, el 《Rey#3R#》\\x01apenas acaba de despertar.\\x07\\x00\\x05\\x02",
-    "e0811.bin:7600": "Se obtuvo: \\x1f�\\x02\\x07\\x00.\\x02"
+    "e0811.bin:7600": "Se obtuvo: \\x1f�\\x02\\x07\\x00.\\x02",
+    "e0811.bin:11602": "Merkava",
+    "e0811.bin:11611": "Arseille",
+    "e0811.bin:11622": "Estelle",
+    "e0811.bin:11631": "Pater-Mater",
+    "e0811.bin:11646": "Renne",
+    "e0811.bin:11651": "Cámara de relleno"
   }
 }

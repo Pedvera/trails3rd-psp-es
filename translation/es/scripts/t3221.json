@@ -1,0 +1,17 @@
+{
+  "file": "t3221.bin",
+  "scope": "NPC/speaker name table spans",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft; script string-table names translated.",
+  "strings": {
+    "t3221.bin:921": "Anciana Mao",
+    "t3221.bin:932": "Addy",
+    "t3221.bin:939": "Zin",
+    "t3221.bin:944": "Kirika",
+    "t3221.bin:951": "Embajadora Elsa",
+    "t3221.bin:962": "Glass",
+    "t3221.bin:969": "Glass",
+    "t3221.bin:976": "Anciano Hores",
+    "t3221.bin:987": "Cámara de objetivo"
+  }
+}

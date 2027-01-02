@@ -42,7 +42,7 @@ def extract(iso_path: Path, out_path: Path, limit: int | None = None) -> dict:
                 print(f"FAILED TO PARSE {name}: {exc}", file=sys.stderr)
                 continue
             parsed += 1
-            for span in script.texts:
+            for span in list(script.texts) + list(script.string_spans):
                 seg = raw[span.start:span.end]
                 if seg.endswith(b"\0"):
                     seg = seg[:-1]

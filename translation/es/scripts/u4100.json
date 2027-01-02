@@ -30,6 +30,8 @@
     "u4100.bin:6054": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "u4100.bin:6368": "\\x07\\x05Selecciona una opción.\\x18\\x02",
     "u4100.bin:6414": "\\x07\\x05Selecciona una opción.\\x18\\x02",
-    "u4100.bin:6115": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01"
+    "u4100.bin:6115": "Restaurar HP y EP\\x01Obtener equipo y objetos\\x01Mejorar ranuras / sintetizar cuarzos\\x01Salir\\x01",
+    "u4100.bin:7423": "Monstruo errante",
+    "u4100.bin:7438": "Monstruo errante"
   }
 }

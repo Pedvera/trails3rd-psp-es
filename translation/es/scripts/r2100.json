@@ -11,6 +11,9 @@
     "r2100.bin:1251": "#1714F(......¿Estará bien por aquí??)\\x02",
     "r2100.bin:1360": "#1900F(¿D-de dónde había venido?)\\x02",
     "r2100.bin:1637": "#1715F¡Que no se puede venir\\x01tan lejos!\\x02",
-    "r2100.bin:1695": "#1714F............¿Eh?\\x01He llegado hasta un sitio muy lejano.\\x02\\x03#1712F¡N-no, no puede ser!\\x01No debo ir más allá de la aldea de Manoria\\x01por mi cuenta!\\x02"
+    "r2100.bin:1695": "#1714F............¿Eh?\\x01He llegado hasta un sitio muy lejano.\\x02\\x03#1712F¡N-no, no puede ser!\\x01No debo ir más allá de la aldea de Manoria\\x01por mi cuenta!\\x02",
+    "r2100.bin:1910": "Hacia la aldea Manoria",
+    "r2100.bin:1925": "Hacia el camino Krone",
+    "r2100.bin:1942": "Cámara de objetivo"
   }
 }

@@ -1,0 +1,10 @@
+{
+  "file": "t2200.bin",
+  "scope": "NPC/speaker name table spans",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft; script string-table names translated.",
+  "strings": {
+    "t2200.bin:1164": "Cámara de objetivo",
+    "t2200.bin:1183": "Ruan: distrito sur"
+  }
+}

@@ -37,6 +37,15 @@
     "u5110.bin:1710": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
     "u5110.bin:1954": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
     "u5110.bin:2003": "Contenía un trozo de papel con la receta de \\x1f�\\x01\\x07\\x00.\\x02",
-    "u5110.bin:2055": "Se aprendió la receta de \\x1f�\\x01\\x07\\x00.\\x02"
+    "u5110.bin:2055": "Se aprendió la receta de \\x1f�\\x01\\x07\\x00.\\x02",
+    "u5110.bin:4715": "Plato",
+    "u5110.bin:4718": "Plato",
+    "u5110.bin:4721": "Plato",
+    "u5110.bin:4724": "Botella",
+    "u5110.bin:4729": "Botella",
+    "u5110.bin:4734": "Tenedor",
+    "u5110.bin:4743": "Cuchillo",
+    "u5110.bin:4750": "Copa vacía",
+    "u5110.bin:4759": "Gilbert"
   }
 }

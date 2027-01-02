@@ -58,6 +58,10 @@
     "m5503.bin:773": "\\x07\\x05El cofre está vacío.\\x07\\x00\\x02",
     "m5503.bin:6146": "Se obtuvo: \\x1fZ\\x03\\x07\\x00.\\x02",
     "m5503.bin:591": "Se obtuvo: \\x1f�\\x01\\x07\\x00.\\x02",
-    "m5503.bin:652": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02"
+    "m5503.bin:652": "El cofre contiene \\x1f�\\x01\\x07\\x00.\\x01Como la mochila está llena, se dejó \\x1f�\\x01\\x07\\x00.\\x02",
+    "m5503.bin:9358": "Anelace",
+    "m5503.bin:9367": "Hombre lobo",
+    "m5503.bin:9380": "Hombre lobo",
+    "m5503.bin:9393": "Piedra sellada 9"
   }
 }
