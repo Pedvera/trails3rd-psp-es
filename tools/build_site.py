@@ -51,6 +51,7 @@ TABLES_META = {
     "t_ittxt._dt": {"total": 992, "label": "Objetos y consumibles"},
     "t_magic._dt": {"total": 505, "label": "Artes y magias"},
     "t_name._dt": {"total": 96, "label": "Nombres de personajes"},
+    "t_world2._dt": {"total": 65, "label": "Lugares del mapa"},
 }
 def e(value) -> str:
     return html.escape(str(value), quote=True)

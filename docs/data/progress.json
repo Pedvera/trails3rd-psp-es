@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T03:05:02-03:00",
-  "updated_display": "02/01/2027 03:05 (-03:00)",
+  "updated_at": "2027-01-02T03:08:59-03:00",
+  "updated_display": "02/01/2027 03:08 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,11 +83,11 @@
     }
   ],
   "tables": {
-    "translated_strings": 2178,
-    "started_tables": 6,
-    "completed_tables": 6,
+    "translated_strings": 2243,
+    "started_tables": 7,
+    "completed_tables": 7,
     "total_tables": 59,
-    "pending_tables": 53,
+    "pending_tables": 52,
     "tables": [
       {
         "file": "t_cook2._dt",
@@ -129,6 +129,13 @@
         "label": "Nombres de personajes",
         "strings": 96,
         "total": 96,
+        "pct": 100.0
+      },
+      {
+        "file": "t_world2._dt",
+        "label": "Lugares del mapa",
+        "strings": 65,
+        "total": 65,
         "pct": 100.0
       }
     ]

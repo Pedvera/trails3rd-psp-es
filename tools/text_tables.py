@@ -3,7 +3,7 @@
 
 The table handlers keep all binary data untouched and only replace the
 NUL-terminated strings that are referenced by the file's pointer tables.
-Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt and t_name._dt.
+Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt and t_world2._dt.
 """
 from __future__ import annotations
 
@@ -711,6 +711,75 @@ def rebuild_t_name(data: bytes, parsed: dict, translations: dict[str, str]) -> b
     require(len(result) <= 0xFFFF, "t_name: rebuilt file exceeds 16-bit pointer range")
     return result
 
+
+def parse_t_world2(data: bytes, table: str = "t_world2._dt") -> dict:
+    """World-map place names.
+
+    Header: top-level u16 pointer table (first pointer = header size).
+    Each record: 8-byte raw header (ID + map coordinates/flags) + CP932 name
+    terminated by NUL + one extra NUL padding byte.
+    """
+    require(len(data) >= 4, "t_world2: file too short")
+    first_ptr = struct.unpack_from("<H", data, 0)[0]
+    require(first_ptr >= 2 and first_ptr % 2 == 0 and first_ptr <= len(data),
+            "t_world2: invalid header size")
+    count = first_ptr // 2
+    ptrs = [struct.unpack_from("<H", data, 2 * i)[0] for i in range(count)]
+    require(all(ptrs[i] < ptrs[i + 1] for i in range(count - 1)), "t_world2: pointers not increasing")
+    require(ptrs[0] == first_ptr and ptrs[-1] < len(data), "t_world2: pointer table mismatch")
+
+    records: list[dict] = []
+    entries: list[dict] = []
+    for idx, start in enumerate(ptrs):
+        end = ptrs[idx + 1] if idx + 1 < count else len(data)
+        require(start + 8 <= end, f"t_world2: record {idx} too short")
+        header = data[start:start + 8]
+        name_start = start + 8
+        name_end = data.find(b"\0", name_start, end)
+        require(name_end >= 0, f"t_world2: record {idx} unterminated name")
+        require(end - (name_end + 1) == 1 and data[name_end + 1] == 0,
+                f"t_world2: record {idx} unexpected padding")
+        raw = data[name_start:name_end]
+        text = raw.decode("cp932", "replace")
+        rec = {"index": idx, "start": start, "end": end, "header": header, "raw": raw}
+        if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", text):
+            key = f"{table}:{start}"
+            rec["key"] = key
+            entries.append({"key": key, "offset": start, "kind": "place_name", "text": text})
+        records.append(rec)
+
+    return {
+        "table": table,
+        "format": "t_world2-v1",
+        "entries": entries,
+        "layout": {
+            "header_end": first_ptr,
+            "header": data[:first_ptr],
+            "records": records,
+        },
+    }
+
+
+def rebuild_t_world2(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"t_world2: unknown translation keys: {unknown[:5]}")
+
+    header = bytearray(layout["header"])
+    body = bytearray()
+    for rec in layout["records"]:
+        start = layout["header_end"] + len(body)
+        require(start <= 0xFFFF, "t_world2: record offset overflow")
+        struct.pack_into("<H", header, 2 * rec["index"], start)
+        raw = rec["raw"]
+        if "key" in rec and rec["key"] in translations:
+            raw = encode_es_text(translations[rec["key"]])
+        body += rec["header"] + raw + b"\0\0"
+    result = bytes(header) + bytes(body)
+    require(len(result) <= 0xFFFF, "t_world2: rebuilt file exceeds 16-bit pointer range")
+    return result
+
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
@@ -724,6 +793,8 @@ def parse_table(table: str, data: bytes) -> dict:
         return parse_t_magic(data, table)
     if table == "t_name._dt":
         return parse_t_name(data, table)
+    if table == "t_world2._dt":
+        return parse_t_world2(data, table)
     raise TableError(f"unsupported table: {table}")
 
 
@@ -741,6 +812,8 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
         return rebuild_t_magic(data, parsed, translations)
     if table == "t_name._dt":
         return rebuild_t_name(data, parsed, translations)
+    if table == "t_world2._dt":
+        return rebuild_t_world2(data, parsed, translations)
     raise TableError(f"unsupported table: {table}")
 
 

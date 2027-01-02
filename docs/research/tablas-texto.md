@@ -77,3 +77,9 @@ Tamaño original: **5.320 bytes**. Cabecera de **116 punteros u16** little-endia
 
 Estado: `translation/es/tables/t_name.json` con **96 cadenas** (tabla completa), `ai_draft_pending_human_review`, 0 problemas. Repack de prueba: 5.320 -> 5.239 bytes; 0 nombres japoneses restantes.
 
+## `t_world2._dt` — lugares del mapa (`t_world2-v1`)
+
+Tamaño original: **1.500 bytes**. Cabecera de **65 punteros u16** little-endian (el primero coincide con el tamaño de cabecera, `0x82`) a registros contiguos. Cada registro consta de **8 bytes crudos** (ID + coordenadas/indicadores del mapa) + nombre CP932 terminado en NUL + **1 byte NUL de relleno**. `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **65** nombres de lugares; el repack recalcula los punteros superiores y conserva la cabecera de cada registro.
+
+Estado: `translation/es/tables/t_world2.json` con **65 cadenas** (tabla completa), `ai_draft_pending_human_review`, 0 problemas. Repack de prueba: 1.500 -> 1.800 bytes; 0 nombres japoneses restantes.
+
