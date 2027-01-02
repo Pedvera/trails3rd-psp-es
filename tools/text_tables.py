@@ -3,7 +3,7 @@
 
 The table handlers keep all binary data untouched and only replace the
 NUL-terminated strings that are referenced by the file's pointer tables.
-Currently supported: t_fish._dt (fish descriptions, prompt and fishing lines).
+Currently supported: t_fish._dt and t_cook2._dt (names + descriptions).
 """
 from __future__ import annotations
 
@@ -236,9 +236,102 @@ def rebuild_t_fish(data: bytes, parsed: dict, translations: dict[str, str]) -> b
     return result
 
 
+def _split_name_prefix(raw: bytes) -> tuple[bytes, str]:
+    """Split leading icon/control bytes from a CP932 title."""
+    for off in range(len(raw)):
+        try:
+            text = raw[off:].decode("cp932")
+        except UnicodeDecodeError:
+            continue
+        if text and re.match(r"[\u3040-\u30ff\u4e00-\u9fff]", text):
+            return raw[:off], text
+    return raw, ""
+
+
+def parse_t_cook2(data: bytes, table: str = "t_cook2._dt") -> dict:
+    require(len(data) >= 4, "t_cook2: file too short")
+    first_ptr = struct.unpack_from("<H", data, 0)[0]
+    require(first_ptr >= 2 and first_ptr % 2 == 0 and first_ptr <= len(data),
+            "t_cook2: invalid first pointer")
+    count = first_ptr // 2
+    ptrs = [struct.unpack_from("<H", data, 2 * i)[0] for i in range(count)]
+    require(ptrs[0] == first_ptr, "t_cook2: pointer table start mismatch")
+    require(all(ptrs[i] < ptrs[i + 1] for i in range(count - 1)), "t_cook2: pointers not increasing")
+    require(ptrs[-1] < len(data), "t_cook2: pointer beyond file")
+
+    entries: list[dict] = []
+    records: list[dict] = []
+    for idx, start in enumerate(ptrs):
+        end = ptrs[idx + 1] if idx + 1 < count else len(data)
+        rec = data[start:end]
+        require(rec.endswith(b"\0"), f"t_cook2: record {idx} not NUL-terminated")
+        desc_end = len(rec) - 1
+        prev_nul = rec.rfind(b"\0", 0, desc_end)
+        require(prev_nul >= 0, f"t_cook2: record {idx} lacks second string")
+        name_start = rec.rfind(b"\0", 0, prev_nul) + 1
+        prefix = rec[:name_start]
+        name_raw = rec[name_start:prev_nul]
+        desc_raw = rec[prev_nul + 1:desc_end]
+        _, name_text = _split_name_prefix(name_raw)
+        desc_text = desc_raw.decode("cp932", "replace")
+        rec_meta = {
+            "index": idx,
+            "start": start,
+            "prefix": prefix,
+            "name_raw": name_raw,
+            "desc_raw": desc_raw,
+        }
+        if name_text:
+            key = f"{table}:r{idx}:name"
+            rec_meta["name_key"] = key
+            entries.append({"key": key, "offset": start, "kind": "name", "text": name_text})
+        if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", desc_text):
+            key = f"{table}:r{idx}:desc"
+            rec_meta["desc_key"] = key
+            entries.append({"key": key, "offset": start, "kind": "description", "text": desc_text})
+        records.append(rec_meta)
+
+    return {
+        "table": table,
+        "format": "t_cook2-v1",
+        "entries": entries,
+        "layout": {
+            "header_end": first_ptr,
+            "header": data[:first_ptr],
+            "records": records,
+        },
+    }
+
+
+def rebuild_t_cook2(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"t_cook2: unknown translation keys: {unknown[:5]}")
+
+    header = bytearray(layout["header"])
+    body = bytearray()
+    for rec in layout["records"]:
+        start = layout["header_end"] + len(body)
+        require(start <= 0xFFFF, "t_cook2: record offset overflow")
+        struct.pack_into("<H", header, 2 * rec["index"], start)
+        name_raw = rec["name_raw"]
+        desc_raw = rec["desc_raw"]
+        if "name_key" in rec and rec["name_key"] in translations:
+            name_raw = encode_es_text(translations[rec["name_key"]])
+        if "desc_key" in rec and rec["desc_key"] in translations:
+            desc_raw = encode_es_text(translations[rec["desc_key"]])
+        body += rec["prefix"] + name_raw + b"\0" + desc_raw + b"\0"
+    result = bytes(header) + bytes(body)
+    require(len(result) <= 0xFFFF, "t_cook2: rebuilt file exceeds 16-bit pointer range")
+    return result
+
+
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
+    if table == "t_cook2._dt":
+        return parse_t_cook2(data, table)
     raise TableError(f"unsupported table: {table}")
 
 
@@ -246,6 +339,8 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
     parsed = parse_table(table, data)
     if table == "t_fish._dt":
         return rebuild_t_fish(data, parsed, translations)
+    if table == "t_cook2._dt":
+        return rebuild_t_cook2(data, parsed, translations)
     raise TableError(f"unsupported table: {table}")
 
 
