@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T06:50:53-03:00",
-  "updated_display": "02/01/2027 06:50 (-03:00)",
+  "updated_at": "2027-01-02T06:53:31-03:00",
+  "updated_display": "02/01/2027 06:53 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,7 +83,7 @@
     }
   ],
   "tables": {
-    "translated_strings": 4470,
+    "translated_strings": 4476,
     "started_tables": 30,
     "completed_tables": 29,
     "total_tables": 59,
@@ -295,9 +295,9 @@
       {
         "file": "t_book09._dt",
         "label": "Libro: Liberl News 8-11 y Jack el Apostador (entrega 1)",
-        "strings": 14,
+        "strings": 20,
         "total": 34,
-        "pct": 41.2
+        "pct": 58.8
       }
     ]
   }
