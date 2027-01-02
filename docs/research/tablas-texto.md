@@ -113,3 +113,9 @@ Tamaño original: **884 bytes**. Cabecera de **8 bytes** con cuatro offsets u16 
 
 Estado: `translation/es/tables/t_title.json` con **53 cadenas** (tabla completa), `ai_draft_pending_human_review`, 0 problemas. Repack de prueba: 884 -> 1.406 bytes; 0 textos japoneses restantes.
 
+## `psele.txt` — selección de personajes (`psele-v1`)
+
+Tamaño original: **1.312 bytes**. Texto plano CP932 con **16 líneas** separadas por CRLF (con CRLF final). Cada línea describe a un personaje de la formación e incluye un separador `/` seguido de espacios ideográficos de relleno. El handler `psele-v1` traduce línea a línea conservando CRLF y el relleno; `roundtrip` sin traducciones es byte-idéntico. Entradas extraídas: **16** descripciones.
+
+Estado: `translation/es/tables/psele.json` con **16 cadenas** (tabla completa), `ai_draft_pending_human_review`, 0 problemas. Repack de prueba: 1.312 -> 1.660 bytes; 0 textos japoneses restantes.
+

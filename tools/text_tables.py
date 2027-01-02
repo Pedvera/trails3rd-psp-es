@@ -3,7 +3,7 @@
 
 The table handlers keep all binary data untouched and only replace the
 NUL-terminated strings that are referenced by the file's pointer tables.
-Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt, t_quest._dt, t_memo._dt, t_chain._dt, t_town._dt and t_title._dt.
+Currently supported: t_fish._dt, t_cook2._dt, t_ittxt._dt, t_ittxt2._dt, t_magic._dt, t_name._dt, t_world2._dt, t_quest._dt, t_memo._dt, t_chain._dt, t_town._dt, t_title._dt and psele.txt.
 """
 from __future__ import annotations
 
@@ -1243,6 +1243,45 @@ def rebuild_t_title(data: bytes, parsed: dict, translations: dict[str, str]) -> 
     require(len(result) <= 0xFFFF, "t_title: rebuilt file exceeds 16-bit pointer range")
     return result
 
+
+def parse_psele(data: bytes, table: str = "psele.txt") -> dict:
+    """Plain CP932 text table with CRLF-separated character descriptions."""
+    require(data.endswith(b"\r\n"), "psele: expected final CRLF")
+    text = data.decode("cp932")
+    raw_lines = text.split("\r\n")
+    require(raw_lines and raw_lines[-1] == "", "psele: expected trailing empty split")
+    lines = raw_lines[:-1]
+    entries: list[dict] = []
+    layout_lines: list[dict] = []
+    for idx, line in enumerate(lines):
+        key = f"{table}:{idx}"
+        layout_lines.append({"index": idx, "text": line, "key": key})
+        if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", line):
+            entries.append({"key": key, "offset": idx, "kind": "description", "text": line})
+    return {
+        "table": table,
+        "format": "psele-v1",
+        "entries": entries,
+        "layout": {"lines": layout_lines},
+    }
+
+
+def rebuild_psele(data: bytes, parsed: dict, translations: dict[str, str]) -> bytes:
+    layout = parsed["layout"]
+    entries = {entry["key"]: entry for entry in parsed["entries"]}
+    unknown = sorted(set(translations) - set(entries))
+    require(not unknown, f"psele: unknown translation keys: {unknown[:5]}")
+    out_lines: list[bytes] = []
+    for line in layout["lines"]:
+        if line["key"] in translations:
+            raw = translations[line["key"]]
+            require("\r" not in raw and "\n" not in raw, "psele: newline inside line translation")
+            out_lines.append(encode_es_text(raw))
+        else:
+            out_lines.append(line["text"].encode("cp932"))
+    result = b"\r\n".join(out_lines) + b"\r\n"
+    return result
+
 def parse_table(table: str, data: bytes) -> dict:
     if table == "t_fish._dt":
         return parse_t_fish(data, table)
@@ -1268,6 +1307,8 @@ def parse_table(table: str, data: bytes) -> dict:
         return parse_t_town(data, table)
     if table == "t_title._dt":
         return parse_t_title(data, table)
+    if table == "psele.txt":
+        return parse_psele(data, table)
     raise TableError(f"unsupported table: {table}")
 
 
@@ -1297,6 +1338,8 @@ def repack_table(table: str, data: bytes, translations: dict[str, str]) -> bytes
         return rebuild_t_town(data, parsed, translations)
     if table == "t_title._dt":
         return rebuild_t_title(data, parsed, translations)
+    if table == "psele.txt":
+        return rebuild_psele(data, parsed, translations)
     raise TableError(f"unsupported table: {table}")
 
 

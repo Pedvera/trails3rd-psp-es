@@ -1,0 +1,24 @@
+{
+  "file": "psele.txt",
+  "scope": "Party-selection character descriptions: all 16 lines translated",
+  "status": "ai_draft_pending_human_review",
+  "notes": "Spanish neutral draft translated directly from Japanese. Plain CP932 text table with CRLF line endings; each line is one character description with the original slash and ideographic-space padding preserved. Keys are psele.txt:<line index>.",
+  "strings": {
+    "psele.txt:0": "【Estelle】Posee una ranura sin restricción de atributo,/　　　　　　y puede adaptarse a diversas situaciones de combate.",
+    "psele.txt:1": "【Joshua】Alta velocidad y excelente movilidad./　　　　　　Tiene muchas técnicas y también domina las artes.",
+    "psele.txt:2": "【Scherazard】Posee habilidades muy equilibradas,/　　　　　　　　usa el látigo y las artes con total libertad.",
+    "psele.txt:3": "【Olivier】Lo más destacado son sus poderosas artes,/　　　　　　que ignoran el alcance y la línea de las pistolas orbal.",
+    "psele.txt:4": "【Kloe】Experta en artes de curación./　　　　　　También posee útiles técnicas de apoyo.",
+    "psele.txt:5": "【Agate】Tipo vanguardista con gran potencia destructiva/　　　　　　y gran variedad de técnicas.",
+    "psele.txt:6": "【Tita】Atractivo: cañones orbal de amplio alcance/　　　　　　que atacan y curan, pero su resistencia flojea.",
+    "psele.txt:7": "【Zin】Excelente tanto en ataque como en defensa,/　　　　especializado en el combate cuerpo a cuerpo; las artes se le dan mal.",
+    "psele.txt:8": "【Kevin】Apoya a sus aliados con diversas artes sagradas,/　　　　　y perfora al enemigo con el alcance de su ballesta.",
+    "psele.txt:9": "【Anelace】Emplea cortes de espada afilados y elegantes,/　　　　　　y ataca rápido con ánimo de todo o nada.",
+    "psele.txt:10": "【Josette】Posee técnicas singulares y prácticas./　　　　　　　Más adecuada para la retaguardia que para la vanguardia.",
+    "psele.txt:11": "【Richard】Su velocísima katana presume de una agilidad asombrosa./　　　　　　　También destaca en ataques de artes.",
+    "psele.txt:12": "【Mueller】Gran resistencia y velocidad./　　　　　　Guerrero especializado en combate cercano.",
+    "psele.txt:13": "【Julia】Eleva la moral aliada y lucha con espada./　　　　　Tipo versátil que también usa artes.",
+    "psele.txt:14": "【Ries】Extermina enemigos con su espada mágica extensible,/　　　　　y apoya a sus aliados con artes curativas.",
+    "psele.txt:15": "【Renne】Artes sin atributo y libres de línea/　　　　son abrumadoras, pero su resistencia es baja."
+  }
+}
