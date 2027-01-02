@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T05:56:39-03:00",
-  "updated_display": "02/01/2027 05:56 (-03:00)",
+  "updated_at": "2027-01-02T06:00:07-03:00",
+  "updated_display": "02/01/2027 06:00 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,7 +83,7 @@
     }
   ],
   "tables": {
-    "translated_strings": 4345,
+    "translated_strings": 4352,
     "started_tables": 26,
     "completed_tables": 25,
     "total_tables": 59,
@@ -267,9 +267,9 @@
       {
         "file": "t_book05._dt",
         "label": "Libro: 31 cipreses y Carnelia",
-        "strings": 19,
+        "strings": 26,
         "total": 33,
-        "pct": 57.6
+        "pct": 78.8
       }
     ]
   }
