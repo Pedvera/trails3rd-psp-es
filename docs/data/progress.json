@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T01:47:25-03:00",
-  "updated_display": "02/01/2027 01:47 (-03:00)",
+  "updated_at": "2027-01-02T01:50:21-03:00",
+  "updated_display": "02/01/2027 01:50 (-03:00)",
   "translated_strings": 21663,
   "translated_scripts": 352,
   "total_spans": 23628,
@@ -83,7 +83,7 @@
     }
   ],
   "tables": {
-    "translated_strings": 812,
+    "translated_strings": 872,
     "started_tables": 4,
     "completed_tables": 3,
     "total_tables": 59,
@@ -106,8 +106,8 @@
       {
         "file": "t_ittxt._dt",
         "label": "t_ittxt._dt",
-        "strings": 228,
-        "total": 228,
+        "strings": 288,
+        "total": 288,
         "pct": 100.0
       },
       {
